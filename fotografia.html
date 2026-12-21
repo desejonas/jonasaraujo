@@ -22,144 +22,172 @@
     })();
   </script>
   <style>body{margin:0}</style>
-  <link rel="stylesheet" crossorigin href="./assets/fotografia-C1S_A5g9.css">
+  <script type="module" crossorigin src="./assets/nav-BQRFwgwp.js"></script>
+  <script type="module" crossorigin src="./assets/fotografia-zm2iAMVJ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/fotografia-iL6f34gO.css">
 </head>
 <body>
-  <!-- cabeçalho simplificado: o wordmark e a volta para a página inicial -->
-  <header class="cab">
-    <a class="cab__marca" href="./index.html" aria-label="Jonas Araújo, página inicial"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Geist Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.04em" textLength="1000" lengthAdjust="spacing" fill="currentColor">jonas araújo</text></svg>
+  <header class="nav">
+    <a class="nav__marca" href="./index.html#topo" aria-label="Jonas Araújo, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Geist Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.04em" textLength="1000" lengthAdjust="spacing" fill="currentColor">jonas araújo</text></svg>
 </a>
-    <a class="pilula" href="./index.html">Página inicial</a>
+    <nav class="nav__links" aria-label="Principal">
+      <a class="pilula" href="./index.html#topo">Início</a>
+      <a class="pilula" href="./index.html#estudio">Sobre</a>
+      <a class="pilula" href="./index.html#trajetoria">Trajetória</a>
+      <a class="pilula" href="./index.html#metodo">Como eu trabalho</a>
+      <a class="pilula" href="./index.html#indice">Trabalhos</a>
+      <a class="pilula" href="./index.html#contato">Contato</a>
+    </nav>
   </header>
   <main class="foto">
-    <!-- a página inteira replica, na mesma ordem, o portfólio do Pixieset (jonasaraujo.mypixieset.com):
-         abertura, manifesto, grades, bio, citações e fecho, com os textos dele -->
-    <section class="foto__abertura" aria-label="Abertura">
-    <img src="./fotografia/001.jpg" alt="" width="1500" height="2250" />
-    <img src="./fotografia/002.jpg" alt="" width="1500" height="2144" loading="lazy" decoding="async" />
-    <img src="./fotografia/003.jpg" alt="" width="1500" height="2202" loading="lazy" decoding="async" />
+    <nav class="foto-nav" id="categorias" aria-label="Categorias de fotografia">
+    <a class="pilula pilula--tinta" href="./fotografia.html" aria-current="page">Fotografia</a>
+    <a class="pilula" href="./fotografia/retrato.html">Retrato</a>
+    <a class="pilula" href="./fotografia/ensaio.html">Ensaio</a>
+    <a class="pilula" href="./fotografia/evento.html">Evento</a>
+    <a class="pilula" href="./fotografia/moda.html">Moda</a>
+    <a class="pilula" href="./fotografia/produto.html">Produto</a>
+    <a class="pilula" href="./fotografia/natureza.html">Natureza</a>
+    <a class="pilula" href="./fotografia/rua.html">Rua</a>
+    </nav>
+    <section class="foto__carrossel" aria-label="Abertura">
+    <figure class="foto-item" data-grupo="abertura"><img src="./fotografia/001.jpg" alt="" width="1500" height="2250" draggable="false" /></figure>
+    <figure class="foto-item" data-grupo="abertura"><img src="./fotografia/002.jpg" alt="" width="1500" height="2144" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="abertura"><img src="./fotografia/003.jpg" alt="" width="1500" height="2202" draggable="false" loading="lazy" decoding="async" /></figure>
     </section>
     <section class="foto__manifesto">
       <h1>a arte de fotografar</h1>
       <p>Há coisas que não precisam ser explicadas, apenas vistas. Meu trabalho nasce do encontro entre olhar e corpo — instantes em permanência.</p>
     </section>
-    <section class="foto__grade" aria-label="Fotografias">
-    <img src="./fotografia/004.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/005.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/006.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/007.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/008.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/009.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/010.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/011.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/012.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/013.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/014.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/015.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/016.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/017.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/018.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/019.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/020.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/021.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/022.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/023.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/024.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
+    <section class="grade grade--7" aria-label="Fotografias">
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/004.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/005.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/006.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/007.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/008.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/009.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/010.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/011.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/012.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/013.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/014.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/015.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/016.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/017.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/018.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/019.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/020.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/021.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/022.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/023.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="retratos"><img src="./fotografia/024.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
     </section>
     <section class="foto__bio">
-      <p>Sou fotógrafo e multiartista brasileiro. Minha trajetória atravessa a fotografia, música, as artes visuais e cênicas, em uma investigação sobre corpo, memória, desejo e linguagem. Psicólogo de formação, encontro na arte diferentes formas de investigar, expressar e transformar a experiência.</p>
+      <figure class="foto-item" data-grupo="bio"><img src="./fotografia/bio.jpg" alt="" width="1000" height="1500" draggable="false" loading="lazy" decoding="async" /></figure>
+      <div class="foto__bio-texto">
+        <h2>Prazer, me chamo Jonas</h2>
+        <p>Sou fotógrafo e multiartista brasileiro. Minha trajetória atravessa a fotografia, música, as artes visuais e cênicas, em uma investigação sobre corpo, memória, desejo e linguagem. Psicólogo de formação, encontro na arte diferentes formas de investigar, expressar e transformar a experiência.</p>
+        <a class="pilula pilula--tinta" href="#categorias">Meus projetos</a>
+      </div>
     </section>
-    <section class="foto__grade" aria-label="Fotografias">
-    <img src="./fotografia/025.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/026.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/027.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/028.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/029.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/030.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/031.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/032.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
+    <section class="justa" aria-label="Fotografias">
+      <div class="justa__linha">
+      <figure class="foto-item" data-grupo="oito" style="--r:1.5"><img src="./fotografia/025.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+      <figure class="foto-item" data-grupo="oito" style="--r:1.5"><img src="./fotografia/026.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+      <figure class="foto-item" data-grupo="oito" style="--r:0.667"><img src="./fotografia/027.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+      </div>
+      <div class="justa__linha">
+      <figure class="foto-item" data-grupo="oito" style="--r:1.5"><img src="./fotografia/028.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+      <figure class="foto-item" data-grupo="oito" style="--r:0.667"><img src="./fotografia/029.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+      <figure class="foto-item" data-grupo="oito" style="--r:0.667"><img src="./fotografia/030.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+      <figure class="foto-item" data-grupo="oito" style="--r:0.667"><img src="./fotografia/031.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+      <figure class="foto-item" data-grupo="oito" style="--r:0.667"><img src="./fotografia/032.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+      </div>
     </section>
-    <figure class="foto__citacao">
+    <figure class="foto__citacao foto__citacao--esq">
       <blockquote>Para mim, a fotografia é uma arte de observação. Trata-se de encontrar algo interessante em um lugar comum. Descobri que tem pouco a ver com as coisas que você vê e tudo a ver com a forma como você as vê.</blockquote>
       <figcaption>Garry Winogrand</figcaption>
     </figure>
-    <section class="foto__grade" aria-label="Fotografias">
-    <img src="./fotografia/033.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/034.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/035.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/036.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/037.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <!-- posição 038 do Pixieset: foto ainda não baixada (URL não resolvida na raspagem) -->
-    <!-- posição 039 do Pixieset: foto ainda não baixada (URL não resolvida na raspagem) -->
-    <!-- posição 040 do Pixieset: foto ainda não baixada (URL não resolvida na raspagem) -->
-    <!-- posição 041 do Pixieset: foto ainda não baixada (URL não resolvida na raspagem) -->
-    <!-- posição 042 do Pixieset: foto ainda não baixada (URL não resolvida na raspagem) -->
-    </section>
-    <figure class="foto__citacao">
+    <div class="galeria" data-galeria="ensaio" role="group" aria-label="Ensaio">
+    <figure class="foto-item galeria__grande" data-grupo="ensaio"><img src="./fotografia/033.jpg" alt="" width="1500" height="1000" draggable="false" /></figure>
+    <div class="galeria__minis">
+    <button type="button" class="galeria__mini galeria__mini--ativa" data-src="/fotografia/033.jpg" data-w="1500" data-h="1000" aria-label="Foto 1 de 5"><img src="./fotografia/033.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></button>
+    <button type="button" class="galeria__mini" data-src="/fotografia/034.jpg" data-w="1500" data-h="1000" aria-label="Foto 2 de 5"><img src="./fotografia/034.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></button>
+    <button type="button" class="galeria__mini" data-src="/fotografia/035.jpg" data-w="1500" data-h="1000" aria-label="Foto 3 de 5"><img src="./fotografia/035.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></button>
+    <button type="button" class="galeria__mini" data-src="/fotografia/036.jpg" data-w="1500" data-h="1000" aria-label="Foto 4 de 5"><img src="./fotografia/036.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></button>
+    <button type="button" class="galeria__mini" data-src="/fotografia/037.jpg" data-w="1500" data-h="1000" aria-label="Foto 5 de 5"><img src="./fotografia/037.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></button>
+    </div></div>
+    <figure class="foto__citacao foto__citacao--centro">
       <blockquote>enquanto a gente contar uma história, o mundo vai continuar a existir.</blockquote>
       <figcaption>ailton krenak</figcaption>
     </figure>
-    <section class="foto__grade" aria-label="Fotografias">
-    <img src="./fotografia/043.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/044.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/045.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <!-- posição 046 do Pixieset: foto ainda não baixada (URL não resolvida na raspagem) -->
-    <img src="./fotografia/047.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/048.jpg" alt="" width="1500" height="2249" loading="lazy" decoding="async" />
-    <img src="./fotografia/049.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/050.jpg" alt="" width="1500" height="2249" loading="lazy" decoding="async" />
-    <img src="./fotografia/051.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/052.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/053.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <!-- posição 054 do Pixieset: foto ainda não baixada (URL não resolvida na raspagem) -->
-    <img src="./fotografia/055.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/056.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/057.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/058.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/059.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/060.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/061.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/062.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/063.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/064.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/065.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/066.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/067.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/068.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/069.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/070.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/071.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/072.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/073.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/074.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/075.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/076.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/077.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/078.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/079.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/080.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/081.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/082.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async" />
-    <img src="./fotografia/083.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/084.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/085.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/086.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/087.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/088.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/089.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/090.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/091.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/092.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/093.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/094.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/095.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/096.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/097.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/098.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/099.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
-    <img src="./fotografia/100.jpg" alt="" width="1500" height="2250" loading="lazy" decoding="async" />
+    <section class="grade grade--6" aria-label="Fotografias">
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/043.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/044.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/043.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/005.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/047.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/048.jpg" alt="" width="1500" height="2249" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/049.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/050.jpg" alt="" width="1500" height="2249" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/051.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/052.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/053.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/011.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
     </section>
-    <p class="foto__fecho">Talvez eu possa dizer que meu ofício seja habitar, por diferentes caminhos, os sentidos da experiência humana.</p>
+    <section class="grade grade--6 grade--resto" aria-label="Fotografias">
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/045.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/055.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/056.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/057.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/058.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/059.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/060.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/061.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/062.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/063.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/064.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/065.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/066.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/067.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/068.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/069.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/070.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/071.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/072.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/073.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/074.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/075.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/076.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/077.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/078.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/079.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/080.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/081.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/082.jpg" alt="" width="1500" height="1000" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/083.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/084.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/085.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/086.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/087.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/088.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/089.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/090.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/091.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/092.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/093.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/094.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/095.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/096.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/097.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/098.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/099.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    <figure class="foto-item" data-grupo="final"><img src="./fotografia/100.jpg" alt="" width="1500" height="2250" draggable="false" loading="lazy" decoding="async" /></figure>
+    </section>
+    <section class="foto__fecho">
+      <h2>Jonas A</h2>
+      <p>Talvez eu possa dizer que meu ofício seja habitar, por diferentes caminhos, os sentidos da experiência humana.</p>
+    </section>
   </main>
   <footer class="rodape">
     <div class="rodape__colunas">

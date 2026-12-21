@@ -26,8 +26,9 @@
   </script>
   <style>body{margin:0}</style>
   <link rel="preload" as="image" href="./trabalhos/psicoterapia.webp" />
-  <script type="module" crossorigin src="./assets/main-DW3gKJkD.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-BHZEuq2B.css">
+  <script type="module" crossorigin src="./assets/main-C6mjZvAH.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/nav-BQRFwgwp.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-D-K5EhSw.css">
 </head>
 <body>
   <!-- o início da página (o link do wordmark): fora do túnel, que fica preso e mudaria o ponto de chegada -->
@@ -53,7 +54,9 @@
        (nascimento estratificado por setores, para não deixar buracos) e são sugadas sem parar para o
        centro. É o único sistema de fotos do hero: o canvas da cena fica invisível até a rolagem começar,
        e os textos (frase, nome grande, cabeçalho, dica e local) são zonas protegidas — foto perto deles
-       esmaece em vez de cobri-los. A camada nasce vazia; o JS a povoa. -->
+       esmaece em vez de cobri-los. A camada nasce vazia; o JS a povoa. Quando a rolagem começa, o
+       movimento inverte, guiado pelo progresso da entrada: as fotos que estão na tela voltam do centro
+       para as extremidades, crescem e viram as paredes da boca do túnel, enquanto o canvas surge. -->
   <div class="tunel__fluxo" aria-hidden="true"></div>
 
   <div class="tunel__hero">
@@ -114,25 +117,10 @@
 
   <div class="tunel__progresso" aria-hidden="true"><i></i></div>
 
-  <!-- As fotos das paredes do túnel (não aparecem na página: o túnel as espalha em 3D). Qualquer quantidade, de 12 em
-       diante; cada uma aparece duas ou três vezes, em ângulos diferentes. A proporção vem do próprio arquivo
-       (misture 3:2, 1:1 e 4:5, com 700 a 800 px no lado maior). -->
-  <div class="tunel__paredes" hidden>
-    <img src="./trabalhos/consultorio.webp" alt="" />
-    <img src="./trabalhos/espaco2.webp" alt="" />
-    <img src="./trabalhos/espaco3.webp" alt="" />
-    <img src="./trabalhos/galeria1.webp" alt="" />
-    <img src="./trabalhos/galeria3.webp" alt="" />
-    <img src="./trabalhos/galeria4.webp" alt="" />
-    <img src="./trabalhos/galeria5.webp" alt="" />
-    <img src="./trabalhos/heroi.webp" alt="" />
-    <img src="./trabalhos/psique2.webp" alt="" />
-    <img src="./trabalhos/psique3.webp" alt="" />
-    <img src="./trabalhos/rio.webp" alt="" />
-    <img src="./trabalhos/sala1.webp" alt="" />
-    <img src="./trabalhos/sala2.webp" alt="" />
-    <img src="./trabalhos/sobre.webp" alt="" />
-  </div>
+  <!-- As fotos das paredes do túnel não moram mais aqui: a cena (motion/cena.js) compõe as paredes com
+       o banco inteiro do site (trabalhos + fotografia, via virtual:banco-fotos da build, com as cópias
+       leves de fluxo/ quando existem) — o mesmo acervo do fluxo acima e do céu do Contato, carregado
+       por trechos conforme a câmera avança. A proporção de cada plano vem do próprio arquivo. -->
 </section>
 
     <section class="estudio" id="estudio" aria-labelledby="estudio-titulo">
@@ -190,20 +178,22 @@
   <div class="metodo__palco">
     <h2 class="metodo__titulo" id="metodo-titulo">Como eu trabalho</h2>
     <!-- A tira: quadros 3:4 em sequência. Desde 21/12/2026, a sequência é um retrato estático das
-         postagens mais recentes dos perfis dele no Instagram (todos, menos o pessoal @desejonas),
-         da mais recente para a mais antiga, cada foto ligando à postagem original. Coleta e origem
-         de cada quadro: instagram-candidatas/metodo-recentes/MANIFESTO.md. -->
+         9 postagens de imagem mais recentes das seis contas dele (@apsique, @violinonas, @tatuapele,
+         @prasinalizar, @salvarimagem e @desejonas — este com filtro: nada sem camisa ou sem roupa),
+         da mais recente para a mais antiga, um quadro por postagem: carrossel entra só com a capa,
+         vídeo e reel não entram. Cada foto liga à postagem original. Coleta e origem de cada quadro:
+         instagram-candidatas/metodo-recentes-2/MANIFESTO.md. -->
     <div class="metodo__janela">
       <ol class="metodo__tira">
         <li class="quadro"><a href="https://www.instagram.com/p/DhEM8VrCbtw/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-01.webp" alt="@apsique — cartão sobre mudança de paradigmas e articulação do conhecimento, 12/2026" loading="lazy" /></a></li>
         <li class="quadro"><a href="https://www.instagram.com/p/DhEM7q0Cc3N/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-02.webp" alt="@apsique — cartão-convite à psicoterapia, sobre a imagem que criamos do outro, 12/2026" loading="lazy" /></a></li>
-        <li class="quadro"><a href="https://www.instagram.com/p/DgyNI4nic2d/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-03.webp" alt="@apsique — carrossel sobre interrupção e descanso, com citação de Fernando Sabino, 12/2026" loading="lazy" /></a></li>
-        <li class="quadro"><a href="https://www.instagram.com/p/Dgqc_XkCTyi/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-04.webp" alt="@apsique — carrossel sobre a atualização científica do TDAH, 12/2026" loading="lazy" /></a></li>
-        <li class="quadro"><a href="https://www.instagram.com/reel/DgTkzN6hGxs/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-05.webp" alt="@violinonas — capa de reel: Jonas estudando violino (Massenet), 11/2026" loading="lazy" /></a></li>
-        <li class="quadro"><a href="https://www.instagram.com/p/DgD_DVNGOZt/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-06.webp" alt="@violinonas — Jonas tocando violino no Arca Studio, foto de Noé Neto, 11/2026" loading="lazy" /></a></li>
-        <li class="quadro"><a href="https://www.instagram.com/p/Dbv8DB4RTUD/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-07.webp" alt="@tatuapele — tatuagens handpoke de Jonas nos pés, em preto e branco, 08/2026" loading="lazy" /></a></li>
-        <li class="quadro"><a href="https://www.instagram.com/p/DXIpEzijOYM/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-08.webp" alt="@prasinalizar — trabalho em pastel oleoso de Jonas, 04/2026" loading="lazy" /></a></li>
-        <li class="quadro"><a href="https://www.instagram.com/p/DSps1dBDnBT/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-09.webp" alt="@salvarimagem — retrato de Paulo Michelotto fotografado por Jonas, 12/2025" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/DgyNI4nic2d/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-03.webp" alt="@apsique — capa do carrossel sobre interrupção e descanso, com citação de Fernando Sabino, 12/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/Dgqc_XkCTyi/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-04.webp" alt="@apsique — capa do carrossel sobre a atualização científica do TDAH, 12/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/DgD_DVNGOZt/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-05.webp" alt="@violinonas — capa do carrossel: Jonas tocando violino no Arca Studio, foto de Noé Neto, 11/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/Df7_3sjiQX2/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-06.webp" alt="@apsique — capa do carrossel sobre desejos e liberdade, sem caber em moldes, 11/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/Df5ixX3o3aS/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-07.webp" alt="@apsique — capa do carrossel-convite aos Encontros Não-Mono, 3ª edição (amor e revolução), 11/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/Dfu9Sx6o5lA/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-08.webp" alt="@apsique — capa do carrossel-convite à roda de conversa Não-Mono, 11/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/Dfuv266FQYX/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-09.webp" alt="@apsique — capa do carrossel sobre as novas parcerias da A Psiquê, 11/2026" loading="lazy" /></a></li>
       </ol>
     </div>
     <!-- a régua: uma etapa por quadro; a frase aparece quando o quadro dela passa pelo meio -->
