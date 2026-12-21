@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lente (teste) | Jonas Araújo</title>
+  <meta name="description" content="Teste da animação da lente sobre a marca de Jonas Araújo: uma gota de vidro cai, vira um ladrilho que amplia e curva a marca, e some — fica o logo." />
+  <!-- página de teste (a lente sobre a marca, src/lente.js): fora dos índices de busca -->
+  <meta name="robots" content="noindex" />
+  <meta property="og:title" content="Lente (teste) | Jonas Araújo" />
+  <meta property="og:description" content="Teste da animação da lente sobre a marca de Jonas Araújo: uma gota de vidro cai, vira um ladrilho que amplia e curva a marca, e some — fica o logo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://portfolio.jonasaraujo.com/lente.html" />
+  <meta property="og:image" content="https://portfolio.jonasaraujo.com/fotografia/bio.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lente (teste) | Jonas Araújo" />
+  <meta name="twitter:description" content="Teste da animação da lente sobre a marca de Jonas Araújo: uma gota de vidro cai, vira um ladrilho que amplia e curva a marca, e some — fica o logo." />
+  <meta name="twitter:image" content="https://portfolio.jonasaraujo.com/fotografia/bio.jpg" />
+  <meta name="theme-color" content="#f8f4ef" />
+  <link rel="icon" sizes="192x192" href="./favicon-wix-192.jpg" type="image/jpeg" />
+  <link rel="shortcut icon" sizes="32x32" href="./favicon-wix-32.jpg" type="image/jpeg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./favicon-wix-180.jpg" type="image/jpeg" />
+  <!-- primeira pintura: o papel quente do site, como nas outras páginas, antes de qualquer arquivo -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.style.backgroundColor = '#f8f4ef';
+    })();
+  </script>
+  <script>
+    // a página sempre abre no topo, como as outras: a restauração da rolagem do navegador é
+    // desligada aqui, antes da primeira pintura.
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+  </script>
+  <style>body{margin:0}</style>
+  <script type="module" crossorigin src="./assets/lente-Bp-5YcNm.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="stylesheet" crossorigin href="./assets/lente-CCu34Uei.css">
+</head>
+<body>
+  <main class="lente">
+    <p class="lente__rotulo">Teste — a lente sobre a marca</p>
+
+    <!-- o palco: o canvas desenha a cena (fundo + marca) e a lente por cima, em WebGL.
+         O SVG embaixo é a marca parada: aparece se o WebGL não ligar, e é o que os
+         leitores de tela enxergam. A geometria é a da logo dele, medida do favicon:
+         um polígono simétrico, tudo em diagonais de 45°. -->
+    <div class="lente__palco" id="palco" data-cena="amarelo">
+      <svg class="lente__marca" viewBox="0 0 270 178" role="img" aria-label="Marca de Jonas Araújo" focusable="false" aria-hidden="true">
+        <path d="M135 0 L270 132 L227 178 L181 132 L135 178 L89 132 L43 178 L0 132 Z" />
+      </svg>
+      <canvas class="lente__canvas" id="lenteCanvas" role="img" aria-label="Animação: uma gota de vidro cai sobre a marca, vira um ladrilho que a amplia e curva com franjas de cor, e some — fica o logo limpo."></canvas>
+    </div>
+
+    <div class="lente__controles">
+      <div class="lente__cenas" role="group" aria-label="Fundo da cena">
+        <button type="button" class="pilula pilula--tinta" data-cena="amarelo" aria-pressed="true">Amarelo</button>
+        <button type="button" class="pilula" data-cena="papel" aria-pressed="false">Papel quente</button>
+      </div>
+      <button type="button" class="pilula" id="repetir">Repetir a animação</button>
+    </div>
+    <p class="lente__dica">Toque na marca para ver de novo.</p>
+    <a class="lente__volta" href="./index.html#topo">Voltar ao portfólio</a>
+  </main>
+</body>
+</html>

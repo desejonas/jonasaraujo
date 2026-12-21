@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jonas Araújo | Psicologia e Arte</title>
+  <meta name="description" content="Artista multidisciplinar e psicólogo de formação, com investigação do corpo, do desejo e da experiência como matéria de criação. Psicoterapia, fotografia, música e escrita — Recife e on-line." />
+  <!-- página de teste (a abertura do campo, motion/campo.js): fora dos índices de busca, para
+       não disputar com a página inicial de verdade -->
+  <meta name="robots" content="noindex" />
+  <meta property="og:title" content="Jonas Araújo | Psicologia e Arte" />
+  <meta property="og:description" content="Artista multidisciplinar e psicólogo de formação, com investigação do corpo, do desejo e da experiência como matéria de criação. Psicoterapia, fotografia, música e escrita — Recife e on-line." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://portfolio.jonasaraujo.com/teste" />
+  <meta property="og:image" content="https://portfolio.jonasaraujo.com/fotografia/bio.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jonas Araújo | Psicologia e Arte" />
+  <meta name="twitter:description" content="Artista multidisciplinar e psicólogo de formação, com investigação do corpo, do desejo e da experiência como matéria de criação. Psicoterapia, fotografia, música e escrita — Recife e on-line." />
+  <meta name="twitter:image" content="https://portfolio.jonasaraujo.com/fotografia/bio.jpg" />
+  <meta name="theme-color" content="#f8f4ef" />
+  <link rel="icon" sizes="192x192" href="./favicon-wix-192.jpg" type="image/jpeg" />
+  <link rel="shortcut icon" sizes="32x32" href="./favicon-wix-32.jpg" type="image/jpeg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./favicon-wix-180.jpg" type="image/jpeg" />
+  <!-- primeira pintura: nunca a página crua. O tema (?tema=) e a cor de fundo ligam aqui, antes de qualquer arquivo;
+       a folha do site vem em <link> (segura a pintura até chegar), nunca pelo JS. Ao trocar a paleta em tokens.css,
+       troque aqui a cor do tema padrão (a --cor-fundo). -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      // a --cor-fundo de cada tema: o fundo da primeira pintura e a cor do navegador no celular
+      var temas = { padrao: '#f8f4ef', amarelo: '#ecd9b9' };
+      var t = new URLSearchParams(location.search).get('tema');
+      if (!temas[t]) t = 'padrao';
+      if (t !== 'padrao') d.dataset.tema = t;
+      d.style.backgroundColor = temas[t];
+      document.querySelector('meta[name="theme-color"]').content = temas[t];
+    })();
+  </script>
+  <script>
+    // a página sempre abre no topo: a restauração da rolagem do navegador é desligada aqui, antes
+    // da primeira pintura — carregar ou recarregar nunca traz de volta a posição em que a página
+    // foi deixada. Quem chega por uma âncora de seção (ex.: teste.html#estudio) continua indo
+    // para a âncora: a navegação por âncora não é restauração e não muda.
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+  </script>
+  <script>
+    // a abertura do TESTE: sem redução de movimento, a página nasce vazia e o campo de fotos se
+    // forma em volta da frase (motion/campo.js). A classe esconde os textos do hero e o
+    // cabeçalho antes da primeira pintura; o módulo a remove quando a abertura termina. Se ele não
+    // assumir a tempo, este relógio remove a classe e a página se mostra como sempre foi.
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('com-teste');
+      setTimeout(function () { if (!window.__teste) document.documentElement.classList.remove('com-teste'); }, 5000);
+    }
+  </script>
+  <style>body{margin:0}</style>
+  <link rel="preload" as="image" href="./trabalhos/psicoterapia.webp" />
+  <script type="module" crossorigin src="./assets/teste-Dzr55LIp.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="modulepreload" crossorigin href="./assets/protecao-BxuIyYWF.js">
+  <link rel="modulepreload" crossorigin href="./assets/nav-D_nRI_81.js">
+  <link rel="stylesheet" crossorigin href="./assets/teste-B-ARNZZg.css">
+</head>
+<body>
+  <!-- o início da página (o link do wordmark): fora do túnel, que fica preso e mudaria o ponto de chegada -->
+  <span id="topo" aria-hidden="true"></span>
+  <header class="nav">
+  <a class="nav__marca" href="#topo" aria-label="Jonas Araújo, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Geist Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.04em" textLength="1000" lengthAdjust="spacing" fill="currentColor">Jonas Araújo</text></svg>
+</a>
+  <nav class="nav__links" aria-label="Principal">
+    <a class="pilula" href="#topo">Início</a>
+    <a class="pilula" href="#estudio">Sobre</a>
+    <div class="nav__grupo">
+      <button class="pilula nav__portfolio" type="button" aria-haspopup="true" aria-expanded="false">Portfólio</button>
+      <div class="nav__painel">
+        <a href="./psicologia.html">Psicologia</a>
+        <a href="./fotografia.html">Fotografia</a>
+        <a href="./musica.html">Música</a>
+        <a href="./escrita.html">Escrita</a>
+        <a href="./artes-cenicas.html">Artes cênicas</a>
+        <a href="./artes-visuais.html">Artes visuais</a>
+      </div>
+    </div>
+    <a class="pilula" href="#metodo">Como eu trabalho</a>
+    <a class="pilula" href="#indice">Trabalhos</a>
+    <a class="pilula" href="#contato">Contato</a>
+  </nav>
+</header>
+
+  <main>
+    <section class="tunel" id="trajetoria" aria-label="Trabalhos de Jonas Araújo">
+  <canvas class="tunel__cena" aria-hidden="true"></canvas>
+
+  <!-- Túnel perpétuo do hero (motion/fluxo.js): as fotos do banco do site nascem espalhadas pelo hero
+       (nascimento estratificado por setores, para não deixar buracos) e são sugadas sem parar para o
+       centro. É o único sistema de fotos do hero: o canvas da cena fica invisível até a rolagem começar,
+       e os textos (frase, nome grande, cabeçalho, dica e local) são zonas protegidas — foto perto deles
+       esmaece em vez de cobri-los. A camada nasce vazia; o JS a povoa. Quando a rolagem começa, o
+       movimento inverte, guiado pelo progresso da entrada: as fotos que estão na tela voltam do centro
+       para as extremidades, crescem e viram as paredes da boca do túnel, enquanto o canvas surge. -->
+  <div class="tunel__fluxo" aria-hidden="true"></div>
+
+  <!-- Abertura (TESTE, motion/abertura.js): o canvas onde a frase central se forma por partículas
+       quando a página abre. Nasce escondido e só aparece com a classe com-abertura no <html>
+       (posta pelo script do <head> do index.html, só sem redução de movimento); o módulo o remove
+       da página quando a abertura termina. -->
+  <canvas class="tunel__abertura" aria-hidden="true"></canvas>
+
+  <div class="tunel__hero">
+    <h1 class="tunel__frase">O corpo como matéria<br />de criação e de escuta.</h1>
+    <div class="tunel__marca" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Geist Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.04em" textLength="1000" lengthAdjust="spacing" fill="currentColor">Jonas Araújo</text></svg>
+</div>
+    <p class="tunel__dica">Role para entrar</p>
+    <p class="tunel__local">Recife e on-line · desde 2007</p>
+  </div>
+
+  <!-- Os cases em destaque, na ordem do túnel. Cada um sai da parede, cobre a tela e vira a abertura do case.
+       A foto do case é a tag de imagem do artigo (paisagem 3:2, 1500 px de largura ou mais; outra proporção é cortada no meio).
+       Qualquer quantidade: o túnel fica mais longo ou mais curto, e o "01 / 04" se refaz sozinho. -->
+  <div class="tunel__casos" id="projetos">
+    <article class="caso">
+      <img class="caso__foto" src="./trabalhos/psicoterapia.webp" alt="A sala de atendimento: sofá laranja, luminária colorida e parede de tijolos" hidden />
+      <p class="caso__num">01 / 04</p>
+      <div class="caso__texto">
+        <p class="caso__meta"><span>2019</span><span>Clínica psicanalítica</span><span>Recife e on-line</span></p>
+        <h2 class="caso__cliente">Psicoterapia</h2>
+        <p class="caso__resumo">Escuta orientada pela psicanálise, em sessões de 50 minutos. Adultos, casais e público LGBT, no consultório e por vídeo.</p>
+      </div>
+    </article>
+    <article class="caso">
+      <img class="caso__foto" src="./trabalhos/fotografia.webp" alt="Vista do centro do Recife, com o prédio dos Correios e o mar ao fundo" hidden />
+      <p class="caso__num">02 / 04</p>
+      <div class="caso__texto">
+        <p class="caso__meta"><span>Fotografia autoral</span><span>Recife</span></p>
+        <h2 class="caso__cliente">Fotografia</h2>
+        <p class="caso__resumo">O encontro entre olhar e corpo: ensaios autorais e books em estúdio.</p>
+      </div>
+      <a class="pilula pilula--tinta caso__abrir" href="./fotografia.html">Portfólio completo de fotografia</a>
+    </article>
+    <article class="caso">
+      <img class="caso__foto" src="./trabalhos/musica.webp" alt="Detalhe da voluta de um violino" hidden />
+      <p class="caso__num">03 / 04</p>
+      <div class="caso__texto">
+        <p class="caso__meta"><span>2007</span><span>Violino e composição</span><span>Recife</span></p>
+        <h2 class="caso__cliente">Música</h2>
+        <p class="caso__resumo">Uma prática que começa em 2007, no Conservatório Pernambucano de Música: do violino barroco e da viola da gamba à composição.</p>
+      </div>
+    </article>
+    <article class="caso">
+      <img class="caso__foto" src="./trabalhos/escrita.webp" alt="Mesa de trabalho com máquina de escrever, notebook e luminária" hidden />
+      <p class="caso__num">04 / 04</p>
+      <div class="caso__texto">
+        <p class="caso__meta"><span>2024</span><span>Newsletter e ensaio</span><span>On-line</span></p>
+        <h2 class="caso__cliente">Escrita</h2>
+        <p class="caso__resumo">Desejo Instinto, a newsletter no Substack: textos sobre corpo, silêncio e linguagem.</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="tunel__fundo">
+    <p class="tunel__fundo-frase">Cinco linguagens, uma investigação.</p>
+  </div>
+
+  <div class="tunel__progresso" aria-hidden="true"><i></i></div>
+
+  <!-- As fotos das paredes do túnel não moram mais aqui: a cena (motion/cena.js) compõe as paredes com
+       o banco inteiro do site (trabalhos + fotografia, via virtual:banco-fotos da build, com as cópias
+       leves de fluxo/ quando existem) — o mesmo acervo do fluxo acima e do céu do Contato, carregado
+       por trechos conforme a câmera avança. A proporção de cada plano vem do próprio arquivo. -->
+</section>
+
+    <section class="estudio" id="estudio" aria-labelledby="estudio-titulo">
+  <div class="estudio__texto">
+    <p class="rotulo" id="estudio-titulo">Sobre</p>
+    <!-- O manifesto. As palavras com data-ancora="0", "1", "2" são as que recebem o fio da nota de mesmo número, na
+         margem. Texto é texto: nenhuma imagem dentro da linha (a pedido do Jonas, 2026-12-21 — as palavras
+         "fotografia" e "música" voltaram a ser palavras). -->
+    <p class="estudio__manifesto">
+      Sou Jonas Araújo, <span data-ancora="0">artista</span> multidisciplinar e <span data-ancora="2">psicólogo</span> de formação.
+      O que investigo é o corpo, o desejo e a experiência como matéria de criação —
+      na <span data-ancora="1">clínica</span>, na fotografia, na música
+      e na escrita.
+    </p>
+    <!-- A bio completa, no mesmo sistema tipográfico da seção. Cada parágrafo que fecha com uma palavra
+         data-ancora="N" (3 a 9) recebe o fio da nota N da margem — a âncora é sempre a última palavra do
+         parágrafo, para o fio sair do fim da linha, como no manifesto. -->
+    <!-- O retrato dele ao lado da bio: a foto em P&B que era o bloco da bio da página Fotografia
+         (pedido do Jonas, 2026-12-21 — o bloco saiu de lá e a foto veio para cá). A foto fica à
+         esquerda, alinhada à margem da seção, e a bio corre à direita dela; no celular, ela empilha
+         acima do texto. É só a foto: nenhuma palavra da bio muda. -->
+    <div class="estudio__bio-bloco">
+      <figure class="estudio__retrato"><img src="./fotografia/bio.jpg" alt="Retrato de Jonas Araújo em preto e branco" width="1000" height="1500" draggable="false" loading="lazy" decoding="async" /></figure>
+      <div class="estudio__bio">
+      <p>Comecei pela música. Em 2007, passei a estudar violino no Conservatório Pernambucano de Música, o CPM, com a professora <span data-ancora="3">Carla Cadêlha</span>.</p>
+      <p>Do estudo, passei às orquestras: a Orquestra Sinfônica Jovem do CPM, de 2010 a 2011, e a Orquestra de Câmara da UFPE, de 2011 a 2012 — com ela, a série dos Concertos de Brandemburgo, em 2012. E foi o tempo da música antiga: os Encontros de Música Antiga de Recife e Olinda, o Ensemble Barroco Sonoro Ofício e, de 2010 a 2023, o Grupo Allegretto, onde toquei viola da <span data-ancora="4">gamba</span>.</p>
+      <p>O corpo também foi para o palco. Desde 2013, sou ator e dançarino na DIG, companhia de teatro e dança pós-contemporânea dirigida por Pollyanna Monteiro e Paulo Michelotto — <em>Café</em>, uma homenagem a Pina Bausch, e <em>Katastrophé</em>, a partir de Samuel Beckett. No Risco! Experimental, dirigido por Bruna Rafaella Ferrer e Vi Brasil, participo como modelo vivo: desenho, modelagem e performance do corpo.</p>
+      <p>No TCC, cruzei a Gestalt-terapia com a filosofia de Nietzsche para pensar o corpo. A graduação em psicologia, concluída em 2016, foi na <span data-ancora="5">FAFIRE</span>.</p>
+      <p>A prática se projeta desde 2017; o consultório particular, desde 2019 — psicoterapia de orientação psicanalítica, no Recife e on-line. Entre uma coisa e outra, em 2019 e 2020 trabalhei como técnico social em psicologia na política de prevenção à violência e às drogas, acompanhando pessoas em situação de vulnerabilidade social no programa <span data-ancora="6">ATITUDE</span>.</p>
+      <p>Desde 2021, na Galeria Joana d'Arc, no Pina, mantenho um espaço de encontro entre psicologia, arte e cultura; desde agosto de 2026, ele é também uma sociedade com Raiza Cardoso: a <span data-ancora="7">APSIQUÊ</span>.</p>
+      <p>A formação não parou: desde 2023, aprofundo os estudos em psicanálise; a pós-graduação em Semiótica e Análise do Discurso, na FAMEESP, comecei em 2023; e na ESUDA, sou graduando em Design de Interiores. Em agosto de 2026, voltei a estudar violino no CPM, com a professora Denise Amorim.</p>
+      <p>Fora da clínica, o trabalho continua com as mãos e com a imagem: fotografo e tatuo — a tatuagem autoral, em handpoke, desde 2018. Na escrita, mantenho desde 2024 uma newsletter sobre corpo, silêncio e linguagem: o <span data-ancora="8">Desejo Instinto</span>.</p>
+      <p>A música, por fim, virou também ferramenta: desde 2026, desenvolvo um afinador e metrônomo — o <span data-ancora="9">Komma</span>.</p>
+      </div>
+    </div>
+    <!-- uma bolinha por frente de trabalho; as cores vêm de --cor-equipe-1 a 6 (tokens.css) -->
+    <ul class="estudio__equipe" aria-label="As frentes de trabalho">
+      <li aria-label="Psicoterapia"></li>
+      <li aria-label="Música"></li>
+      <li aria-label="Escrita"></li>
+      <li aria-label="Teatro e dança"></li>
+      <li aria-label="Artes visuais"></li>
+    </ul>
+  </div>
+  <!-- as notas da margem: a nota data-nota="N" se liga por um fio à palavra data-ancora="N" do texto -->
+  <aside class="estudio__margem" aria-label="Notas">
+    <p class="nota" data-nota="0">Desde 2007</p>
+    <p class="nota" data-nota="1">Recife e on-line</p>
+    <p class="nota" data-nota="2">CRP 02/22025</p>
+    <p class="nota" data-nota="3">Violino · desde 2007</p>
+    <p class="nota" data-nota="4">Música antiga · 2010–2023</p>
+    <p class="nota" data-nota="5">UNIFAFIRE · 2016</p>
+    <p class="nota" data-nota="6">Psicologia social · 2019–2020</p>
+    <p class="nota" data-nota="7">Espaço desde 2021</p>
+    <p class="nota" data-nota="8">Newsletter · desde 2024</p>
+    <p class="nota" data-nota="9">Afinador e metrônomo</p>
+  </aside>
+  <svg class="estudio__fios" aria-hidden="true"></svg>
+</section>
+
+    <section class="metodo" id="metodo" aria-labelledby="metodo-titulo">
+  <div class="metodo__palco">
+    <h2 class="metodo__titulo" id="metodo-titulo">Como eu trabalho</h2>
+    <!-- A tira: quadros 3:4 em sequência. Desde 21/12/2026, a sequência é um retrato estático das
+         9 postagens de imagem mais recentes das seis contas dele (@apsique, @violinonas, @tatuapele,
+         @prasinalizar, @salvarimagem e @desejonas — este com filtro: nada sem camisa ou sem roupa),
+         da mais recente para a mais antiga, um quadro por postagem: carrossel entra só com a capa,
+         vídeo e reel não entram. Cada foto liga à postagem original. Coleta e origem de cada quadro:
+         instagram-candidatas/metodo-recentes-2/MANIFESTO.md. -->
+    <div class="metodo__janela">
+      <ol class="metodo__tira">
+        <li class="quadro"><a href="https://www.instagram.com/p/DhEM8VrCbtw/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-01.webp" alt="@apsique — cartão sobre mudança de paradigmas e articulação do conhecimento, 12/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/DhEM7q0Cc3N/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-02.webp" alt="@apsique — cartão-convite à psicoterapia, sobre a imagem que criamos do outro, 12/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/DgyNI4nic2d/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-03.webp" alt="@apsique — capa do carrossel sobre interrupção e descanso, com citação de Fernando Sabino, 12/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/Dgqc_XkCTyi/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-04.webp" alt="@apsique — capa do carrossel sobre a atualização científica do TDAH, 12/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/DgD_DVNGOZt/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-05.webp" alt="@violinonas — capa do carrossel: Jonas tocando violino no Arca Studio, foto de Noé Neto, 11/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/Df7_3sjiQX2/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-06.webp" alt="@apsique — capa do carrossel sobre desejos e liberdade, sem caber em moldes, 11/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/Df5ixX3o3aS/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-07.webp" alt="@apsique — capa do carrossel-convite aos Encontros Não-Mono, 3ª edição (amor e revolução), 11/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/Dfu9Sx6o5lA/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-08.webp" alt="@apsique — capa do carrossel-convite à roda de conversa Não-Mono, 11/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/Dfuv266FQYX/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-09.webp" alt="@apsique — capa do carrossel sobre as novas parcerias da A Psiquê, 11/2026" loading="lazy" /></a></li>
+      </ol>
+    </div>
+    <!-- a régua: uma etapa por quadro; a frase aparece quando o quadro dela passa pelo meio -->
+    <div class="regua">
+      <div class="regua__fio"><i></i></div>
+      <ol class="regua__etapas">
+        <li class="etapa"><span class="etapa__nome">01 Identificar</span><span class="etapa__frase">Escutar o que se apresenta, no corpo e na fala.</span></li>
+        <li class="etapa"><span class="etapa__nome">02 Elaborar</span><span class="etapa__frase">Dar forma ao que foi escutado: em palavras, em imagens, em sons.</span></li>
+        <li class="etapa"><span class="etapa__nome">03 Transformar</span><span class="etapa__frase">Sustentar o trabalho até que algo se desloque.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+    <section class="indice" id="indice" aria-labelledby="indice-titulo">
+  <header class="indice__topo">
+    <h2 class="indice__titulo" id="indice-titulo">Todos os trabalhos</h2>
+    <!-- Os filtros: data-filtro="todos" mostra tudo; os outros mostram as linhas com o mesmo data-cat -->
+    <div class="indice__filtros" role="group" aria-label="Filtrar por frente">
+      <button class="pilula pilula--tinta" data-filtro="todos" aria-pressed="true">Todos</button>
+      <button class="pilula" data-filtro="psicoterapia" aria-pressed="false">Psicoterapia</button>
+      <button class="pilula" data-filtro="musica" aria-pressed="false">Música</button>
+      <button class="pilula" data-filtro="escrita" aria-pressed="false">Escrita</button>
+      <button class="pilula" data-filtro="cenicas" aria-pressed="false">Artes cênicas</button>
+      <button class="pilula" data-filtro="visuais" aria-pressed="false">Artes visuais</button>
+      <button class="pilula" data-filtro="formacao" aria-pressed="false">Formação</button>
+    </div>
+  </header>
+  <!-- Uma linha por item da trajetória (trabalhos e currículo), em ordem cronológica crescente: período (no formato
+       rico — "desde AAAA" para o que segue, "AAAA–AAAA" para o encerrado, "AAAA" para o marco pontual), nome, frente,
+       cidade, o filtro em data-cat, a foto e a descrição. Os itens sem ano confirmado ficam no fim, com "—".
+       A descrição nasce recolhida e se revela embaixo da linha: no hover com o mouse, e no toque pelo primeiro
+       toque na linha (a classe .aberta, via indice.js). A foto aparece pequena na linha no celular e grande,
+       seguindo o cursor, no computador — nos dois casos, um círculo cortado no meio da foto. -->
+  <ul class="indice__lista">
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">2007</span>
+      <span class="linha__cliente">Início dos estudos de música</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/violino.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Violino com Carla Cadêlha, no Conservatório Pernambucano de Música.</span></span>
+    </li>
+    <li class="linha" data-cat="musica" tabindex="0">
+      <span class="linha__ano">2010–<wbr />2011</span>
+      <span class="linha__cliente">Orquestra Sinfônica Jovem do CPM</span>
+      <span class="linha__disciplina">Música</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/orquestra.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Violinista, sob regência de José Renato Accioly.</span></span>
+    </li>
+    <li class="linha" data-cat="musica" tabindex="0">
+      <span class="linha__ano">2010–<wbr />2023</span>
+      <span class="linha__cliente">Grupo Allegretto</span>
+      <span class="linha__disciplina">Música</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/gamba.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Viola da gamba no grupo de música antiga dirigido por Alberto Guerra.</span></span>
+    </li>
+    <li class="linha" data-cat="musica" tabindex="0">
+      <span class="linha__ano">2010–<wbr />2012</span>
+      <span class="linha__cliente">Ensemble Barroco Sonoro Ofício</span>
+      <span class="linha__disciplina">Música</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/musica.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Música antiga, sob direção do maestro Sérgio Dias.</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">2010–<wbr />2014</span>
+      <span class="linha__cliente">Curso Técnico em Violino — CPM</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/violino.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Cursado e não concluído.</span></span>
+    </li>
+    <li class="linha" data-cat="musica" tabindex="0">
+      <span class="linha__ano">2011–<wbr />2012</span>
+      <span class="linha__cliente">Orquestra de Câmara da UFPE</span>
+      <span class="linha__disciplina">Música</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/musica.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Violinista; em 2012, a série de concertos de Brandemburgo.</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">2012–<wbr />2016</span>
+      <span class="linha__cliente">Graduação em Psicologia — UNIFAFIRE</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/sobre.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>A formação de base da prática clínica.</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">2012–<wbr />2016</span>
+      <span class="linha__cliente">Eventos acadêmicos</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/heroi.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Congressos de iniciação científica, Encontros Nietzsche, CineClube FAFIRE, entre outros.</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">2015</span>
+      <span class="linha__cliente">Minicurso Nietzsche — UNICAP</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/escrita.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Formação complementar na UNICAP.</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">2016</span>
+      <span class="linha__cliente">Monitoria de Psicopatologia II</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/consultorio.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Monitor prático e teórico no Hospital Psiquiátrico Ulysses Pernambucano (HUP).</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">2016</span>
+      <span class="linha__cliente">Estágios em psicologia</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/sala1.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>CEPARVS, CERVAC e Clínica Paula Frassinetti: clínica, violência sexual e doméstica, deficiência.</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">2016</span>
+      <span class="linha__cliente">TCC — Corpo e Nietzsche</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/escrita.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>"Corpo: relações entre a Gestalt-terapia e a filosofia nietzschiana", orientação de José Hermes de Azevedo Júnior.</span></span>
+    </li>
+    <li class="linha" data-cat="cenicas" tabindex="0">
+      <span class="linha__ano">Desde 2013</span>
+      <span class="linha__cliente">DIG</span>
+      <span class="linha__disciplina">Artes cênicas</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/ophelia.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Ator e dançarino na companhia; Café e Katastrophé, direção de Pollyanna Monteiro e Paulo Michelotto.</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">2017</span>
+      <span class="linha__cliente">Início da trajetória profissional</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/psicoterapia.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>O ano em que a prática começa a se projetar; a clínica vem em 2019.</span></span>
+    </li>
+    <li class="linha" data-cat="visuais" tabindex="0">
+      <span class="linha__ano">Desde 2018</span>
+      <span class="linha__cliente">Tatuagem autoral</span>
+      <span class="linha__disciplina">Artes visuais</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/tatuagem.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Handpoke e desenho autoral, na <a href="https://www.instagram.com/tatuapele/" target="_blank" rel="noopener">@tatuapele</a>.</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">2019</span>
+      <span class="linha__cliente">CRP 02/22025</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">Pernambuco</span>
+      <img class="linha__mini" src="./trabalhos/heroi.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>O registro profissional de psicólogo.</span></span>
+    </li>
+    <li class="linha" data-cat="psicoterapia" tabindex="0">
+      <span class="linha__ano">Desde 2019</span>
+      <span class="linha__cliente">Consultório particular</span>
+      <span class="linha__disciplina">Psicoterapia</span>
+      <span class="linha__cidade">Recife e on-line</span>
+      <img class="linha__mini" src="./trabalhos/psicoterapia.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Psicoterapia de orientação psicanalítica, em Recife e on-line.</span></span>
+    </li>
+    <li class="linha" data-cat="psicoterapia" tabindex="0">
+      <span class="linha__ano">2019–<wbr />2020</span>
+      <span class="linha__cliente">Programa ATITUDE</span>
+      <span class="linha__disciplina">Psicologia social</span>
+      <span class="linha__cidade">Pernambuco</span>
+      <img class="linha__mini" src="./trabalhos/consultorio.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Técnico social em psicologia (SPVD), no Centro de Prevenção às Dependências.</span></span>
+    </li>
+    <li class="linha" data-cat="psicoterapia" tabindex="0">
+      <span class="linha__ano">Desde 2021</span>
+      <span class="linha__cliente">APSIQUÊ</span>
+      <span class="linha__disciplina">Psicoterapia</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/apsique.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>O espaço de psicologia, arte e cultura na Galeria Joana d'Arc; desde agosto de 2026, em sociedade com Raiza Cardoso. <a href="https://www.instagram.com/apsique.cultura/" target="_blank" rel="noopener">@apsique.cultura</a></span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">Desde 2023</span>
+      <span class="linha__cliente">Aprofundamento em psicanálise</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">—</span>
+      <img class="linha__mini" src="./trabalhos/psicoterapia.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>A formação continuada que sustenta a clínica hoje.</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">Desde 2023</span>
+      <span class="linha__cliente">Pós-graduação — FAMEESP</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">—</span>
+      <img class="linha__mini" src="./trabalhos/sobre.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Semiótica e Análise do Discurso; atualmente trancada.</span></span>
+    </li>
+    <li class="linha" data-cat="escrita" tabindex="0">
+      <span class="linha__ano">Desde 2024</span>
+      <span class="linha__cliente">Desejo Instinto</span>
+      <span class="linha__disciplina">Escrita</span>
+      <span class="linha__cidade">On-line</span>
+      <img class="linha__mini" src="./trabalhos/escrita.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>A newsletter no <a href="https://desejoinstinto.substack.com" target="_blank" rel="noopener">Substack</a>: corpo, silêncio e linguagem.</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">2026</span>
+      <span class="linha__cliente">Semana da Música Antiga</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">—</span>
+      <img class="linha__mini" src="./trabalhos/violino.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Participação no evento.</span></span>
+    </li>
+    <li class="linha" data-cat="musica" tabindex="0">
+      <span class="linha__ano">Desde 2026</span>
+      <span class="linha__cliente">Komma</span>
+      <span class="linha__disciplina">Música</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/komma.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>O aplicativo de afinador e metrônomo, em construção. <a href="https://www.instagram.com/komma.tuner/" target="_blank" rel="noopener">@komma.tuner</a></span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">Desde 2026</span>
+      <span class="linha__cliente">Estudos de violino — CPM</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/violino.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Retorno ao violino no Conservatório Pernambucano de Música, desde agosto de 2026, com a professora Denise Amorim. <a href="https://www.instagram.com/violinonas/" target="_blank" rel="noopener">@violinonas</a></span></span>
+    </li>
+    <li class="linha" data-cat="visuais" tabindex="0">
+      <span class="linha__ano">Desde 2026</span>
+      <span class="linha__cliente">Artes visuais — @prasinalizar</span>
+      <span class="linha__disciplina">Artes visuais</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/pastel.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Desenho e pastel oleoso, na <a href="https://www.instagram.com/prasinalizar/" target="_blank" rel="noopener">@prasinalizar</a>.</span></span>
+    </li>
+    <li class="linha" data-cat="visuais" tabindex="0">
+      <span class="linha__ano">—</span>
+      <span class="linha__cliente">Fotografia autoral</span>
+      <span class="linha__disciplina">Artes visuais</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/fotografia.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Ensaios autorais e books, pessoais e corporativos. <a href="./fotografia.html">Portfólio completo de fotografia</a> <a href="https://www.instagram.com/salvarimagem/" target="_blank" rel="noopener">@salvarimagem</a></span></span>
+    </li>
+    <li class="linha" data-cat="psicoterapia" tabindex="0">
+      <span class="linha__ano">—</span>
+      <span class="linha__cliente">Encontros Não-Mono</span>
+      <span class="linha__disciplina">Psicoterapia</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/encontros.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Rodas de conversa sobre não monogamia, na APSIQUÊ (Galeria Joana d'Arc). <a href="https://www.instagram.com/apsique/" target="_blank" rel="noopener">@apsique</a></span></span>
+    </li>
+    <li class="linha" data-cat="cenicas" tabindex="0">
+      <span class="linha__ano">—</span>
+      <span class="linha__cliente">Risco! Experimental</span>
+      <span class="linha__disciplina">Artes cênicas</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/risco.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Modelo vivo no grupo de estudo e experimentação do corpo; direção de Bruna Rafaella Ferrer e Vi Brasil.</span></span>
+    </li>
+    <li class="linha" data-cat="musica" tabindex="0">
+      <span class="linha__ano">—</span>
+      <span class="linha__cliente">Composição</span>
+      <span class="linha__disciplina">Música</span>
+      <span class="linha__cidade">—</span>
+      <img class="linha__mini" src="./trabalhos/composicao.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Composição autoral; obra registrada: "Híbrido" (2024), criação conjunta com Van Drunen.</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">—</span>
+      <span class="linha__cliente">Encontros de Música Antiga</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/orquestra.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Edições VII a X — violino barroco, dança barroca e viola da gamba, com Raquel Aranha, Xavier Julien-Laferrière e Mário Orlando.</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">—</span>
+      <span class="linha__cliente">Mostras de Instrumentos Históricos</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/gamba.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>III Mostra: oficina de viola da gamba com Cecília Aprigliano; IV Mostra: classe de violino barroco com Raquel Aranha.</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">—</span>
+      <span class="linha__cliente">Design de Interiores — ESUDA</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">—</span>
+      <img class="linha__mini" src="./trabalhos/sobre.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Graduando em Design de Interiores na Faculdade de Ciências Humanas ESUDA.</span></span>
+    </li>
+    <li class="linha" data-cat="formacao" tabindex="0">
+      <span class="linha__ano">—</span>
+      <span class="linha__cliente">Nietzsche como Psicólogo</span>
+      <span class="linha__disciplina">Formação</span>
+      <span class="linha__cidade">—</span>
+      <img class="linha__mini" src="./trabalhos/escrita.webp" alt="" loading="lazy" />
+      <span class="linha__desc"><span>Curso complementar de filosofia, 8h, na Razão Inadequada.</span></span>
+    </li>
+  </ul>
+  <!-- o número antes de "de 34" é a contagem das linhas visíveis, feita pelo indice.js -->
+  <p class="indice__conta"><span data-conta>34</span> de 34 itens</p>
+  <figure class="indice__foto" aria-hidden="true"><img alt="" /></figure>
+</section>
+
+    <section class="contato" id="contato" aria-labelledby="contato-titulo">
+  <!-- Trabalhos flutuando atrás da frase, como um eco do túnel. Cada foto: --x e --y (o lugar, em % da área),
+       --w (a largura) e --p (a profundidade, de 0 longe a 1 perto: perto fica maior, nítida e anda mais com a rolagem). -->
+  <div class="contato__ceu" aria-hidden="true">
+    <img class="flutua" src="./trabalhos/galeria5.webp" alt="" loading="lazy" style="--x: 9%; --y: 16%; --w: 14; --p: 0.95" />
+    <img class="flutua" src="./trabalhos/rio.webp" alt="" loading="lazy" style="--x: 88%; --y: 26%; --w: 13; --p: 1" />
+    <img class="flutua" src="./trabalhos/heroi.webp" alt="" loading="lazy" style="--x: 71%; --y: 4%; --w: 8; --p: 0.7" />
+    <img class="flutua" src="./trabalhos/sala1.webp" alt="" loading="lazy" style="--x: 69%; --y: 58%; --w: 7.5; --p: 0.6" />
+    <img class="flutua" src="./trabalhos/galeria1.webp" alt="" loading="lazy" style="--x: 78%; --y: 42%; --w: 6.5; --p: 0.5" />
+    <img class="flutua" src="./trabalhos/sobre.webp" alt="" loading="lazy" style="--x: 23%; --y: 6%; --w: 6; --p: 0.4" />
+    <img class="flutua" src="./trabalhos/galeria3.webp" alt="" loading="lazy" style="--x: 25%; --y: 52%; --w: 5.5; --p: 0.4" />
+    <img class="flutua" src="./trabalhos/espaco2.webp" alt="" loading="lazy" style="--x: 39%; --y: 8%; --w: 4.5; --p: 0.3" />
+    <img class="flutua" src="./trabalhos/galeria4.webp" alt="" loading="lazy" style="--x: 58%; --y: 12%; --w: 4.5; --p: 0.3" />
+    <img class="flutua" src="./trabalhos/consultorio.webp" alt="" loading="lazy" style="--x: 13%; --y: 64%; --w: 5; --p: 0.35" />
+    <img class="flutua" src="./trabalhos/musica.webp" alt="" loading="lazy" style="--x: 97%; --y: 6%; --w: 6; --p: 0.5" />
+    <img class="flutua" src="./trabalhos/escrita.webp" alt="" loading="lazy" style="--x: 36%; --y: 66%; --w: 3.5; --p: 0.25" />
+    <img class="flutua" src="./trabalhos/fotografia.webp" alt="" loading="lazy" style="--x: 60%; --y: 70%; --w: 4; --p: 0.3" />
+    <img class="flutua" src="./trabalhos/psique3.webp" alt="" loading="lazy" style="--x: 3%; --y: 48%; --w: 6; --p: 0.55" />
+  </div>
+  <figure class="citacao">
+    <blockquote><span class="citacao__linha">Entre corpo, silêncio e linguagem,</span> <span class="citacao__linha">há uma força que nos move.</span> <span class="citacao__linha">Chamamos de <span class="citacao__destaque">desejo</span>. Chamamos de <span class="citacao__destaque">instinto</span>.</span></blockquote>
+  </figure>
+  <footer class="rodape">
+    <div class="rodape__colunas">
+      <div class="rodape__convite">
+        <h2 id="contato-titulo">Tem um trabalho para conversar?</h2>
+        <a class="pilula pilula--tinta" href="https://api.whatsapp.com/send/?phone=5581998265575&text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Falar no WhatsApp</a>
+      </div>
+      <address class="rodape__endereco">
+        <a href="mailto:contatojonasaraujo@gmail.com">contatojonasaraujo@gmail.com</a>
+        <span>Av. Herculano Bandeira, 513 · Pina, Recife</span>
+        <a href="./curriculo-jonas-araujo.pdf" download="Currículo Jonas Araújo.pdf">Baixar currículo (pdf)</a>
+      </address>
+      <ul class="rodape__redes">
+        <li><a href="https://www.instagram.com/desejonas/">@desejonas</a></li>
+        <li><a href="https://www.instagram.com/apsique/">@apsique</a></li>
+        <li><a href="https://www.instagram.com/apsique.cultura/">@apsique.cultura</a></li>
+        <li><a href="https://www.instagram.com/salvarimagem/">@salvarimagem</a></li>
+        <li><a href="https://www.instagram.com/violinonas/">@violinonas</a></li>
+        <li><a href="https://www.instagram.com/tatuapele/">@tatuapele</a></li>
+        <li><a href="https://www.instagram.com/prasinalizar/">@prasinalizar</a></li>
+        <li><a href="https://www.instagram.com/komma.tuner/">@komma.tuner</a></li>
+      </ul>
+    </div>
+    <div class="rodape__marca" aria-hidden="true"><div class="rodape__marca-in"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Geist Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.04em" textLength="1000" lengthAdjust="spacing" fill="currentColor">Jonas Araújo</text></svg>
+</div></div>
+  </footer>
+</section>
+
+  </main>
+</body>
+</html>
