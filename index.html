@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Jonas Araújo | Psicologia e Arte</title>
   <meta name="description" content="Artista multidisciplinar e psicólogo de formação, com investigação do corpo, do desejo e da experiência como matéria de criação. Psicoterapia, fotografia, música e escrita — Recife e on-line." />
+  <meta property="og:title" content="Jonas Araújo | Psicologia e Arte" />
+  <meta property="og:description" content="Artista multidisciplinar e psicólogo de formação, com investigação do corpo, do desejo e da experiência como matéria de criação. Psicoterapia, fotografia, música e escrita — Recife e on-line." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://portfolio.jonasaraujo.com/" />
+  <meta property="og:image" content="https://portfolio.jonasaraujo.com/fotografia/bio.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jonas Araújo | Psicologia e Arte" />
+  <meta name="twitter:description" content="Artista multidisciplinar e psicólogo de formação, com investigação do corpo, do desejo e da experiência como matéria de criação. Psicoterapia, fotografia, música e escrita — Recife e on-line." />
+  <meta name="twitter:image" content="https://portfolio.jonasaraujo.com/fotografia/bio.jpg" />
   <meta name="theme-color" content="#f8f4ef" />
   <link rel="icon" sizes="192x192" href="./favicon-wix-192.jpg" type="image/jpeg" />
   <link rel="shortcut icon" sizes="32x32" href="./favicon-wix-32.jpg" type="image/jpeg" />
@@ -44,9 +53,9 @@
   </script>
   <style>body{margin:0}</style>
   <link rel="preload" as="image" href="./trabalhos/psicoterapia.webp" />
-  <script type="module" crossorigin src="./assets/main-DYTwA42d.js"></script>
+  <script type="module" crossorigin src="./assets/main-DuexVGJG.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/nav-DE4CDXOt.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-BQKjotQ5.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-D0WKcUs4.css">
 </head>
 <body>
   <!-- o início da página (o link do wordmark): fora do túnel, que fica preso e mudaria o ponto de chegada -->
@@ -63,6 +72,7 @@
         <a href="./psicologia.html">Psicologia</a>
         <a href="./fotografia.html">Fotografia</a>
         <a href="./musica.html">Música</a>
+        <a href="./escrita.html">Escrita</a>
         <a href="./artes-cenicas.html">Artes cênicas</a>
         <a href="./artes-visuais.html">Artes visuais</a>
       </div>
@@ -101,7 +111,7 @@
   </div>
 
   <!-- Os cases em destaque, na ordem do túnel. Cada um sai da parede, cobre a tela e vira a abertura do case.
-       A foto do case é o <img> (paisagem 3:2, 1500 px de largura ou mais; outra proporção é cortada no meio).
+       A foto do case é a tag de imagem do artigo (paisagem 3:2, 1500 px de largura ou mais; outra proporção é cortada no meio).
        Qualquer quantidade: o túnel fica mais longo ou mais curto, e o "01 / 04" se refaz sozinho. -->
   <div class="tunel__casos" id="projetos">
     <article class="caso">
@@ -170,7 +180,13 @@
     <!-- A bio completa, no mesmo sistema tipográfico da seção. Cada parágrafo que fecha com uma palavra
          data-ancora="N" (3 a 9) recebe o fio da nota N da margem — a âncora é sempre a última palavra do
          parágrafo, para o fio sair do fim da linha, como no manifesto. -->
-    <div class="estudio__bio">
+    <!-- O retrato dele ao lado da bio: a foto em P&B que era o bloco da bio da página Fotografia
+         (pedido do Jonas, 2026-12-21 — o bloco saiu de lá e a foto veio para cá). A foto fica à
+         esquerda, alinhada à margem da seção, e a bio corre à direita dela; no celular, ela empilha
+         acima do texto. É só a foto: nenhuma palavra da bio muda. -->
+    <div class="estudio__bio-bloco">
+      <figure class="estudio__retrato"><img src="./fotografia/bio.jpg" alt="Retrato de Jonas Araújo em preto e branco" width="1000" height="1500" draggable="false" loading="lazy" decoding="async" /></figure>
+      <div class="estudio__bio">
       <p>Comecei pela música. Em 2007, passei a estudar violino no Conservatório Pernambucano de Música, o CPM, com a professora <span data-ancora="3">Carla Cadêlha</span>.</p>
       <p>Do estudo, passei às orquestras: a Orquestra Sinfônica Jovem do CPM, de 2009 a 2011, e a Orquestra de Câmara da UFPE, de 2012 a 2013 — com ela, a série dos Concertos de Brandemburgo, em 2012. E foi o tempo da música antiga: os Encontros de Música Antiga de Recife e Olinda, o Ensemble Barroco Sonoro Ofício e, de 2010 a 2023, o Grupo Allegretto, onde toquei viola da <span data-ancora="4">gamba</span>.</p>
       <p>O corpo também foi para o palco. Desde 2013, sou ator e dançarino na DIG, companhia de teatro e dança pós-contemporânea dirigida por Pollyanna Monteiro e Paulo Michelotto — <em>Café</em>, uma homenagem a Pina Bausch, e <em>Katastrophé</em>, a partir de Samuel Beckett. No Risco! Experimental, dirigido por Bruna Rafaella Ferrer e Vi Brasil, participo como modelo vivo: desenho, modelagem e performance do corpo.</p>
@@ -180,6 +196,7 @@
       <p>A formação não parou: desde 2023, aprofundo os estudos em psicanálise; a pós-graduação em Semiótica e Análise do Discurso, na FAMEESP, comecei em 2023; e na ESUDA, sou graduando em Design de Interiores. Em agosto de 2026, voltei a estudar violino no CPM, com a professora Denise Amorim.</p>
       <p>Fora da clínica, o trabalho continua com as mãos e com a imagem: fotografo e tatuo — a tatuagem autoral, em handpoke, desde 2018. Na escrita, mantenho desde 2024 uma newsletter sobre corpo, silêncio e linguagem: o <span data-ancora="8">Desejo Instinto</span>.</p>
       <p>A música, por fim, virou também ferramenta: desde 2026, desenvolvo um afinador e metrônomo — o <span data-ancora="9">Komma</span>.</p>
+      </div>
     </div>
     <!-- uma bolinha por frente de trabalho; as cores vêm de --cor-equipe-1 a 6 (tokens.css) -->
     <ul class="estudio__equipe" aria-label="As frentes de trabalho">
