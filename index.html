@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jonas Araújo · psicólogo e artista</title>
+  <meta name="description" content="Artista multidisciplinar e psicólogo de formação, com investigação do corpo, do desejo e da experiência como matéria de criação. Psicoterapia, fotografia, música e escrita — Recife e on-line." />
+  <meta name="theme-color" content="#f8f4ef" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <!-- primeira pintura: nunca a página crua. O tema (?tema=) e a cor de fundo ligam aqui, antes de qualquer arquivo;
+       a folha do site vem em <link> (segura a pintura até chegar), nunca pelo JS. Ao trocar a paleta em tokens.css,
+       troque aqui a cor do tema padrão (a --cor-fundo). -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      // a --cor-fundo de cada tema: o fundo da primeira pintura e a cor do navegador no celular
+      var temas = { padrao: '#f8f4ef', amarelo: '#ecd9b9' };
+      var t = new URLSearchParams(location.search).get('tema');
+      if (!temas[t]) t = 'padrao';
+      if (t !== 'padrao') d.dataset.tema = t;
+      d.style.backgroundColor = temas[t];
+      document.querySelector('meta[name="theme-color"]').content = temas[t];
+    })();
+  </script>
+  <style>body{margin:0}</style>
+  <link rel="preload" as="image" href="./trabalhos/psicoterapia.webp" />
+  <script type="module" crossorigin src="./assets/index-BWOPCh-i.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DCRxy0Pl.css">
+</head>
+<body>
+  <!-- o início da página (o link do wordmark): fora do túnel, que fica preso e mudaria o ponto de chegada -->
+  <span id="topo" aria-hidden="true"></span>
+  <header class="nav">
+  <a class="nav__marca" href="#topo" aria-label="Jonas Araújo, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Geist Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.04em" textLength="1000" lengthAdjust="spacing" fill="currentColor">jonas araújo</text></svg>
+</a>
+  <nav class="nav__links" aria-label="Principal">
+    <a class="pilula" href="#indice">Trabalhos</a>
+    <a class="pilula" href="#estudio">Sobre</a>
+    <a class="pilula" href="#contato">Contato</a>
+  </nav>
+</header>
+
+  <main>
+    <section class="tunel" aria-label="Trabalhos de Jonas Araújo">
+  <canvas class="tunel__cena" aria-hidden="true"></canvas>
+
+  <div class="tunel__hero">
+    <h1 class="tunel__frase">O corpo como matéria<br />de criação e de escuta.</h1>
+    <div class="tunel__marca" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Geist Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.04em" textLength="1000" lengthAdjust="spacing" fill="currentColor">jonas araújo</text></svg>
+</div>
+    <p class="tunel__dica">Role para entrar</p>
+    <p class="tunel__local">Recife e on-line · desde 2007</p>
+  </div>
+
+  <!-- Os cases em destaque, na ordem do túnel. Cada um sai da parede, cobre a tela e vira a abertura do case.
+       A foto do case é o <img> (paisagem 3:2, 1500 px de largura ou mais; outra proporção é cortada no meio).
+       Qualquer quantidade: o túnel fica mais longo ou mais curto, e o "01 / 04" se refaz sozinho. -->
+  <div class="tunel__casos" id="projetos">
+    <article class="caso">
+      <img class="caso__foto" src="./trabalhos/psicoterapia.webp" alt="A sala de atendimento: sofá laranja, luminária colorida e parede de tijolos" hidden />
+      <p class="caso__num">01 / 04</p>
+      <div class="caso__texto">
+        <p class="caso__meta"><span>2019</span><span>Clínica psicanalítica</span><span>Recife e on-line</span></p>
+        <h2 class="caso__cliente">Psicoterapia</h2>
+        <p class="caso__resumo">Escuta orientada pela psicanálise, em sessões de 50 minutos. Adultos, casais e público LGBT, no consultório e por vídeo.</p>
+      </div>
+    </article>
+    <article class="caso">
+      <img class="caso__foto" src="./trabalhos/fotografia.webp" alt="Vista do centro do Recife, com o prédio dos Correios e o mar ao fundo" hidden />
+      <p class="caso__num">02 / 04</p>
+      <div class="caso__texto">
+        <p class="caso__meta"><span>Fotografia autoral</span><span>Recife</span></p>
+        <h2 class="caso__cliente">Fotografia</h2>
+        <p class="caso__resumo">O encontro entre olhar e corpo: ensaios autorais e books em estúdio.</p>
+      </div>
+    </article>
+    <article class="caso">
+      <img class="caso__foto" src="./trabalhos/musica.webp" alt="Detalhe da voluta de um violino" hidden />
+      <p class="caso__num">03 / 04</p>
+      <div class="caso__texto">
+        <p class="caso__meta"><span>2007</span><span>Violino e composição</span><span>Recife</span></p>
+        <h2 class="caso__cliente">Música</h2>
+        <p class="caso__resumo">Uma prática que começa em 2007, no Conservatório Pernambucano de Música: do violino barroco e da viola da gamba à composição.</p>
+      </div>
+    </article>
+    <article class="caso">
+      <img class="caso__foto" src="./trabalhos/escrita.webp" alt="Mesa de trabalho com máquina de escrever, notebook e luminária" hidden />
+      <p class="caso__num">04 / 04</p>
+      <div class="caso__texto">
+        <p class="caso__meta"><span>2024</span><span>Newsletter e ensaio</span><span>On-line</span></p>
+        <h2 class="caso__cliente">Escrita</h2>
+        <p class="caso__resumo">Desejo Instinto, a newsletter no Substack: textos sobre corpo, silêncio e linguagem.</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="tunel__fundo">
+    <p class="tunel__fundo-frase">Quatro frentes.</p>
+    <a class="pilula pilula--tinta" href="#indice">Ver todos os trabalhos</a>
+  </div>
+
+  <div class="tunel__progresso" aria-hidden="true"><i></i></div>
+
+  <!-- As fotos das paredes do túnel (não aparecem na página: o túnel as espalha em 3D). Qualquer quantidade, de 12 em
+       diante; cada uma aparece duas ou três vezes, em ângulos diferentes. A proporção vem do próprio arquivo
+       (misture 3:2, 1:1 e 4:5, com 700 a 800 px no lado maior). -->
+  <div class="tunel__paredes" hidden>
+    <img src="./trabalhos/consultorio.webp" alt="" />
+    <img src="./trabalhos/espaco2.webp" alt="" />
+    <img src="./trabalhos/espaco3.webp" alt="" />
+    <img src="./trabalhos/galeria1.webp" alt="" />
+    <img src="./trabalhos/galeria3.webp" alt="" />
+    <img src="./trabalhos/galeria4.webp" alt="" />
+    <img src="./trabalhos/galeria5.webp" alt="" />
+    <img src="./trabalhos/heroi.webp" alt="" />
+    <img src="./trabalhos/psique2.webp" alt="" />
+    <img src="./trabalhos/psique3.webp" alt="" />
+    <img src="./trabalhos/rio.webp" alt="" />
+    <img src="./trabalhos/sala1.webp" alt="" />
+    <img src="./trabalhos/sala2.webp" alt="" />
+    <img src="./trabalhos/sobre.webp" alt="" />
+  </div>
+</section>
+
+    <section class="estudio" id="estudio" aria-labelledby="estudio-titulo">
+  <div class="estudio__texto">
+    <p class="rotulo" id="estudio-titulo">Sobre</p>
+    <!-- O manifesto. As palavras com data-ancora="0", "1", "2" são as que recebem o fio da nota de mesmo número, na
+         margem. Uma palavra pode virar foto dentro da linha: o <span class="palavra-foto"> com a foto (o recorte vai em
+         object-position) e a palavra para o leitor de tela. -->
+    <p class="estudio__manifesto">
+      Sou Jonas Araújo, <span data-ancora="2">psicólogo</span> e <span data-ancora="0">artista</span>.
+      Trabalho com o corpo, a linguagem e o desejo como matéria de criação —
+      na <span data-ancora="1">clínica</span>, na
+      <span class="palavra-foto"><img src="./trabalhos/fotografia.webp" alt="" style="object-position:50% 50%" loading="lazy" /><span class="so-leitor">fotografia</span></span>,
+      na <span class="palavra-foto"><img src="./trabalhos/musica.webp" alt="" style="object-position:50% 50%" loading="lazy" /><span class="so-leitor">música</span></span>
+      e na escrita.
+    </p>
+    <!-- uma bolinha por frente de trabalho; as cores vêm de --cor-equipe-1 a 6 (tokens.css) -->
+    <ul class="estudio__equipe" aria-label="As frentes de trabalho">
+      <li aria-label="Psicoterapia"></li>
+      <li aria-label="Fotografia"></li>
+      <li aria-label="Música"></li>
+      <li aria-label="Escrita"></li>
+      <li aria-label="Teatro e dança"></li>
+      <li aria-label="Artes visuais"></li>
+    </ul>
+  </div>
+  <!-- as notas da margem: a nota data-nota="N" se liga por um fio à palavra data-ancora="N" do manifesto -->
+  <aside class="estudio__margem" aria-label="Notas">
+    <p class="nota" data-nota="0">desde 2007</p>
+    <p class="nota" data-nota="1">Recife e on-line</p>
+    <p class="nota" data-nota="2">CRP 02/22025</p>
+  </aside>
+  <svg class="estudio__fios" aria-hidden="true"></svg>
+</section>
+
+    <section class="metodo" aria-labelledby="metodo-titulo">
+  <div class="metodo__palco">
+    <h2 class="metodo__titulo" id="metodo-titulo">Como eu trabalho</h2>
+    <!-- A tira: um quadro 3:4 por etapa da régua, na mesma ordem. Um quadro é uma foto ou um desenho
+         (o do meio é o símbolo da logo amarela na grade de construção, em SVG). -->
+    <div class="metodo__janela">
+      <ol class="metodo__tira">
+        <li class="quadro"><img src="./trabalhos/metodo-escuta.webp" alt="Jonas sentado no sofá do consultório, em posição de escuta" loading="lazy" /></li>
+        <li class="quadro quadro--grade">
+<svg class="grade" viewBox="0 0 400 560" aria-label="O símbolo da logo amarela na grade de construção">
+  <g class="grade__guias">
+    <line x1="200" y1="20" x2="200" y2="540" /><line x1="20" y1="150" x2="380" y2="150" />
+    <line x1="20" y1="280" x2="380" y2="280" /><line x1="20" y1="410" x2="380" y2="410" />
+    <line x1="80" y1="20" x2="80" y2="540" /><line x1="320" y1="20" x2="320" y2="540" />
+    <circle cx="200" cy="280" r="170" />
+  </g>
+  <g class="grade__forma">
+    <path transform="translate(29 166) scale(0.45)" d="M 372.9 7.1 L 374.7 5.5 L 376.5 4.4 L 378.2 3.8 L 380.0 3.5 L 381.8 3.8 L 383.5 4.4 L 385.3 5.5 L 387.1 7.1 L 750.9 372.9 L 752.5 374.7 L 753.6 376.5 L 754.3 378.2 L 754.5 380.0 L 754.3 381.8 L 753.6 383.6 L 752.6 385.4 L 751.0 387.2 L 643.0 498.8 L 641.2 500.4 L 639.5 501.5 L 637.7 502.2 L 636.0 502.4 L 634.2 502.2 L 632.5 501.6 L 630.7 500.5 L 628.9 498.9 L 515.1 385.1 L 513.3 383.5 L 511.5 382.4 L 509.8 381.8 L 508.0 381.5 L 506.2 381.8 L 504.5 382.4 L 502.7 383.5 L 500.9 385.1 L 387.1 498.9 L 385.3 500.5 L 383.5 501.6 L 381.8 502.2 L 380.0 502.5 L 378.2 502.3 L 376.4 501.6 L 374.7 500.5 L 372.9 499.0 L 258.1 385.0 L 256.3 383.5 L 254.6 382.4 L 252.8 381.7 L 251.0 381.5 L 249.2 381.8 L 247.5 382.4 L 245.7 383.5 L 243.9 385.1 L 130.1 498.9 L 128.3 500.5 L 126.5 501.6 L 124.8 502.2 L 123.0 502.4 L 121.3 502.2 L 119.5 501.5 L 117.8 500.4 L 116.0 498.8 L 7.0 387.2 L 5.5 385.4 L 4.4 383.6 L 3.7 381.8 L 3.5 380.0 L 3.7 378.2 L 4.4 376.5 L 5.5 374.7 L 7.1 372.9 Z" />
+  </g>
+</svg></li>
+        <li class="quadro"><img src="./trabalhos/metodo-violino.webp" alt="Jonas tocando violino" loading="lazy" /></li>
+      </ol>
+    </div>
+    <!-- a régua: uma etapa por quadro; a frase aparece quando o quadro dela passa pelo meio -->
+    <div class="regua">
+      <div class="regua__fio"><i></i></div>
+      <ol class="regua__etapas">
+        <li class="etapa"><span class="etapa__nome">01 Identificar</span><span class="etapa__frase">Escutar o que se apresenta, no corpo e na fala.</span></li>
+        <li class="etapa"><span class="etapa__nome">02 Elaborar</span><span class="etapa__frase">Dar forma ao que foi escutado: em palavras, em imagens, em sons.</span></li>
+        <li class="etapa"><span class="etapa__nome">03 Transformar</span><span class="etapa__frase">Sustentar o trabalho até que algo se desloque.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+    <section class="indice" id="indice" aria-labelledby="indice-titulo">
+  <header class="indice__topo">
+    <h2 class="indice__titulo" id="indice-titulo">Todos os trabalhos</h2>
+    <!-- Os filtros: data-filtro="todos" mostra tudo; os outros mostram as linhas com o mesmo data-cat -->
+    <div class="indice__filtros" role="group" aria-label="Filtrar por frente">
+      <button class="pilula pilula--tinta" data-filtro="todos" aria-pressed="true">Todos</button>
+      <button class="pilula" data-filtro="psicoterapia" aria-pressed="false">Psicoterapia</button>
+      <button class="pilula" data-filtro="fotografia" aria-pressed="false">Fotografia</button>
+      <button class="pilula" data-filtro="musica" aria-pressed="false">Música</button>
+      <button class="pilula" data-filtro="escrita" aria-pressed="false">Escrita</button>
+      <button class="pilula" data-filtro="cenicas" aria-pressed="false">Artes cênicas</button>
+    </div>
+  </header>
+  <!-- Uma linha por trabalho: ano, nome, frente, cidade, o filtro em data-cat e a foto. A foto aparece pequena
+       na linha no celular e grande, seguindo o cursor, no computador (retrato 4:5, cortada no meio). -->
+  <ul class="indice__lista">
+    <li class="linha" data-cat="psicoterapia" tabindex="0">
+      <span class="linha__ano">2026</span>
+      <span class="linha__cliente">APSIQUÊ</span>
+      <span class="linha__disciplina">Psicoterapia</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/apsique.webp" alt="" loading="lazy" />
+    </li>
+    <li class="linha" data-cat="musica" tabindex="0">
+      <span class="linha__ano">2026</span>
+      <span class="linha__cliente">Komma</span>
+      <span class="linha__disciplina">Música</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/komma.webp" alt="" loading="lazy" />
+    </li>
+    <li class="linha" data-cat="escrita" tabindex="0">
+      <span class="linha__ano">2024</span>
+      <span class="linha__cliente">Desejo Instinto</span>
+      <span class="linha__disciplina">Escrita</span>
+      <span class="linha__cidade">On-line</span>
+      <img class="linha__mini" src="./trabalhos/escrita.webp" alt="" loading="lazy" />
+    </li>
+    <li class="linha" data-cat="psicoterapia" tabindex="0">
+      <span class="linha__ano">2019</span>
+      <span class="linha__cliente">Consultório particular</span>
+      <span class="linha__disciplina">Psicoterapia</span>
+      <span class="linha__cidade">Recife e on-line</span>
+      <img class="linha__mini" src="./trabalhos/psicoterapia.webp" alt="" loading="lazy" />
+    </li>
+    <li class="linha" data-cat="cenicas" tabindex="0">
+      <span class="linha__ano">2016</span>
+      <span class="linha__cliente">DIG</span>
+      <span class="linha__disciplina">Artes cênicas</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/dig.webp" alt="" loading="lazy" />
+    </li>
+    <li class="linha" data-cat="musica" tabindex="0">
+      <span class="linha__ano">2010</span>
+      <span class="linha__cliente">Grupo Allegretto</span>
+      <span class="linha__disciplina">Música</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/musica.webp" alt="" loading="lazy" />
+    </li>
+    <li class="linha" data-cat="fotografia" tabindex="0">
+      <span class="linha__ano">—</span>
+      <span class="linha__cliente">Fotografia autoral</span>
+      <span class="linha__disciplina">Fotografia</span>
+      <span class="linha__cidade">Recife</span>
+      <img class="linha__mini" src="./trabalhos/fotografia.webp" alt="" loading="lazy" />
+    </li>
+  </ul>
+  <!-- o número antes de "de 7" é a contagem das linhas visíveis, feita pelo indice.js -->
+  <p class="indice__conta"><span data-conta>7</span> de 7 trabalhos</p>
+  <figure class="indice__foto" aria-hidden="true"><img alt="" /></figure>
+</section>
+
+    <section class="contato" id="contato" aria-labelledby="contato-titulo">
+  <!-- Trabalhos flutuando atrás da frase, como um eco do túnel. Cada foto: --x e --y (o lugar, em % da área),
+       --w (a largura) e --p (a profundidade, de 0 longe a 1 perto: perto fica maior, nítida e anda mais com a rolagem). -->
+  <div class="contato__ceu" aria-hidden="true">
+    <img class="flutua" src="./trabalhos/galeria5.webp" alt="" loading="lazy" style="--x: 9%; --y: 16%; --w: 14; --p: 0.95" />
+    <img class="flutua" src="./trabalhos/rio.webp" alt="" loading="lazy" style="--x: 88%; --y: 26%; --w: 13; --p: 1" />
+    <img class="flutua" src="./trabalhos/heroi.webp" alt="" loading="lazy" style="--x: 71%; --y: 4%; --w: 8; --p: 0.7" />
+    <img class="flutua" src="./trabalhos/sala1.webp" alt="" loading="lazy" style="--x: 69%; --y: 58%; --w: 7.5; --p: 0.6" />
+    <img class="flutua" src="./trabalhos/galeria1.webp" alt="" loading="lazy" style="--x: 78%; --y: 42%; --w: 6.5; --p: 0.5" />
+    <img class="flutua" src="./trabalhos/sobre.webp" alt="" loading="lazy" style="--x: 23%; --y: 6%; --w: 6; --p: 0.4" />
+    <img class="flutua" src="./trabalhos/galeria3.webp" alt="" loading="lazy" style="--x: 25%; --y: 52%; --w: 5.5; --p: 0.4" />
+    <img class="flutua" src="./trabalhos/espaco2.webp" alt="" loading="lazy" style="--x: 39%; --y: 8%; --w: 4.5; --p: 0.3" />
+    <img class="flutua" src="./trabalhos/galeria4.webp" alt="" loading="lazy" style="--x: 58%; --y: 12%; --w: 4.5; --p: 0.3" />
+    <img class="flutua" src="./trabalhos/consultorio.webp" alt="" loading="lazy" style="--x: 13%; --y: 64%; --w: 5; --p: 0.35" />
+    <img class="flutua" src="./trabalhos/musica.webp" alt="" loading="lazy" style="--x: 97%; --y: 6%; --w: 6; --p: 0.5" />
+    <img class="flutua" src="./trabalhos/escrita.webp" alt="" loading="lazy" style="--x: 36%; --y: 66%; --w: 3.5; --p: 0.25" />
+    <img class="flutua" src="./trabalhos/fotografia.webp" alt="" loading="lazy" style="--x: 60%; --y: 70%; --w: 4; --p: 0.3" />
+    <img class="flutua" src="./trabalhos/psique3.webp" alt="" loading="lazy" style="--x: 3%; --y: 48%; --w: 6; --p: 0.55" />
+  </div>
+  <figure class="citacao">
+    <blockquote>Entre corpo, silêncio e linguagem, há uma força que nos move. Chamamos de desejo. Chamamos de instinto.</blockquote>
+  </figure>
+  <footer class="rodape">
+    <div class="rodape__colunas">
+      <div class="rodape__convite">
+        <h2 id="contato-titulo">Tem um trabalho para conversar?</h2>
+        <a class="pilula pilula--tinta" href="https://api.whatsapp.com/send/?phone=5581998265575&text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Falar no WhatsApp</a>
+      </div>
+      <address class="rodape__endereco">
+        <a href="mailto:contatojonasaraujo@gmail.com">contatojonasaraujo@gmail.com</a>
+        <span>Av. Herculano Bandeira, 513 · Pina, Recife</span>
+      </address>
+      <ul class="rodape__redes">
+        <li><a href="https://www.instagram.com/desejonas/">@desejonas</a></li>
+      </ul>
+    </div>
+    <div class="rodape__marca" aria-hidden="true"><div class="rodape__marca-in"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Geist Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.04em" textLength="1000" lengthAdjust="spacing" fill="currentColor">jonas araújo</text></svg>
+</div></div>
+  </footer>
+</section>
+
+  </main>
+</body>
+</html>
