@@ -13,7 +13,7 @@ jobs:
       - name: Expandir pacotes e limpar orfaos
         run: |
           for z in publicar-*.zip; do unzip -o "$z" -d .; rm -f "$z"; done
-          rm -f assets/index-D55cXie2.js assets/index-D6h5fZW2.css assets/main-tlkekRyZ.js
+          rm -f assets/index-D55cXie2.js assets/index-D6h5fZW2.css assets/main-tlkekRyZ.js assets/main-DW3gKJkD.js assets/main-BHZEuq2B.css assets/fotografia-C1S_A5g9.css assets/main-BCB4Bu98.js assets/fotografia-1EP8XWLr.js assets/fotografia-YZtx9fC3.css assets/main-BxSJAG1i.js assets/fotografia-5LSIXDb7.js assets/fotografia-yMdPFKWp.css
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
