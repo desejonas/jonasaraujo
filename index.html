@@ -26,8 +26,8 @@
   </script>
   <style>body{margin:0}</style>
   <link rel="preload" as="image" href="./trabalhos/psicoterapia.webp" />
-  <script type="module" crossorigin src="./assets/index-D55cXie2.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D6h5fZW2.css">
+  <script type="module" crossorigin src="./assets/main-tlkekRyZ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-BHZEuq2B.css">
 </head>
 <body>
   <!-- o início da página (o link do wordmark): fora do túnel, que fica preso e mudaria o ponto de chegada -->
@@ -48,6 +48,10 @@
   <main>
     <section class="tunel" id="trajetoria" aria-label="Trabalhos de Jonas Araújo">
   <canvas class="tunel__cena" aria-hidden="true"></canvas>
+
+  <!-- Túnel perpétuo do hero (motion/fluxo.js): as fotos do banco do site nascem nas bordas e são sugadas
+       sem parar para o centro, atrás da frase. A camada nasce vazia; o JS a povoa. -->
+  <div class="tunel__fluxo" aria-hidden="true"></div>
 
   <div class="tunel__hero">
     <h1 class="tunel__frase">O corpo como matéria<br />de criação e de escuta.</h1>
@@ -78,6 +82,7 @@
         <h2 class="caso__cliente">Fotografia</h2>
         <p class="caso__resumo">O encontro entre olhar e corpo: ensaios autorais e books em estúdio.</p>
       </div>
+      <a class="pilula pilula--tinta caso__abrir" href="./fotografia.html">Portfólio completo de fotografia</a>
     </article>
     <article class="caso">
       <img class="caso__foto" src="./trabalhos/musica.webp" alt="Detalhe da voluta de um violino" hidden />
@@ -445,7 +450,7 @@
       <span class="linha__disciplina">Artes visuais</span>
       <span class="linha__cidade">Recife</span>
       <img class="linha__mini" src="./trabalhos/fotografia.webp" alt="" loading="lazy" />
-      <span class="linha__desc"><span>Ensaios autorais e books, pessoais e corporativos.</span></span>
+      <span class="linha__desc"><span>Ensaios autorais e books, pessoais e corporativos. <a href="./fotografia.html">Portfólio completo de fotografia</a></span></span>
     </li>
     <li class="linha" data-cat="psicoterapia" tabindex="0">
       <span class="linha__ano">—</span>
@@ -529,7 +534,7 @@
     <img class="flutua" src="./trabalhos/psique3.webp" alt="" loading="lazy" style="--x: 3%; --y: 48%; --w: 6; --p: 0.55" />
   </div>
   <figure class="citacao">
-    <blockquote>Entre corpo, silêncio e linguagem, há uma força que nos move. Chamamos de desejo. Chamamos de instinto.</blockquote>
+    <blockquote><span class="citacao__linha">Entre corpo, silêncio e linguagem,</span> <span class="citacao__linha">há uma força que nos move.</span> <span class="citacao__linha">Chamamos de <span class="citacao__destaque">desejo</span>.</span> <span class="citacao__linha">Chamamos de <span class="citacao__destaque">instinto</span>.</span></blockquote>
   </figure>
   <footer class="rodape">
     <div class="rodape__colunas">
@@ -539,8 +544,8 @@
       </div>
       <address class="rodape__endereco">
         <a href="mailto:contatojonasaraujo@gmail.com">contatojonasaraujo@gmail.com</a>
-        <span>Av. Herculano Bandeira, 513 · Pina, Recife</span>
-        <a href="./curriculo-jonas-araujo.pdf" download="Currículo Jonas Araújo.pdf">Baixar currículo (PDF)</a>
+        <span>av. herculano bandeira, 513 · pina, recife</span>
+        <a href="./curriculo-jonas-araujo.pdf" download="Currículo Jonas Araújo.pdf">baixar currículo (pdf)</a>
       </address>
       <ul class="rodape__redes">
         <li><a href="https://www.instagram.com/desejonas/">@desejonas</a></li>
