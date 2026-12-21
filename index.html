@@ -24,8 +24,8 @@
   </script>
   <style>body{margin:0}</style>
   <link rel="preload" as="image" href="./trabalhos/psicoterapia.webp" />
-  <script type="module" crossorigin src="./assets/index-Cf_eSii2.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Cl0sm8fU.css">
+  <script type="module" crossorigin src="./assets/index-DdW27q6y.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DA5pnJk7.css">
 </head>
 <body>
   <!-- o início da página (o link do wordmark): fora do túnel, que fica preso e mudaria o ponto de chegada -->
@@ -34,14 +34,17 @@
   <a class="nav__marca" href="#topo" aria-label="Jonas Araújo, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Geist Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.04em" textLength="1000" lengthAdjust="spacing" fill="currentColor">jonas araújo</text></svg>
 </a>
   <nav class="nav__links" aria-label="Principal">
-    <a class="pilula" href="#indice">Trabalhos</a>
+    <a class="pilula" href="#topo">Início</a>
     <a class="pilula" href="#estudio">Sobre</a>
+    <a class="pilula" href="#trajetoria">Trajetória</a>
+    <a class="pilula" href="#metodo">Como eu trabalho</a>
+    <a class="pilula" href="#indice">Trabalhos</a>
     <a class="pilula" href="#contato">Contato</a>
   </nav>
 </header>
 
   <main>
-    <section class="tunel" aria-label="Trabalhos de Jonas Araújo">
+    <section class="tunel" id="trajetoria" aria-label="Trabalhos de Jonas Araújo">
   <canvas class="tunel__cena" aria-hidden="true"></canvas>
 
   <div class="tunel__hero">
@@ -95,7 +98,7 @@
   </div>
 
   <div class="tunel__fundo">
-    <p class="tunel__fundo-frase">Quatro frentes.</p>
+    <p class="tunel__fundo-frase">Cinco frentes.</p>
     <a class="pilula pilula--tinta" href="#indice">Ver todos os trabalhos</a>
   </div>
 
@@ -129,53 +132,70 @@
          margem. Uma palavra pode virar foto dentro da linha: o <span class="palavra-foto"> com a foto (o recorte vai em
          object-position) e a palavra para o leitor de tela. -->
     <p class="estudio__manifesto">
-      Sou Jonas Araújo, <span data-ancora="2">psicólogo</span> e <span data-ancora="0">artista</span>.
-      Trabalho com o corpo, a linguagem e o desejo como matéria de criação —
+      Sou Jonas Araújo, <span data-ancora="0">artista</span> multidisciplinar e <span data-ancora="2">psicólogo</span> de formação.
+      O que investigo é o corpo, o desejo e a experiência como matéria de criação —
       na <span data-ancora="1">clínica</span>, na
       <span class="palavra-foto"><img src="./trabalhos/fotografia.webp" alt="" style="object-position:50% 50%" loading="lazy" /><span class="so-leitor">fotografia</span></span>,
       na <span class="palavra-foto"><img src="./trabalhos/musica.webp" alt="" style="object-position:50% 50%" loading="lazy" /><span class="so-leitor">música</span></span>
       e na escrita.
     </p>
+    <!-- A bio completa, no mesmo sistema tipográfico da seção. Cada parágrafo que fecha com uma palavra
+         data-ancora="N" (3 a 9) recebe o fio da nota N da margem — a âncora é sempre a última palavra do
+         parágrafo, para o fio sair do fim da linha, como no manifesto. -->
+    <div class="estudio__bio">
+      <p>Comecei pela música. Em 2007, passei a estudar violino no Conservatório Pernambucano de Música, o CPM, com a professora <span data-ancora="3">Carla Gadelha</span>.</p>
+      <p>Do estudo, passei às orquestras: a Orquestra Sinfônica Jovem do CPM, de 2009 a 2011, e a Orquestra de Câmara da UFPE, de 2012 a 2013 — com ela, a série dos Concertos de Brandemburgo, em 2012. E foi o tempo da música antiga: os Encontros de Música Antiga de Recife e Olinda, o Ensemble Barroco Sonoro Ofício e, de 2010 a 2023, o Grupo Allegretto, onde toquei viola da <span data-ancora="4">gamba</span>.</p>
+      <p>O corpo também foi para o palco. Desde 2016, sou ator e dançarino na DIG, companhia de teatro e dança pós-contemporânea dirigida por Pollyanna Monteiro e Paulo Michelotto — <em>Café</em>, uma homenagem a Pina Bausch, e <em>Katastrophé</em>, a partir de Samuel Beckett. No Risco! Experimental, dirigido por Bruna Rafaella Ferrer e Vi Brasil, participo como modelo vivo: desenho, modelagem e performance do corpo.</p>
+      <p>No TCC, cruzei a Gestalt-terapia com a filosofia de Nietzsche para pensar o corpo. A graduação em psicologia, concluída em 2016, foi na <span data-ancora="5">FAFIRE</span>.</p>
+      <p>A prática se projeta desde 2017; o consultório particular, desde 2019 — psicoterapia de orientação psicanalítica, no Recife e on-line. Entre uma coisa e outra, em 2019 e 2020 trabalhei como técnico social em psicologia na política de prevenção à violência e às drogas, acompanhando pessoas em situação de vulnerabilidade social no programa <span data-ancora="6">ATITUDE</span>.</p>
+      <p>Desde 2021, na Galeria Joana d'Arc, no Pina, mantenho um espaço de encontro entre psicologia, arte e cultura; desde agosto de 2026, ele é também uma sociedade com Raiza Cardoso: a <span data-ancora="7">APSIQUÊ</span>.</p>
+      <p>A formação não parou: desde 2023, aprofundo os estudos em psicanálise; a pós-graduação em Semiótica e Análise do Discurso, na FAMEESP, comecei em 2023; e na ESUDA, sou graduando em Design de Interiores.</p>
+      <p>Fora da clínica, o trabalho continua com as mãos e com a imagem: fotografo, faço artefatos em cimento na Mon Beton e tatuo — a tatuagem autoral, em handpoke, desde 2018. Na escrita, mantenho desde 2024 uma newsletter sobre corpo, silêncio e linguagem: o <span data-ancora="8">Desejo Instinto</span>.</p>
+      <p>A música, por fim, virou também ferramenta: desde 2026, desenvolvo um afinador e metrônomo — o <span data-ancora="9">Komma</span>.</p>
+    </div>
     <!-- uma bolinha por frente de trabalho; as cores vêm de --cor-equipe-1 a 6 (tokens.css) -->
     <ul class="estudio__equipe" aria-label="As frentes de trabalho">
       <li aria-label="Psicoterapia"></li>
-      <li aria-label="Fotografia"></li>
       <li aria-label="Música"></li>
       <li aria-label="Escrita"></li>
       <li aria-label="Teatro e dança"></li>
       <li aria-label="Artes visuais"></li>
     </ul>
   </div>
-  <!-- as notas da margem: a nota data-nota="N" se liga por um fio à palavra data-ancora="N" do manifesto -->
+  <!-- as notas da margem: a nota data-nota="N" se liga por um fio à palavra data-ancora="N" do texto -->
   <aside class="estudio__margem" aria-label="Notas">
     <p class="nota" data-nota="0">desde 2007</p>
     <p class="nota" data-nota="1">Recife e on-line</p>
     <p class="nota" data-nota="2">CRP 02/22025</p>
+    <p class="nota" data-nota="3">violino · desde 2007</p>
+    <p class="nota" data-nota="4">música antiga · 2010–2023</p>
+    <p class="nota" data-nota="5">UNIFAFIRE · 2016</p>
+    <p class="nota" data-nota="6">psicologia social · 2019–2020</p>
+    <p class="nota" data-nota="7">espaço desde 2021</p>
+    <p class="nota" data-nota="8">newsletter · desde 2024</p>
+    <p class="nota" data-nota="9">afinador e metrônomo</p>
   </aside>
   <svg class="estudio__fios" aria-hidden="true"></svg>
 </section>
 
-    <section class="metodo" aria-labelledby="metodo-titulo">
+    <section class="metodo" id="metodo" aria-labelledby="metodo-titulo">
   <div class="metodo__palco">
     <h2 class="metodo__titulo" id="metodo-titulo">Como eu trabalho</h2>
-    <!-- A tira: um quadro 3:4 por etapa da régua, na mesma ordem. Um quadro é uma foto ou um desenho
-         (o do meio é o símbolo da logo amarela na grade de construção, em SVG). -->
+    <!-- A tira: quadros 3:4 em sequência. Desde 21/12/2026, a sequência é um retrato estático das
+         postagens mais recentes dos perfis dele no Instagram (todos, menos o pessoal @desejonas),
+         da mais recente para a mais antiga, cada foto ligando à postagem original. Coleta e origem
+         de cada quadro: instagram-candidatas/metodo-recentes/MANIFESTO.md. -->
     <div class="metodo__janela">
       <ol class="metodo__tira">
-        <li class="quadro"><img src="./trabalhos/metodo-escuta.webp" alt="Jonas sentado no sofá do consultório, em posição de escuta" loading="lazy" /></li>
-        <li class="quadro quadro--grade">
-<svg class="grade" viewBox="0 0 400 560" aria-label="O símbolo da logo amarela na grade de construção">
-  <g class="grade__guias">
-    <line x1="200" y1="20" x2="200" y2="540" /><line x1="20" y1="150" x2="380" y2="150" />
-    <line x1="20" y1="280" x2="380" y2="280" /><line x1="20" y1="410" x2="380" y2="410" />
-    <line x1="80" y1="20" x2="80" y2="540" /><line x1="320" y1="20" x2="320" y2="540" />
-    <circle cx="200" cy="280" r="170" />
-  </g>
-  <g class="grade__forma">
-    <path transform="translate(29 166) scale(0.45)" d="M 372.9 7.1 L 374.7 5.5 L 376.5 4.4 L 378.2 3.8 L 380.0 3.5 L 381.8 3.8 L 383.5 4.4 L 385.3 5.5 L 387.1 7.1 L 750.9 372.9 L 752.5 374.7 L 753.6 376.5 L 754.3 378.2 L 754.5 380.0 L 754.3 381.8 L 753.6 383.6 L 752.6 385.4 L 751.0 387.2 L 643.0 498.8 L 641.2 500.4 L 639.5 501.5 L 637.7 502.2 L 636.0 502.4 L 634.2 502.2 L 632.5 501.6 L 630.7 500.5 L 628.9 498.9 L 515.1 385.1 L 513.3 383.5 L 511.5 382.4 L 509.8 381.8 L 508.0 381.5 L 506.2 381.8 L 504.5 382.4 L 502.7 383.5 L 500.9 385.1 L 387.1 498.9 L 385.3 500.5 L 383.5 501.6 L 381.8 502.2 L 380.0 502.5 L 378.2 502.3 L 376.4 501.6 L 374.7 500.5 L 372.9 499.0 L 258.1 385.0 L 256.3 383.5 L 254.6 382.4 L 252.8 381.7 L 251.0 381.5 L 249.2 381.8 L 247.5 382.4 L 245.7 383.5 L 243.9 385.1 L 130.1 498.9 L 128.3 500.5 L 126.5 501.6 L 124.8 502.2 L 123.0 502.4 L 121.3 502.2 L 119.5 501.5 L 117.8 500.4 L 116.0 498.8 L 7.0 387.2 L 5.5 385.4 L 4.4 383.6 L 3.7 381.8 L 3.5 380.0 L 3.7 378.2 L 4.4 376.5 L 5.5 374.7 L 7.1 372.9 Z" />
-  </g>
-</svg></li>
-        <li class="quadro"><img src="./trabalhos/metodo-violino.webp" alt="Jonas tocando violino" loading="lazy" /></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/DhEM8VrCbtw/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-01.webp" alt="@apsique — cartão sobre mudança de paradigmas e articulação do conhecimento, 12/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/DhEM7q0Cc3N/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-02.webp" alt="@apsique — cartão-convite à psicoterapia, sobre a imagem que criamos do outro, 12/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/DgyNI4nic2d/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-03.webp" alt="@apsique — carrossel sobre interrupção e descanso, com citação de Fernando Sabino, 12/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/Dgqc_XkCTyi/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-04.webp" alt="@apsique — carrossel sobre a atualização científica do TDAH, 12/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/reel/DgTkzN6hGxs/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-05.webp" alt="@violinonas — capa de reel: Jonas estudando violino (Massenet), 11/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/DgD_DVNGOZt/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-06.webp" alt="@violinonas — Jonas tocando violino no Arca Studio, foto de Noé Neto, 11/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/Dbv8DB4RTUD/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-07.webp" alt="@tatuapele — tatuagens handpoke de Jonas nos pés, em preto e branco, 08/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/DXIpEzijOYM/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-08.webp" alt="@prasinalizar — trabalho em pastel oleoso de Jonas, 04/2026" loading="lazy" /></a></li>
+        <li class="quadro"><a href="https://www.instagram.com/p/DSps1dBDnBT/" target="_blank" rel="noopener"><img src="./trabalhos/metodo-insta-09.webp" alt="@salvarimagem — retrato de Paulo Michelotto fotografado por Jonas, 12/2025" loading="lazy" /></a></li>
       </ol>
     </div>
     <!-- a régua: uma etapa por quadro; a frase aparece quando o quadro dela passa pelo meio -->
@@ -197,7 +217,6 @@
     <div class="indice__filtros" role="group" aria-label="Filtrar por frente">
       <button class="pilula pilula--tinta" data-filtro="todos" aria-pressed="true">Todos</button>
       <button class="pilula" data-filtro="psicoterapia" aria-pressed="false">Psicoterapia</button>
-      <button class="pilula" data-filtro="fotografia" aria-pressed="false">Fotografia</button>
       <button class="pilula" data-filtro="musica" aria-pressed="false">Música</button>
       <button class="pilula" data-filtro="escrita" aria-pressed="false">Escrita</button>
       <button class="pilula" data-filtro="cenicas" aria-pressed="false">Artes cênicas</button>
@@ -210,7 +229,7 @@
        cidade, o filtro em data-cat, a foto e a descrição. Os itens sem ano confirmado ficam no fim, com "—".
        A descrição nasce recolhida e se revela embaixo da linha: no hover com o mouse, e no toque pelo primeiro
        toque na linha (a classe .aberta, via indice.js). A foto aparece pequena na linha no celular e grande,
-       seguindo o cursor, no computador (retrato 4:5, cortada no meio). -->
+       seguindo o cursor, no computador — nos dois casos, um círculo cortado no meio da foto. -->
   <ul class="indice__lista">
     <li class="linha" data-cat="formacao" tabindex="0">
       <span class="linha__ano">2007</span>
@@ -412,10 +431,10 @@
       <img class="linha__mini" src="./trabalhos/pastel.webp" alt="" loading="lazy" />
       <span class="linha__desc"><span>Desenho e pastel oleoso, na @prasinalizar.</span></span>
     </li>
-    <li class="linha" data-cat="fotografia" tabindex="0">
+    <li class="linha" data-cat="visuais" tabindex="0">
       <span class="linha__ano">—</span>
       <span class="linha__cliente">Fotografia autoral</span>
-      <span class="linha__disciplina">Fotografia</span>
+      <span class="linha__disciplina">Artes visuais</span>
       <span class="linha__cidade">Recife</span>
       <img class="linha__mini" src="./trabalhos/fotografia.webp" alt="" loading="lazy" />
       <span class="linha__desc"><span>Ensaios autorais e books, pessoais e corporativos.</span></span>
