@@ -24,11 +24,21 @@
       document.querySelector('meta[name="theme-color"]').content = temas[t];
     })();
   </script>
+  <script>
+    // a abertura da página inicial (TESTE): sem redução de movimento, a página nasce vazia e a
+    // frase se forma por partículas (motion/abertura.js). A classe esconde os textos do hero e o
+    // cabeçalho antes da primeira pintura; o módulo a remove quando a abertura termina. Se ele não
+    // assumir a tempo, este relógio remove a classe e a página se mostra como sempre foi.
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('com-abertura');
+      setTimeout(function () { if (!window.__abertura) document.documentElement.classList.remove('com-abertura'); }, 5000);
+    }
+  </script>
   <style>body{margin:0}</style>
   <link rel="preload" as="image" href="./trabalhos/psicoterapia.webp" />
-  <script type="module" crossorigin src="./assets/main-DV27-IRO.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/nav-DXYonjbZ.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-CqMIpUxH.css">
+  <script type="module" crossorigin src="./assets/main-C3yOqB7G.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/nav-DE4CDXOt.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-DAL2aeUn.css">
 </head>
 <body>
   <!-- o início da página (o link do wordmark): fora do túnel, que fica preso e mudaria o ponto de chegada -->
@@ -42,9 +52,9 @@
     <div class="nav__grupo">
       <button class="pilula nav__portfolio" type="button" aria-haspopup="true" aria-expanded="false">Portfólio</button>
       <div class="nav__painel">
+        <a href="./psicologia.html">Psicologia</a>
         <a href="./fotografia.html">Fotografia</a>
         <a href="./musica.html">Música</a>
-        <a href="./psicologia.html">Psicologia</a>
         <a href="./artes-cenicas.html">Artes cênicas</a>
         <a href="./artes-visuais.html">Artes visuais</a>
       </div>
@@ -67,6 +77,12 @@
        movimento inverte, guiado pelo progresso da entrada: as fotos que estão na tela voltam do centro
        para as extremidades, crescem e viram as paredes da boca do túnel, enquanto o canvas surge. -->
   <div class="tunel__fluxo" aria-hidden="true"></div>
+
+  <!-- Abertura (TESTE, motion/abertura.js): o canvas onde a frase central se forma por partículas
+       quando a página abre. Nasce escondido e só aparece com a classe com-abertura no <html>
+       (posta pelo script do <head> do index.html, só sem redução de movimento); o módulo o remove
+       da página quando a abertura termina. -->
+  <canvas class="tunel__abertura" aria-hidden="true"></canvas>
 
   <div class="tunel__hero">
     <h1 class="tunel__frase">O corpo como matéria<br />de criação e de escuta.</h1>
