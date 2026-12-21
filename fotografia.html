@@ -21,9 +21,17 @@
       document.querySelector('meta[name="theme-color"]').content = temas[t];
     })();
   </script>
+  <script>
+    // a página sempre abre no topo: a restauração da rolagem do navegador é desligada aqui, antes
+    // da primeira pintura — carregar ou recarregar nunca traz de volta a posição em que a página
+    // foi deixada. Quem chega por uma âncora de seção (ex.: index.html#estudio) continua indo
+    // para a âncora: a navegação por âncora não é restauração e não muda.
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+  </script>
   <style>body{margin:0}</style>
   <script type="module" crossorigin src="./assets/nav-DE4CDXOt.js"></script>
-  <script type="module" crossorigin src="./assets/fotografia-CkTSLZvK.js"></script>
+  <script type="module" crossorigin src="./assets/fotografia-DWpkzhFz.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/fotografia-DqBw3rbj.css">
 </head>
 <body>
