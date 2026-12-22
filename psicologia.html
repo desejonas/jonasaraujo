@@ -2,147 +2,23 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Psicologia | Jonas Araújo</title>
-  <meta name="description" content="Psicologia de Jonas Araújo: psicoterapia de orientação psicanalítica, a APSIQUÊ, a psicologia social do ATITUDE e os Encontros Não-Mono — Recife e on-line." />
-  <meta property="og:title" content="Psicologia | Jonas Araújo" />
-  <meta property="og:description" content="Psicologia de Jonas Araújo: psicoterapia de orientação psicanalítica, a APSIQUÊ, a psicologia social do ATITUDE e os Encontros Não-Mono — Recife e on-line." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://portfolio.jonasaraujo.com/psicologia" />
-  <meta property="og:image" content="https://portfolio.jonasaraujo.com/fotografia/bio.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Psicologia | Jonas Araújo" />
-  <meta name="twitter:description" content="Psicologia de Jonas Araújo: psicoterapia de orientação psicanalítica, a APSIQUÊ, a psicologia social do ATITUDE e os Encontros Não-Mono — Recife e on-line." />
-  <meta name="twitter:image" content="https://portfolio.jonasaraujo.com/fotografia/bio.jpg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#f8f4ef" />
-  <link rel="icon" sizes="192x192" href="./marca/favicon-192.png" type="image/png" />
-  <link rel="shortcut icon" sizes="32x32" href="./marca/favicon-32.png" type="image/png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="./marca/favicon-180.png" type="image/png" />
-  <!-- a mesma primeira pintura da página inicial: o tema (?tema=) e a cor de fundo ligam aqui, antes de qualquer arquivo -->
-  <script>
-    (function () {
-      var d = document.documentElement;
-      var temas = { padrao: '#f8f4ef', amarelo: '#ecd9b9' };
-      var t = new URLSearchParams(location.search).get('tema');
-      if (!temas[t]) t = 'padrao';
-      if (t !== 'padrao') d.dataset.tema = t;
-      d.style.backgroundColor = temas[t];
-      document.querySelector('meta[name="theme-color"]').content = temas[t];
-    })();
-  </script>
-  <script>
-    // a página sempre abre no topo: a restauração da rolagem do navegador é desligada aqui, antes
-    // da primeira pintura — carregar ou recarregar nunca traz de volta a posição em que a página
-    // foi deixada. Quem chega por uma âncora de seção (ex.: index.html#estudio) continua indo
-    // para a âncora: a navegação por âncora não é restauração e não muda.
-    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-    window.scrollTo(0, 0);
-  </script>
-  <style>body{margin:0}</style>
-  <script type="module" crossorigin src="./assets/modulepreload-polyfill-P2Xu9kJm.js"></script>
-  <script type="module" crossorigin src="./assets/nav-DlVcVn-f.js"></script>
-  <script type="module" crossorigin src="./assets/fotografia-5CpEKzeF.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/frente-C01HgMTC.css">
+  <style>html{background:#f8f4ef}</style>
+  <title>Psicoterapia on-line | Jonas Araújo</title>
+  <!-- Página-mínima de redirecionamento: a antiga página de frente de Psicologia (a dos
+       capítulos) foi aposentada na mescla de 2026-12-21 — a Psicologia do portfólio vive
+       agora na página oficial da campanha, /psicoterapia, e o item Psicologia do menu
+       aponta pra lá. Os capítulos da página aposentada não se perderam: estão listados
+       no RELATORIO como "guardado da frente de Psicologia", pra uma rodada futura
+       decidir o destino deles. Quem chegar pelo endereço antigo é levado ao novo na
+       hora; o canônico aponta pro endereço definitivo e o noindex mantém esta casca
+       fora dos índices. -->
+  <meta name="robots" content="noindex" />
+  <link rel="canonical" href="https://portfolio.jonasaraujo.com/psicoterapia" />
+  <meta http-equiv="refresh" content="0; url=./psicoterapia" />
 </head>
 <body>
-  <header class="nav">
-    <a class="nav__marca" href="./#topo" aria-label="Jonas Araújo, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Bricolage Grotesque Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.012em" textLength="1000" lengthAdjust="spacing" fill="currentColor">Jonas Araújo</text></svg>
-</a>
-    <nav class="nav__links" aria-label="Principal">
-      <a class="pilula" href="./#topo">Início</a>
-      <a class="pilula" href="./#estudio">Sobre</a>
-      <div class="nav__grupo">
-        <button class="pilula nav__portfolio" type="button" aria-haspopup="true" aria-expanded="false">Portfólio</button>
-        <div class="nav__painel">
-        <a href="./psicologia">Psicologia</a>
-        <a href="./fotografia">Fotografia</a>
-        <a href="./musica">Música</a>
-        <a href="./escrita">Escrita</a>
-        <a href="./artes-cenicas">Artes cênicas</a>
-        <a href="./artes-visuais">Artes visuais</a>
-      </div>
-      </div>
-      <a class="pilula" href="./#metodo">Como eu trabalho</a>
-      <a class="pilula" href="./#indice">Trabalhos</a>
-      <a class="pilula" href="./#contato">Contato</a>
-    </nav>
-  </header>
-  <main class="foto frente">
-    <h1 class="foto__titulo">Psicologia</h1>
-    <div class="frente__intro">
-      <p>Sou psicólogo clínico. A prática se projeta desde 2017; o consultório particular, desde 2019 — psicoterapia de orientação psicanalítica, no Recife e on-line.</p>
-      <p>Desde 2021, na Galeria Joana d'Arc, no Pina, mantenho um espaço de encontro entre psicologia, arte e cultura: a APSIQUÊ, desde agosto de 2026 também uma sociedade com Raiza Cardoso.</p>
-    </div>
-    <article class="capitulo">
-      <p class="capitulo__num">01</p>
-      <div>
-        <p class="capitulo__periodo">Desde 2019 · Recife e on-line</p>
-        <h2>Consultório particular</h2>
-        <p class="capitulo__texto">Psicoterapia de orientação psicanalítica, presencial e on-line, na Galeria Joana d'Arc (Av. Herculano Bandeira, 513, Pina). <a href="https://www.instagram.com/apsique/" target="_blank" rel="noopener">@apsique</a></p>
-      </div>
-      <figure class="foto-item" data-grupo="psicologia"><img src="./trabalhos/psicoterapia.webp" alt="" width="1600" height="1067" draggable="false" loading="lazy" decoding="async" /></figure>
-    </article>
-    <article class="capitulo">
-      <p class="capitulo__num">02</p>
-      <div>
-        <p class="capitulo__periodo">Desde 2021 · Recife</p>
-        <h2>APSIQUÊ</h2>
-        <p class="capitulo__texto">O espaço de psicologia, arte e cultura na Galeria Joana d'Arc; desde agosto de 2026, em sociedade com Raiza Cardoso. <a href="https://www.instagram.com/apsique.cultura/" target="_blank" rel="noopener">@apsique.cultura</a></p>
-      </div>
-      <figure class="foto-item" data-grupo="psicologia"><img src="./trabalhos/apsique.webp" alt="" width="800" height="534" draggable="false" loading="lazy" decoding="async" /></figure>
-    </article>
-    <article class="capitulo capitulo--sem-foto">
-      <p class="capitulo__num">03</p>
-      <div>
-        <p class="capitulo__periodo">2019–2020 · Pernambuco</p>
-        <h2>Programa ATITUDE</h2>
-        <p class="capitulo__texto">Técnico social em psicologia na Secretaria de Políticas de Prevenção à Violência e às Drogas (SPVD), no Centro de Prevenção às Dependências — a frente Atitude nas Ruas, de acompanhamento de usuários de crack e outras drogas em situação de vulnerabilidade social.</p>
-      </div>
-    </article>
-    <article class="capitulo">
-      <p class="capitulo__num">04</p>
-      <div>
-        <p class="capitulo__periodo">Recife</p>
-        <h2>Encontros Não-Mono</h2>
-        <p class="capitulo__texto">Rodas de conversa sobre não monogamia, na APSIQUÊ (Galeria Joana d'Arc). <a href="https://www.instagram.com/apsique/" target="_blank" rel="noopener">@apsique</a></p>
-      </div>
-      <figure class="foto-item" data-grupo="psicologia"><img src="./trabalhos/encontros.webp" alt="" width="642" height="800" draggable="false" loading="lazy" decoding="async" /></figure>
-    </article>
-    <section class="frente__apoio">
-      <h2>A formação que sustenta a clínica</h2>
-      <ul>
-        <li><span class="apoio__periodo">2012–2016</span><span>Graduação em Psicologia — UNIFAFIRE, a formação de base da prática clínica.</span></li>
-        <li><span class="apoio__periodo">2019</span><span>CRP 02/22025, o registro profissional de psicólogo.</span></li>
-        <li><span class="apoio__periodo">Desde 2023</span><span>Aprofundamento em psicanálise, a formação continuada que sustenta a clínica hoje.</span></li>
-        <li><span class="apoio__periodo">Desde 2023</span><span>Pós-graduação em Semiótica e Análise do Discurso — FAMEESP, atualmente trancada.</span></li>
-      </ul>
-    </section>
-  </main>
-  <footer class="rodape">
-    <div class="rodape__colunas">
-      <div class="rodape__convite">
-        <h2>Tem um trabalho para conversar?</h2>
-        <a class="pilula pilula--tinta" href="https://api.whatsapp.com/send/?phone=5581998265575&text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Falar no WhatsApp</a>
-      </div>
-      <address class="rodape__endereco">
-        <a href="mailto:contatojonasaraujo@gmail.com">contatojonasaraujo@gmail.com</a>
-        <span>Av. Herculano Bandeira, 513 · Pina, Recife</span>
-        <a href="./curriculo-jonas-araujo.pdf" download="Currículo Jonas Araújo.pdf">Baixar currículo (pdf)</a>
-      </address>
-      <ul class="rodape__redes">
-        <li><a href="https://www.instagram.com/desejonas/">@desejonas</a></li>
-        <li><a href="https://www.instagram.com/apsique/">@apsique</a></li>
-        <li><a href="https://www.instagram.com/apsique.cultura/">@apsique.cultura</a></li>
-        <li><a href="https://www.instagram.com/salvarimagem/">@salvarimagem</a></li>
-        <li><a href="https://www.instagram.com/violinonas/">@violinonas</a></li>
-        <li><a href="https://www.instagram.com/tatuapele/">@tatuapele</a></li>
-        <li><a href="https://www.instagram.com/prasinalizar/">@prasinalizar</a></li>
-        <li><a href="https://www.instagram.com/komma.tuner/">@komma.tuner</a></li>
-      </ul>
-    </div>
-    <div class="rodape__marca" aria-hidden="true"><div class="rodape__marca-in"><svg class="mpalavra mpalavra--jonas" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 214" aria-hidden="true"><text x="0" y="168" font-family="'Bricolage Grotesque Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.012em" fill="currentColor">Jonas</text></svg>
-<span class="rodape__marca-selo"><img src="./marca/selo-transparente.png" alt="" draggable="false" loading="lazy" decoding="async" /></span><svg class="mpalavra mpalavra--araujo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 517 214" aria-hidden="true"><text x="0" y="168" font-family="'Bricolage Grotesque Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.012em" fill="currentColor">Araújo</text></svg>
-</div></div>
-  </footer>
+  <p>Esta página mudou de endereço: <a href="./psicoterapia">Psicoterapia on-line — Jonas Araújo</a>.</p>
 </body>
 </html>
