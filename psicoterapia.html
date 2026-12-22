@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Psicoterapia on-line | Jonas Araújo</title>
+  <meta name="description" content="Psicoterapia orientada pela psicanálise, on-line em qualquer lugar do Brasil e presencial no Pina, em Recife. Adultos, casais e público LGBT. Sessão de 50 minutos: R$ 200. Jonas Araújo, psicólogo clínico, CRP 02/22025." />
+  <meta property="og:title" content="Psicoterapia on-line | Jonas Araújo" />
+  <meta property="og:description" content="Psicoterapia orientada pela psicanálise, on-line em qualquer lugar do Brasil e presencial no Pina, em Recife. Adultos, casais e público LGBT. Sessão de 50 minutos: R$ 200." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://portfolio.jonasaraujo.com/psicoterapia" />
+  <meta property="og:image" content="https://portfolio.jonasaraujo.com/fotografia/bio.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Psicoterapia on-line | Jonas Araújo" />
+  <meta name="twitter:description" content="Psicoterapia orientada pela psicanálise, on-line em qualquer lugar do Brasil e presencial no Pina, em Recife. Adultos, casais e público LGBT. Sessão de 50 minutos: R$ 200." />
+  <meta name="twitter:image" content="https://portfolio.jonasaraujo.com/fotografia/bio.jpg" />
+  <meta name="theme-color" content="#f8f4ef" />
+  <link rel="icon" sizes="192x192" href="./marca/favicon-192.png" type="image/png" />
+  <link rel="shortcut icon" sizes="32x32" href="./marca/favicon-32.png" type="image/png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./marca/favicon-180.png" type="image/png" />
+  <!-- a mesma primeira pintura das outras páginas: o tema (?tema=) e a cor de fundo ligam aqui, antes de qualquer arquivo -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      var temas = { padrao: '#f8f4ef', amarelo: '#ecd9b9' };
+      var t = new URLSearchParams(location.search).get('tema');
+      if (!temas[t]) t = 'padrao';
+      if (t !== 'padrao') d.dataset.tema = t;
+      d.style.backgroundColor = temas[t];
+      document.querySelector('meta[name="theme-color"]').content = temas[t];
+    })();
+  </script>
+  <script>
+    // a página sempre abre no topo: a restauração da rolagem do navegador é desligada aqui, antes
+    // da primeira pintura — carregar ou recarregar nunca traz de volta a posição em que a página
+    // foi deixada. Quem chega por uma âncora de seção continua indo para a âncora.
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+  </script>
+  <!-- Medição da campanha — SÓ nesta página (o resto do site não carrega tag nenhuma).
+       A tag é a que já mede o site atual dele (jonasaraujo.com): o Google Ads AW-10789250074,
+       encontrado no código-fonte da página viva, onde o Wix a carrega por um código
+       personalizado com gtag('config', 'AW-10789250074'). Aqui ela entra direta.
+       O clique em qualquer botão de WhatsApp da página dispara o evento "clique_whatsapp"
+       (o registro está no script do fim do body, por delegação, sem impedir a navegação).
+       FALTA NA CONTA DE ANÚNCIOS: criar a ação de conversão do clique no WhatsApp e
+       preencher o rótulo dela na constante ROTULO_CONVERSAO_WHATSAPP (fim do body) — sem o
+       rótulo, o clique é registrado como evento, mas não conta como conversão. -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-10789250074"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'AW-10789250074');
+  </script>
+  <style>body{margin:0}</style>
+  <script type="module" crossorigin src="./assets/modulepreload-polyfill-P2Xu9kJm.js"></script>
+  <script type="module" crossorigin src="./assets/nav-DlVcVn-f.js"></script>
+  <script type="module" crossorigin src="./assets/fotografia-5CpEKzeF.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/psicoterapia-ClBNB3QP.css">
+</head>
+<body>
+  <!-- cabeçalho enxuto de campanha: só a marca e a pílula do WhatsApp — nenhum link de
+       navegação, pra quem chega do anúncio não sair da página antes de converter -->
+  <header class="camp__topo">
+    <div class="camp__topo-grupo">
+      <img class="camp__topo-selo" src="./marca/selo-transparente.png" alt="" draggable="false" decoding="async" />
+      <a class="camp__topo-marca" href="./#topo" aria-label="Jonas Araújo, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Bricolage Grotesque Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.012em" textLength="1000" lengthAdjust="spacing" fill="currentColor">Jonas Araújo</text></svg>
+</a>
+    </div>
+    <a class="pilula pilula--tinta camp__topo-cta" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Falar no WhatsApp</a>
+  </header>
+  <main class="foto camp">
+    <!-- a abertura: a oferta clara, o texto de apresentação dele e o único caminho de conversão,
+         o WhatsApp — com o retrato ao lado, na mesma foto do Sobre -->
+    <section class="camp__abertura">
+      <div>
+        <p class="camp__rotulo">Psicoterapia · On-line</p>
+        <h1 class="camp__titulo">Psicoterapia on-line</h1>
+        <p class="camp__intro">Sou Jonas Araújo, artista multidisciplinar e psicólogo, com investigação do corpo, do desejo e da experiência como matéria de criação. Atendo em Recife e on-line, em psicoterapia orientada pela psicanálise: um espaço de escuta para o que, na sua vida, pede elaboração — e não apenas resposta rápida.</p>
+        <p class="camp__acao">
+          <a class="pilula pilula--tinta camp__cta" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Falar no WhatsApp</a>
+          <span class="camp__micro">Sessão de 50 minutos — R$ 200</span>
+        </p>
+      </div>
+      <figure class="foto-item camp__retrato" data-grupo="psicoterapia"><img src="./fotografia/bio.jpg" alt="Retrato de Jonas Araújo em preto e branco" width="1000" height="1500" draggable="false" decoding="async" /></figure>
+    </section>
+
+    <section class="camp__secao">
+      <h2 class="camp__secao-titulo">Para quem é</h2>
+      <p class="camp__texto camp__texto--grande">Atendo adultos, casais e público LGBT on-line, em qualquer lugar do Brasil — e presencialmente no Pina, em Recife. Para quem percebe que algo se repete — nas relações, no trabalho, no corpo — e quer compreender essa repetição em vez de apenas administrá-la. Não é preciso chegar com um diagnóstico ou com tudo organizado: a primeira conversa serve justamente para situar a demanda.</p>
+    </section>
+
+    <!-- as dores: os oito cards da seção "A terapia pode te ajudar!" da página inicial do site
+         dele (jonasaraujo.com) — textos transcritos de lá, sem acréscimo nem reescrita; a seção
+         aprofunda o "Para quem é" nomeando as situações concretas de quem procura -->
+    <section class="camp__secao">
+      <h2 class="camp__secao-titulo">A terapia pode te ajudar</h2>
+      <div class="camp__cards">
+        <article class="camp__card">
+          <h3 class="camp__card-titulo">Sensação de Vazio</h3>
+          <p>É um sentimento que surge quando há uma desconexão entre o que a pessoa vivencia e o que realmente deseja.</p>
+        </article>
+        <article class="camp__card">
+          <h3 class="camp__card-titulo">Crises Existenciais</h3>
+          <p>São momentos em que mergulhamos em profunda reflexão, questionando vários aspectos da nossa existência.</p>
+        </article>
+        <article class="camp__card">
+          <h3 class="camp__card-titulo">Conflitos Internos</h3>
+          <p>Desejos contraditórios e valores conflitantes podem gerar sofrimento e dificultar a tomada de decisões.</p>
+        </article>
+        <article class="camp__card">
+          <h3 class="camp__card-titulo">Baixa Autoestima</h3>
+          <p>A desvalorização constante de si e a insegurança podem ter um impacto negativo significativo em nossa autoimagem.</p>
+        </article>
+        <article class="camp__card">
+          <h3 class="camp__card-titulo">Dificuldades nos Relacionamentos</h3>
+          <p>A dificuldade em manter relacionamentos saudáveis e estabelecer conexões pode estar ligada a padrões de comportamento.</p>
+        </article>
+        <article class="camp__card">
+          <h3 class="camp__card-titulo">Medo do Fracasso</h3>
+          <p>O medo do fracasso, uma fonte significativa de ansiedade, pode te impedir de aproveitar oportunidades que poderiam levar ao seu crescimento pessoal.</p>
+        </article>
+        <article class="camp__card">
+          <h3 class="camp__card-titulo">Padrões Repetitivos de Comportamentos</h3>
+          <p>A autossabotagem e as escolhas prejudiciais podem ser uma fonte constante de frustração e sofrimento.</p>
+        </article>
+        <article class="camp__card">
+          <h3 class="camp__card-titulo">Traumas Não Resolvidos</h3>
+          <p>Traumas podem causar ansiedade e depressão, que muitas vezes afetam o bem-estar de forma sutil, mas significativa.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="camp__secao">
+      <h2 class="camp__secao-titulo">Como funciona</h2>
+      <ol class="camp__passos">
+        <li class="camp__passo">
+          <span class="camp__passo-num">01</span>
+          <p>Você escolhe um horário ou chama no WhatsApp e me conta, em poucas linhas, o que procura.</p>
+        </li>
+        <li class="camp__passo">
+          <span class="camp__passo-num">02</span>
+          <p>Primeira sessão: situamos a demanda e combinamos formato (on-line ou presencial no Pina) e horário.</p>
+        </li>
+        <li class="camp__passo">
+          <span class="camp__passo-num">03</span>
+          <p>Acompanhamento semanal, em psicoterapia orientada pela psicanálise — a palavra, o corpo e a experiência como matéria de elaboração, no seu tempo.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="camp__secao camp__secao--nota">
+      <p class="camp__nota">CRP 02/22025</p>
+      <div>
+        <h2 class="camp__secao-titulo">Sobre</h2>
+        <p class="camp__texto">Sou psicólogo clínico. A prática se projeta desde 2017; o consultório particular, desde 2019 — psicoterapia de orientação psicanalítica, no Recife e on-line.</p>
+        <p class="camp__texto">Desde 2021, na Galeria Joana d'Arc, no Pina, mantenho um espaço de encontro entre psicologia, arte e cultura: a APSIQUÊ. É lá que atendo presencialmente; o atendimento on-line é por videochamada.</p>
+      </div>
+    </section>
+
+    <section class="camp__secao camp__secao--nota">
+      <p class="camp__nota">Sessão de 50 minutos</p>
+      <div>
+        <h2 class="camp__secao-titulo">Valor</h2>
+        <p class="camp__valor-numero">R$ 200</p>
+        <p class="camp__texto">Para quem segue em acompanhamento, há pacotes (5 sessões por R$ 875; 10 por R$ 1.500) e condições especiais conversadas caso a caso.</p>
+        <p class="camp__acao">
+          <a class="pilula pilula--tinta camp__cta" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Falar no WhatsApp</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="camp__secao">
+      <h2 class="camp__secao-titulo">Perguntas frequentes</h2>
+      <div class="camp__pergunta">
+        <h3>Você atende on-line?</h3>
+        <p>Sim. Atendo on-line por videochamada e presencialmente no Pina, em Recife.</p>
+      </div>
+      <div class="camp__pergunta">
+        <h3>Como começo?</h3>
+        <p>Pelo WhatsApp. A partir da primeira conversa, combinamos horário e formato.</p>
+      </div>
+      <div class="camp__pergunta">
+        <h3>Qual é a sua abordagem?</h3>
+        <p>Psicoterapia orientada pela psicanálise.</p>
+      </div>
+      <div class="camp__pergunta">
+        <h3>Onde fica o consultório?</h3>
+        <p>No Pina, em Recife. O atendimento on-line é por videochamada.</p>
+      </div>
+      <div class="camp__pergunta">
+        <h3>Quem você atende?</h3>
+        <p>Adultos, casais e público LGBT.</p>
+      </div>
+      <div class="camp__pergunta">
+        <h3>Quanto custa a sessão?</h3>
+        <p>R$ 200, com pacotes e condições caso a caso, como acima.</p>
+      </div>
+    </section>
+
+    <section class="camp__fecho">
+      <p class="camp__fecho-frase">Se algo do que você leu aqui toca no que você está vivendo, vamos conversar.</p>
+      <p class="camp__acao">
+        <a class="pilula pilula--tinta camp__cta" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Falar no WhatsApp</a>
+      </p>
+      <p class="camp__assinatura">Jonas Araújo — Psicólogo clínico, CRP 02/22025. Atendimento em Recife e on-line.</p>
+    </section>
+  </main>
+  <!-- rodapé enxuto de campanha: só o essencial de identificação (nome, CRP, endereço,
+       e-mail) — sem as portas temáticas do rodapé do portfólio -->
+  <footer class="camp__rodape">
+    <img class="camp__rodape-selo" src="./marca/selo-transparente.png" alt="" draggable="false" decoding="async" />
+    <p class="camp__rodape-nome">Jonas Araújo — Psicólogo clínico, CRP 02/22025</p>
+    <address class="camp__rodape-contato">
+      <span>Av. Herculano Bandeira, 513 · Pina, Recife</span>
+      <a href="mailto:contatojonasaraujo@gmail.com">contatojonasaraujo@gmail.com</a>
+    </address>
+  </footer>
+  <!-- o caminho de conversão sempre ao alcance: no celular (o tráfego da campanha), a pílula
+       do WhatsApp fica fixa no pé da tela; no desktop, uma pílula discreta acompanha a rolagem
+       no canto inferior direito e recua quando o rodapé entra na tela -->
+  <div class="camp__fixo">
+    <a class="pilula pilula--tinta" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Falar no WhatsApp</a>
+  </div>
+  <script>
+    // O clique no WhatsApp como medição da campanha: qualquer botão da página (cabeçalho,
+    // abertura, valor, fecho e o fixo) dispara o evento "clique_whatsapp" na tag do Google —
+    // por delegação, sem impedir a navegação pro WhatsApp. O mesmo clique entra no dataLayer
+    // com o nome do evento, pra um contêiner do Tag Manager o aproveitar se um dia for
+    // instalado aqui (no site atual dele há dois: GTM-KJK97TCG e GTM-N83LBN57).
+    // FALTA NA CONTA: o rótulo da ação de conversão. Quando ela for criada no Google Ads
+    // (Ferramentas → Conversões → nova ação, do tipo site, pro clique no WhatsApp), o rótulo
+    // entra nesta constante e o clique passa a contar como conversão
+    // (send_to: 'AW-10789250074/<rótulo>'); enquanto estiver vazio, só o evento é registrado.
+    var ROTULO_CONVERSAO_WHATSAPP = '';
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest) return;
+      var a = e.target.closest('a[href*="api.whatsapp.com"], a[href*="wa.me"]');
+      if (!a) return;
+      window.dataLayer = window.dataLayer || [];
+      if (typeof gtag === 'function') {
+        gtag('event', 'clique_whatsapp', { event_category: 'contato', event_label: 'whatsapp' });
+        if (ROTULO_CONVERSAO_WHATSAPP) {
+          gtag('event', 'conversion', { send_to: 'AW-10789250074/' + ROTULO_CONVERSAO_WHATSAPP });
+        }
+      }
+      window.dataLayer.push({ event: 'clique_whatsapp', canal: 'whatsapp' });
+    });
+
+    // No desktop, a pílula fixa recua quando o rodapé entra na tela — ela nunca cobre o fim
+    // da página. (No celular a barra ocupa o pé com o respiro do body, como sempre foi; a
+    // classe de recuo só tem efeito visual na media de telas grandes, no CSS.)
+    (function () {
+      var fixo = document.querySelector('.camp__fixo');
+      var rodape = document.querySelector('.camp__rodape');
+      if (!fixo || !rodape || !('IntersectionObserver' in window)) return;
+      new IntersectionObserver(function (entradas) {
+        fixo.classList.toggle('camp__fixo--recua', entradas[0].isIntersecting);
+      }, { rootMargin: '0px 0px 24px 0px' }).observe(rodape);
+    })();
+  </script>
+</body>
+</html>
