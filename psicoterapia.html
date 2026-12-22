@@ -35,7 +35,11 @@
     // da primeira pintura — carregar ou recarregar nunca traz de volta a posição em que a página
     // foi deixada. Quem chega por uma âncora de seção continua indo para a âncora.
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-    window.scrollTo(0, 0);
+    if (!location.hash) {
+      window.addEventListener('pageshow', function () { window.scrollTo(0, 0); });
+      window.addEventListener('load', function () { setTimeout(function () { window.scrollTo(0, 0); }, 50); });
+      window.addEventListener('beforeunload', function () { window.scrollTo(0, 0); });
+    }
   </script>
   <!-- Medição da campanha — SÓ nesta página (o resto do site não carrega tag nenhuma).
        A tag é a que já mede o site atual dele (jonasaraujo.com): o Google Ads AW-10789250074,
@@ -54,11 +58,11 @@
     gtag('config', 'AW-10789250074');
   </script>
   <style>body{margin:0}</style>
-  <script type="module" crossorigin src="./assets/psicoterapia-BpbPMa6u.js"></script>
+  <script type="module" crossorigin src="./assets/psicoterapia-BFbOljZz.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
   <link rel="modulepreload" crossorigin href="./assets/nav-lR23fv25.js">
   <link rel="modulepreload" crossorigin href="./assets/fotografia-kiYPyMh_.js">
-  <link rel="stylesheet" crossorigin href="./assets/psicoterapia-CVW7md3A.css">
+  <link rel="stylesheet" crossorigin href="./assets/psicoterapia-CfHZ0YRQ.css">
 </head>
 <body>
   <!-- A PÁGINA MESCLADA (decisão do Jonas, 2026-12-21): esta é a página oficial da campanha

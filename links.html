@@ -34,7 +34,11 @@
     // a página sempre abre no topo, como as outras: a restauração da rolagem do navegador é
     // desligada aqui, antes da primeira pintura.
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-    window.scrollTo(0, 0);
+    if (!location.hash) {
+      window.addEventListener('pageshow', function () { window.scrollTo(0, 0); });
+      window.addEventListener('load', function () { setTimeout(function () { window.scrollTo(0, 0); }, 50); });
+      window.addEventListener('beforeunload', function () { window.scrollTo(0, 0); });
+    }
   </script>
   <style>body{margin:0}</style>
   <link rel="stylesheet" crossorigin href="./assets/links-BTz2iJ7r.css">
