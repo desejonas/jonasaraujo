@@ -42,28 +42,27 @@
     window.scrollTo(0, 0);
   </script>
   <script>
-    // a abertura da página inicial (TESTE): sem redução de movimento, a página nasce vazia e a
-    // frase se forma por partículas (motion/abertura.js). A classe esconde os textos do hero e o
+    // a abertura da página inicial: sem redução de movimento, a página nasce vazia e o campo de
+    // fotos se forma em volta da frase (motion/campo.js). A classe esconde os textos do hero e o
     // cabeçalho antes da primeira pintura; o módulo a remove quando a abertura termina. Se ele não
     // assumir a tempo, este relógio remove a classe e a página se mostra como sempre foi.
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      document.documentElement.classList.add('com-abertura');
-      setTimeout(function () { if (!window.__abertura) document.documentElement.classList.remove('com-abertura'); }, 5000);
+      document.documentElement.classList.add('com-campo');
+      setTimeout(function () { if (!window.__campo) document.documentElement.classList.remove('com-campo'); }, 5000);
     }
   </script>
   <style>body{margin:0}</style>
   <link rel="preload" as="image" href="./trabalhos/psicoterapia.webp" />
-  <script type="module" crossorigin src="./assets/main-CyM68ToR.js"></script>
+  <script type="module" crossorigin src="./assets/main-DUmh2rSL.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
-  <link rel="modulepreload" crossorigin href="./assets/protecao-BxuIyYWF.js">
   <link rel="modulepreload" crossorigin href="./assets/nav-D_nRI_81.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-D0WKcUs4.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-oGHTLIfM.css">
 </head>
 <body>
   <!-- o início da página (o link do wordmark): fora do túnel, que fica preso e mudaria o ponto de chegada -->
   <span id="topo" aria-hidden="true"></span>
   <header class="nav">
-  <a class="nav__marca" href="#topo" aria-label="Jonas Araújo, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Geist Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.04em" textLength="1000" lengthAdjust="spacing" fill="currentColor">Jonas Araújo</text></svg>
+  <a class="nav__marca" href="#topo" aria-label="Jonas Araújo, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Bricolage Grotesque Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.012em" textLength="1000" lengthAdjust="spacing" fill="currentColor">Jonas Araújo</text></svg>
 </a>
   <nav class="nav__links" aria-label="Principal">
     <a class="pilula" href="#topo">Início</a>
@@ -89,24 +88,20 @@
     <section class="tunel" id="trajetoria" aria-label="Trabalhos de Jonas Araújo">
   <canvas class="tunel__cena" aria-hidden="true"></canvas>
 
-  <!-- Túnel perpétuo do hero (motion/fluxo.js): as fotos do banco do site nascem espalhadas pelo hero
-       (nascimento estratificado por setores, para não deixar buracos) e são sugadas sem parar para o
-       centro. É o único sistema de fotos do hero: o canvas da cena fica invisível até a rolagem começar,
-       e os textos (frase, nome grande, cabeçalho, dica e local) são zonas protegidas — foto perto deles
-       esmaece em vez de cobri-los. A camada nasce vazia; o JS a povoa. Quando a rolagem começa, o
-       movimento inverte, guiado pelo progresso da entrada: as fotos que estão na tela voltam do centro
-       para as extremidades, crescem e viram as paredes da boca do túnel, enquanto o canvas surge. -->
-  <div class="tunel__fluxo" aria-hidden="true"></div>
-
-  <!-- Abertura (TESTE, motion/abertura.js): o canvas onde a frase central se forma por partículas
-       quando a página abre. Nasce escondido e só aparece com a classe com-abertura no <html>
-       (posta pelo script do <head> do index.html, só sem redução de movimento); o módulo o remove
-       da página quando a abertura termina. -->
-  <canvas class="tunel__abertura" aria-hidden="true"></canvas>
+  <!-- O campo do hero (motion/campo.js): ao abrir a página, as fotos do banco do site chegam de
+       todos os lados e da profundidade e se assentam espalhadas pelo hero (nascimento estratificado
+       por setores, para não deixar buracos), formando o campo em volta da frase; formado, ele segue
+       vivo — as fotos são sugadas sem parar para o centro. É o único sistema de fotos do hero: o
+       canvas da cena fica invisível até a rolagem começar, e os textos (frase, nome grande,
+       cabeçalho, dica e local) são zonas protegidas — foto perto deles esmaece em vez de cobri-los.
+       A camada (.tunel__campo) é criada pelo JS antes do .tunel__hero. Quando a rolagem começa, o
+       movimento inverte, guiado pelo progresso da entrada: as fotos que estão na tela voltam do
+       centro para as extremidades, crescem e viram as paredes da boca do túnel, enquanto o canvas
+       surge. (A abertura anterior foi aposentada em 2026-12-21 e mora em arquivado/.) -->
 
   <div class="tunel__hero">
     <h1 class="tunel__frase">O corpo como matéria<br />de criação e de escuta.</h1>
-    <div class="tunel__marca" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Geist Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.04em" textLength="1000" lengthAdjust="spacing" fill="currentColor">Jonas Araújo</text></svg>
+    <div class="tunel__marca" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Bricolage Grotesque Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.012em" textLength="1000" lengthAdjust="spacing" fill="currentColor">Jonas Araújo</text></svg>
 </div>
     <p class="tunel__dica">Role para entrar</p>
     <p class="tunel__local">Recife e on-line · desde 2007</p>
@@ -602,7 +597,7 @@
         <li><a href="https://www.instagram.com/komma.tuner/">@komma.tuner</a></li>
       </ul>
     </div>
-    <div class="rodape__marca" aria-hidden="true"><div class="rodape__marca-in"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Geist Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.04em" textLength="1000" lengthAdjust="spacing" fill="currentColor">Jonas Araújo</text></svg>
+    <div class="rodape__marca" aria-hidden="true"><div class="rodape__marca-in"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Bricolage Grotesque Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.012em" textLength="1000" lengthAdjust="spacing" fill="currentColor">Jonas Araújo</text></svg>
 </div></div>
   </footer>
 </section>
