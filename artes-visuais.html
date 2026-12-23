@@ -36,11 +36,17 @@
     // foi deixada. Quem chega por uma âncora de seção (ex.: index.html#estudio) continua indo
     // para a âncora: a navegação por âncora não é restauração e não muda.
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-    if (!location.hash) {
-      window.addEventListener('pageshow', function () { window.scrollTo(0, 0); });
-      window.addEventListener('load', function () { setTimeout(function () { window.scrollTo(0, 0); }, 50); });
-      window.addEventListener('beforeunload', function () { window.scrollTo(0, 0); });
-    }
+    (function () {
+      var recarregou = false;
+      try { var n = performance.getEntriesByType('navigation')[0]; if (n) recarregou = (n.type === 'reload'); } catch (e) {}
+      if (!recarregou && window.performance && performance.navigation) recarregou = (performance.navigation.type === 1);
+      if (!recarregou && location.hash) return;
+      function topo() { window.scrollTo(0, 0); }
+      topo();
+      window.addEventListener('pageshow', function () { topo(); setTimeout(topo, 50); setTimeout(topo, 250); });
+      window.addEventListener('load', function () { topo(); setTimeout(topo, 50); setTimeout(topo, 250); setTimeout(topo, 500); });
+      window.addEventListener('beforeunload', topo);
+    })();
   </script>
   <style>body{margin:0}</style>
   <script type="module" crossorigin src="./assets/modulepreload-polyfill-P2Xu9kJm.js"></script>
