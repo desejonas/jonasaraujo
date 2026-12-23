@@ -14,26 +14,25 @@
   <meta name="twitter:title" content="Psicoterapia on-line | Jonas Araújo" />
   <meta name="twitter:description" content="Psicoterapia orientada pela psicanálise, on-line em qualquer lugar do Brasil e presencial no Pina, em Recife. Adultos, casais e público LGBT. Sessão de 50 minutos: R$ 200." />
   <meta name="twitter:image" content="https://jonasaraujo.com/fotografia/bio.jpg" />
-  <meta name="theme-color" content="#f8f4ef" />
+  <meta name="theme-color" content="#ecd9b9" />
   <link rel="icon" sizes="192x192" href="./favicon-wix-192.jpg" type="image/jpeg" />
   <link rel="shortcut icon" sizes="32x32" href="./favicon-wix-32.jpg" type="image/jpeg" />
   <link rel="apple-touch-icon" sizes="180x180" href="./favicon-wix-180.jpg" type="image/jpeg" />
-  <!-- a mesma primeira pintura das outras páginas: o tema (?tema=) e a cor de fundo ligam aqui, antes de qualquer arquivo -->
+  <!-- A PÁGINA OFICIAL DA CAMPANHA no modelo e na estrutura do site da Raiza Cardoso
+       (Modelo 1 — Editorial do serviço), promovida pelo Jonas em 2026-12-22 sobre a
+       prévia psicoterapia-nova: mesmas seções, mesma ordem, mesmo desenho ARREDONDADO
+       do dela, com a paleta que ele mandou em captura (#feb903, #b45601, #a39b46,
+       #ecd9b9, #241e17) e as informações dele (os textos da antiga página mesclada,
+       verbatim). A página antiga (a mesclada de 2026-12-21) foi excluída por decisão
+       dele na mesma data. -->
   <script>
     (function () {
       var d = document.documentElement;
-      var temas = { padrao: '#f8f4ef', amarelo: '#ecd9b9' };
-      var t = new URLSearchParams(location.search).get('tema');
-      if (!temas[t]) t = 'padrao';
-      if (t !== 'padrao') d.dataset.tema = t;
-      d.style.backgroundColor = temas[t];
-      document.querySelector('meta[name="theme-color"]').content = temas[t];
+      d.style.backgroundColor = '#ecd9b9';
+      document.querySelector('meta[name="theme-color"]').content = '#ecd9b9';
     })();
   </script>
   <script>
-    // a página sempre abre no topo: a restauração da rolagem do navegador é desligada aqui, antes
-    // da primeira pintura — carregar ou recarregar nunca traz de volta a posição em que a página
-    // foi deixada. Quem chega por uma âncora de seção continua indo para a âncora.
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
     if (!location.hash) {
       window.addEventListener('pageshow', function () { window.scrollTo(0, 0); });
@@ -41,15 +40,9 @@
       window.addEventListener('beforeunload', function () { window.scrollTo(0, 0); });
     }
   </script>
-  <!-- Medição da campanha — SÓ nesta página (o resto do site não carrega tag nenhuma).
-       A tag é a que já mede o site atual dele (jonasaraujo.com): o Google Ads AW-10789250074,
-       encontrado no código-fonte da página viva, onde o Wix a carrega por um código
-       personalizado com gtag('config', 'AW-10789250074'). Aqui ela entra direta.
-       O clique em qualquer botão de WhatsApp da página dispara o evento "clique_whatsapp"
-       (o registro está no script do fim do body, por delegação, sem impedir a navegação).
-       A ação de conversão do clique ("Clique no WhatsApp — Site") foi criada na conta e o
-       rótulo dela está preenchido na constante ROTULO_CONVERSAO_WHATSAPP (fim do body):
-       o clique conta como conversão (send_to AW-10789250074/YClxCMWp8NEdEJrI25go). -->
+  <!-- Medição da campanha — SÓ nesta página. A ação de conversão do clique no WhatsApp
+       ("Clique no WhatsApp — Site", rótulo no script do fim do body) foi mantida da
+       página atual, sem alteração. -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-10789250074"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -57,393 +50,313 @@
     gtag('js', new Date());
     gtag('config', 'AW-10789250074');
   </script>
-  <style>body{margin:0}</style>
-  <script type="module" crossorigin src="./assets/psicoterapia-BFbOljZz.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
-  <link rel="modulepreload" crossorigin href="./assets/nav-lR23fv25.js">
-  <link rel="modulepreload" crossorigin href="./assets/fotografia-kiYPyMh_.js">
-  <link rel="stylesheet" crossorigin href="./assets/psicoterapia-CfHZ0YRQ.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>:root{--papel:#ecd9b9;--tinta:#241e17;--suave:#6b6156;--linha:#e7d3ae;--destaque:#b45601;--amarelo:#feb903;--oliva:#a39b46;--cartao:#e2d0ab;--sobredestaque:#fff}*{box-sizing:border-box;margin:0;padding:0}body{background:var(--papel);color:var(--tinta);font-family:DM Sans,sans-serif;font-size:17px;line-height:1.55}h1,h2,h3{font-family:Bricolage Grotesque,sans-serif;line-height:1.1}.wrap{max-width:1320px;margin:0 auto;padding:0 2rem}.hero{padding:3.6rem 0 3rem}.hero-grade{grid-template-columns:1.15fr .85fr;align-items:start;column-gap:2.2rem;display:grid}.hero-grade>img{grid-area:1/2/span 7}.rotulo{letter-spacing:.18em;text-transform:uppercase;color:var(--destaque);white-space:nowrap;margin-bottom:.9rem;font-size:.8rem;font-weight:700}@media (max-width:760px){.rotulo{letter-spacing:.06em;justify-content:space-between;align-self:stretch;font-size:3.4vw;display:flex}}.hero h1{font-size:clamp(2.2rem,5.4vw,3.6rem);font-weight:800}.publicos{color:var(--tinta);margin-top:.55rem;font-size:1.05rem}@media (max-width:480px){.publicos br{display:none}}.hero .quem{color:var(--tinta);max-width:560px;margin-top:1.1rem;font-size:1.05rem}.hero img{aspect-ratio:4/4;object-fit:cover;object-position:center 15%;border-radius:999px 999px 20px 20px;width:100%;display:block}.colunas{grid-template-columns:1.5fr .8fr;align-items:start;gap:2.2rem;display:grid}.colunas .foto-lado{aspect-ratio:4/3;object-fit:cover;object-position:center;border-radius:24px;grid-area:1/2;width:100%;display:block}.espaco-fotos{grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:1.6rem;display:grid}.espaco-fotos img{aspect-ratio:4/3;object-fit:cover;border-radius:24px;width:100%;display:block}.colunas .miolo{grid-area:1/1;min-width:0}.colunas .grade{grid-template-columns:1fr}.colunas .texto{background:var(--cartao);border-radius:24px;max-width:none;padding:1.6rem 1.7rem}.preco-cedo{flex-wrap:wrap;align-items:baseline;gap:.4rem 1rem;margin-top:1.4rem;display:flex}.preco-linha{margin-top:1.4rem}.preco-linha .preco-cedo{margin-top:0}.preco-linha .btn{margin-top:1.4rem}.btn{background:var(--destaque);color:var(--sobredestaque);border:1.5px solid var(--destaque);border-radius:999px;padding:.9rem 1.55rem;font-weight:700;text-decoration:none;display:inline-block}.btn:hover{background:var(--tinta);border-color:var(--tinta)}.fixo{background:var(--tinta);color:var(--papel);z-index:20;border:none;position:fixed;bottom:1rem;right:max(1rem,50vw - 660px + 2rem);box-shadow:0 8px 24px #00000040}section{border-top:1px solid var(--linha);padding:3.6rem 0}section h2{margin-bottom:1.5rem;padding-bottom:.6rem;font-size:clamp(1.6rem,3.4vw,2.3rem);font-weight:800;position:relative}section h2:after{content:"";background:var(--destaque);border-radius:2px;width:52px;height:3px;position:absolute;bottom:0;left:0}section .intro{color:var(--tinta);max-width:700px;margin:-.7rem 0 1.8rem}.grade{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;display:grid}.cartao{background:var(--cartao);border:none;border-radius:24px;padding:1.6rem}.cartao h3{margin-bottom:.45rem;font-size:1.15rem}.cartao p{color:var(--suave);font-size:.96rem}.texto{max-width:760px;color:var(--tinta);flex-direction:column;gap:1rem;display:flex}.texto-cartao{background:var(--cartao);border-radius:24px;max-width:none;padding:1.6rem 1.7rem}.citacao{text-align:center;max-width:700px;margin:0 auto}.citacao p{font-family:Bricolage Grotesque,sans-serif;font-size:clamp(1.5rem,3.4vw,2.4rem);font-weight:600;line-height:1.25}.citacao cite{color:var(--suave);margin-top:1rem;font-size:1rem;font-style:normal;display:block}.faq-item{border-bottom:1px solid var(--linha);padding:1rem 0}.faq-q{all:unset;box-sizing:border-box;cursor:pointer;border-radius:14px;justify-content:space-between;align-items:baseline;gap:1rem;width:100%;padding:1.05rem 1rem;font-family:Bricolage Grotesque,sans-serif;font-size:1.05rem;font-weight:700;transition:background .3s,color .25s;display:flex}.faq-item:hover .faq-q,.faq-item.aberto .faq-q{background:var(--destaque);color:var(--papel)}.faq-item:hover .faq-icone,.faq-item.aberto .faq-icone{color:var(--papel)}.faq-a-in{min-height:0;padding:0 1rem;overflow:hidden}.faq-a .f-maior{color:var(--tinta);font-size:1.1rem;font-weight:600;line-height:1.45}.faq-a .f-menor{color:var(--suave);margin-top:.35rem;font-size:.97rem;display:block}.faq-icone{color:var(--destaque);font-weight:400;transition:transform .35s}.faq-item.aberto .faq-icone{transform:rotate(45deg)}.faq-item.aberto .faq-a{grid-template-rows:1fr}.faq-a{grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.25,.6,.25,1);display:grid}.faq-a p{color:var(--tinta);margin-top:.6rem}.capitulo{border-top:1px solid var(--linha);grid-template-columns:auto 1fr 300px;align-items:start;gap:1.6rem;padding:1.8rem 0;display:grid}.capitulo__num{color:var(--destaque);font-family:Bricolage Grotesque,sans-serif;font-size:1.6rem;font-weight:800;line-height:1}.capitulo__periodo{letter-spacing:.14em;text-transform:uppercase;color:var(--suave);margin-bottom:.4rem;font-size:.82rem;font-weight:700}.capitulo h3{margin-bottom:.5rem;font-size:1.35rem}.capitulo__texto{color:var(--tinta);max-width:620px}.capitulo__texto a{color:var(--destaque)}.capitulo figure img{aspect-ratio:4/3;object-fit:cover;border-radius:24px;width:100%;display:block}.capitulo--sem-foto{grid-template-columns:auto 1fr}.formacao{margin-top:2.2rem}.formacao h3{margin-bottom:1rem;font-size:1.35rem}.formacao ul{list-style:none}.formacao li{border-top:1px solid var(--linha);gap:1.2rem;padding:.8rem 0;display:flex}.formacao .apoio__periodo{width:110px;color:var(--destaque);flex:none;font-weight:700}.valor-numero{margin:.4rem 0 1rem;font-family:Bricolage Grotesque,sans-serif;font-size:clamp(2.6rem,6vw,4rem);font-weight:800;line-height:1}.valor-nota{letter-spacing:.14em;text-transform:uppercase;color:var(--suave);font-size:.82rem;font-weight:700}.final{text-align:center;max-width:700px;margin:0 auto}.final h2:after{left:50%;transform:translate(-50%)}.final .intro{margin-left:auto;margin-right:auto}.assinatura{color:var(--suave);margin-top:1.4rem;font-size:.95rem}footer{border-top:1px solid var(--linha);color:var(--suave);padding:2rem 0 1.2rem;font-size:.92rem}footer p+p{margin-top:.45rem}footer a{color:inherit}.endereco{white-space:nowrap}@media (max-width:760px){.endereco{font-size:3.15vw}}.f-nome{color:var(--tinta);font-family:Bricolage Grotesque,sans-serif;font-size:1.12rem}#agendar{padding-top:2.2rem}@media (max-width:760px){.espaco-fotos{grid-template-columns:1fr}footer{padding-bottom:5.6rem}}footer strong{color:var(--tinta)}@media (max-width:760px){.hero{padding:2.2rem 0}.hero-grade{flex-direction:column;align-items:stretch;gap:1.05rem;display:flex}.hero .rotulo,.hero h1,.hero .quem,.hero .publicos,.hero .preco-linha{margin:0}.preco-linha{justify-content:space-between;align-items:stretch;gap:1rem;display:flex}.preco-linha .preco-cedo{flex:none;justify-content:center}.preco-linha .btn{text-align:center;flex:1;justify-content:center;align-items:center;min-width:0;margin-top:0;padding:.55rem .9rem;font-size:.82rem;line-height:1.2;display:flex}.hero img{aspect-ratio:4/3.4}.wrap{padding:0 1.25rem}}@media (max-width:1024px){.hero-grade{column-gap:1.6rem}.colunas{gap:1.6rem}section{padding-top:2.9rem;padding-bottom:2.9rem}}@media (max-width:760px){.colunas{grid-template-columns:1fr;gap:1.4rem}.colunas .foto-lado{aspect-ratio:4/3.4;object-position:center;grid-area:auto/1}.colunas .miolo{grid-area:auto/1}section{padding:2.6rem 0}.preco-cedo{flex-direction:column;align-items:flex-start}.fixo{text-align:center;padding:1rem 1rem env(safe-area-inset-bottom);border-radius:18px 18px 0 0;font-size:.95rem;line-height:1.2;bottom:0;left:0;right:0}.capitulo{grid-template-columns:1fr;gap:.8rem}.capitulo figure img{aspect-ratio:16/9}}.colunas.quadro{align-items:stretch}.colunas.quadro .miolo{flex-direction:column;gap:1.2rem;height:100%;display:flex}.colunas.quadro .btn-secao{align-self:flex-start;margin-top:auto}.colunas.inv{grid-template-columns:.8fr 1.5fr}.colunas.inv .foto-lado{aspect-ratio:4/5;grid-column:1}.colunas.inv .miolo{grid-column:2}.colunas.estica{align-items:stretch}.colunas.estica .miolo{height:100%}.colunas.estica .texto{justify-content:flex-start;gap:1.1rem}@media (max-width:760px){.colunas.inv .foto-lado{aspect-ratio:4/3.4;grid-column:1}.colunas.inv .miolo{grid-column:1}.colunas.inv{grid-template-columns:1fr}}img{-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}.revelar{opacity:0;transition:opacity 1.15s cubic-bezier(.25,.6,.25,1),transform 1.15s cubic-bezier(.25,.6,.25,1);transform:translateY(16px)}.revelar.visivel{opacity:1;transform:none}.revelar.a1{transition-delay:.14s}.revelar.a2{transition-delay:.28s}.revelar.a3{transition-delay:.42s}@media (prefers-reduced-motion:reduce){.revelar{opacity:1;transition:none;transform:none}}.revelar-foto{opacity:0;transition:opacity 1.5s cubic-bezier(.25,.6,.25,1),transform 1.5s cubic-bezier(.25,.6,.25,1);transform:scale(1.04)}.revelar-foto.visivel{opacity:1;transform:none}@media (prefers-reduced-motion:reduce){.revelar-foto{opacity:1;transition:none;transform:none}}</style>
 </head>
 <body>
-  <!-- A PÁGINA MESCLADA (decisão do Jonas, 2026-12-21): esta é a página oficial da campanha
-       E a página de Psicologia do portfólio, numa página só. A base é o conteúdo completo
-       da antiga inicial-teste (a reprodução da página inicial do jonasaraujo.com): abertura,
-       citação de Freud, Sobre Mim, O Espaço, Como a terapia funciona, Psicanálise, Pilares,
-       A terapia pode te ajudar, Dúvidas Frequentes e o fecho. Da página de campanha anterior
-       entraram: a medição completa, o preço visível já na abertura, a seção Para quem é, a
-       seção Valor com os pacotes, as barras fixas de WhatsApp, o cabeçalho enxuto e o
-       rodapé enxuto (este, com a porta de saída digna: o link Portfólio completo). Entram
-       também, inteiros, os capítulos da escuta da antiga frente de Psicologia (intro, os
-       quatro capítulos e a formação — esclarecimento das 23:32), e as Dúvidas Frequentes
-       fundem as perguntas da inicial com as da campanha, sem duplicar. NÃO
-       entraram, por serem vazamento numa página de conversão: o letreiro da APSIQUÊ, o
-       símbolo dela, a seção do Substack e o convite do Instagram. A marca S1 não entra em
-       lugar nenhum: ela não foi aprovada e ficou só guardada. -->
-  <!-- cabeçalho enxuto de campanha: só a marca e a pílula do WhatsApp — nenhum link de
-       navegação, pra quem chega do anúncio não sair da página antes de converter -->
-  <header class="camp__topo">
-    <a class="camp__topo-marca" href="./#topo" aria-label="Jonas Araújo, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" role="img" aria-label="Jonas Araújo"><text x="0" y="168" font-family="'Bricolage Grotesque Variable', sans-serif" font-weight="600" font-size="167" letter-spacing="-0.012em" textLength="1000" lengthAdjust="spacing" fill="currentColor">Jonas Araújo</text></svg>
-</a>
-    <a class="pilula pilula--tinta camp__topo-cta" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Falar no WhatsApp</a>
-  </header>
-  <main class="foto ini">
-    <!-- a abertura, como na página viva: o nome, a função e o CRP em destaque, as quatro
-         perguntas rápidas ao lado e o retrato dele — com o acréscimo da campanha: a pílula
-         de agendamento e o preço, visíveis já aqui -->
-    <section class="ini__hero">
-      <div class="ini__hero-texto">
-        <p class="ini__rotulo">Psicologia Clínica</p>
-        <h1 class="ini__nome">Jonas Araújo</h1>
-        <p class="ini__funcao">Psicólogo Clínico</p>
-        <p class="ini__crp">CRP 02/22025</p>
-        <dl class="ini__mini">
-          <div class="ini__mini-item revela">
-            <dt><button class="ini__mini-botao" type="button" aria-expanded="false">Como marcar um horário?</button></dt>
-            <dd class="ini__resposta"><span class="ini__resposta-in">Clique <a href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">aqui</a> para agendar sua consulta!</span></dd>
-          </div>
-          <div class="ini__mini-item revela a1">
-            <dt><button class="ini__mini-botao" type="button" aria-expanded="false">Qual o momento ideal para fazer terapia?</button></dt>
-            <dd class="ini__resposta"><span class="ini__resposta-in">Quando você percebe que precisa de um espaço seguro e profissional para refletir sobre si mesmo.</span></dd>
-          </div>
-          <div class="ini__mini-item revela a2">
-            <dt><button class="ini__mini-botao" type="button" aria-expanded="false">Quanto tempo dura uma sessão?</button></dt>
-            <dd class="ini__resposta"><span class="ini__resposta-in">As sessões duram aproximadamente 50 minutos, uma vez por semana.</span></dd>
-          </div>
-          <div class="ini__mini-item revela a3">
-            <dt><button class="ini__mini-botao" type="button" aria-expanded="false">O que esperar da primeira sessão?</button></dt>
-            <dd class="ini__resposta"><span class="ini__resposta-in">Momento ideal para nos conhecermos, entender como funciona a terapia e esclarecer possíveis dúvidas.</span></dd>
-          </div>
-        </dl>
-        <p class="ini__acao revela">
-          <a class="pilula pilula--tinta ini__cta" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Agendar pelo WhatsApp</a>
-          <span class="ini__preco">Sessão de 50 minutos — R$ 200</span>
-        </p>
-      </div>
-      <figure class="foto-item ini__retrato" data-grupo="inicial"><img src="./inicial/retrato.jpg" alt="Jonas Araújo" width="1000" height="1110" draggable="false" decoding="async" /></figure>
-    </section>
 
-    <!-- da página de campanha: para quem é o atendimento, logo depois da abertura -->
-    <section class="camp__secao">
-      <h2 class="camp__secao-titulo">Para quem é</h2>
-      <p class="camp__texto camp__texto--grande">Atendo adultos, casais e público LGBT on-line, em qualquer lugar do Brasil — e presencialmente no Pina, em Recife. Para quem percebe que algo se repete — nas relações, no trabalho, no corpo — e quer compreender essa repetição em vez de apenas administrá-la. Não é preciso chegar com um diagnóstico ou com tudo organizado: a primeira conversa serve justamente para situar a demanda.</p>
-    </section>
+<main class="wrap">
 
-    <!-- a citação de Freud, centralizada e grande (desenho de 2026-12-21), fazendo a
-         passagem para a foto larga do consultório -->
-    <section class="ini__secao">
-      <blockquote class="ini__citacao revela">
-        <p>Volte seus olhos para dentro, contemple suas próprias profundezas, aprenda primeiro a conhecer-se.</p>
-        <cite>— Sigmund Freud</cite>
-      </blockquote>
-      <figure class="foto-item ini__larga revela revela--foto" data-grupo="inicial"><img src="./inicial/psique-1.jpg" alt="A Psiquê" width="1600" height="800" draggable="false" decoding="async" loading="lazy" /></figure>
-    </section>
-
-    <section class="ini__secao" id="sobre">
-      <h2 class="ini__titulo revela">Sobre Mim</h2>
-      <p class="ini__texto ini__texto--grande revela">Sou psicólogo clínico, graduado em Psicologia pela UNIFAFIRE em 2016. Construo minha prática desde 2017, com experiência na clínica e em políticas públicas — incluindo atuação com pessoas em situação de vulnerabilidade social e uso problemático de álcool e outras drogas — e atendo em consultório particular desde 2019, em uma prática orientada pela psicanálise. Tenho formação também pela pós-graduação em Semiótica e Análise do Discurso (FAMEESP). Minha escuta é atravessada pelo interesse na linguagem, no corpo e nos processos de subjetivação, em diálogo constante com a arte.</p>
-      <p class="ini__acao revela">
-        <a class="pilula pilula--tinta ini__cta" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Fale comigo!</a>
-      </p>
-      <figure class="foto-item ini__larga revela revela--foto" data-grupo="inicial"><img src="./inicial/psique-2.jpg" alt="A Psiquê" width="1600" height="800" draggable="false" decoding="async" loading="lazy" /></figure>
-    </section>
-
-    <section class="ini__secao">
-      <h2 class="ini__titulo revela">O Espaço</h2>
-      <p class="ini__texto ini__texto--grande revela">O espaço da psicoterapia é, antes de tudo, um lugar de acolhimento. Acolher é oferecer presença, escuta, cuidado e sustentação — um ambiente em que é possível existir sem defesas excessivas. Para tornar-se quem se é, é necessário acolher aquilo que se vive no presente. É nesse tempo, aberto às experiências e às transformações, que surgem novas possibilidades de compreensão e de criação de si. A psicoterapia, assim, torna-se um espaço onde o sujeito pode se reinventar e construir modos mais singulares e potentes de estar na vida.</p>
-      <p class="ini__acao revela">
-        <a class="pilula ini__cta" href="#duvidas">Tire suas dúvidas!</a>
-      </p>
-      <figure class="foto-item ini__larga revela revela--foto" data-grupo="inicial"><img src="./inicial/espaco.jpg" alt="" width="1440" height="901" draggable="false" decoding="async" loading="lazy" /></figure>
-    </section>
-
-    <!-- como a terapia funciona: na página viva, as frases giram num ciclo; aqui são
-         linhas de fio, na ordem em que aparecem lá (são etapas, não perguntas e respostas:
-         o padrão de abrir no hover não se aplica a elas) -->
-    <section class="ini__secao">
-      <h2 class="ini__titulo revela">Como a terapia funciona?</h2>
-      <p class="ini__subtitulo revela">Entenda um pouco mais!</p>
-      <p class="ini__texto ini__texto--grande revela">Enquanto prática do psicólogo, a psicoterapia é um processo de acolhimento, compreensão, análise, experimentação e intervenção.</p>
-      <div class="ini__frases">
-        <div class="ini__frase revela">
-          <h3>Escutar a si mesmo</h3>
-          <p>É o primeiro passo para identificar pontos que precisam de cuidado e acolhimento.</p>
+  <div class="hero">
+    <div class="hero-grade">
+      <p class="rotulo"><span>Psicoterapia</span> <span>·</span> <span>On-line</span> <span>e</span> <span>presencial</span></p>
+      <h1 class="revelar">Psicoterapia orientada pela psicanálise.</h1>
+      <img class="revelar-foto" src="./inicial/retrato.jpg" alt="Jonas Araújo">
+      <p class="quem revelar a1"><strong>Jonas Araújo</strong> · Psicólogo Clínico · CRP 02/22025</p>
+      <p class="publicos revelar a2">Para <strong>adultos, casais e público LGBT</strong> — on-line, em qualquer lugar do Brasil, e presencialmente no Pina, em Recife.</p>
+      <div class="preco-linha revelar a3">
+        <div class="preco-cedo">
+          <span style="font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:1.45rem; line-height:1">R$ 200 <span style="font-weight:600; font-size:.95rem; color:var(--suave)">/ sessão</span></span>
+          <span style="color:var(--suave); font-size:.95rem; line-height:1">Sessões de 50 minutos</span>
         </div>
-        <div class="ini__frase revela">
-          <h3>A psicoterapia é processual</h3>
-          <p>E se desenvolve através da construção de uma relação de confiança e investimento entre terapeuta e consulente.</p>
-        </div>
-        <div class="ini__frase revela">
-          <h3>Estimulando o desenvolvimento</h3>
-          <p>De habilidades, criatividade, autoconhecimento e autossuporte.</p>
-        </div>
-        <div class="ini__frase revela">
-          <h3>Através de métodos, técnicas e abordagens psicológicas</h3>
-          <p>A fim de promover a saúde mental e propiciar condições para o enfrentamento de conflitos.</p>
-        </div>
-        <div class="ini__frase revela">
-          <h3>O autoconhecimento nos torna mais capazes de lidar com os obstáculos</h3>
-          <p>Se conhecer é descobrir nossos limites, encontrar nossas potências e nos empoderar de quem somos e o que queremos.</p>
-        </div>
+        <a class="btn" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Fale comigo</a>
       </div>
-      <p class="ini__acao revela">
-        <a class="pilula pilula--tinta ini__cta" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Agende sua Consulta</a>
-      </p>
-    </section>
-
-    <section class="ini__secao">
-      <h2 class="ini__titulo revela">MAS O QUE É A PSICANÁLISE?</h2>
-      <p class="ini__texto revela">A Psicanálise é um método de investigação e tratamento que busca compreender os conflitos emocionais a partir do inconsciente. Ela parte da ideia de que muitos dos nossos sofrimentos e dificuldades não são totalmente conscientes, mas se manifestam em sintomas, padrões de comportamento e formas de nos relacionarmos.</p>
-      <p class="ini__texto revela">O objetivo da terapia psicanalítica é criar um espaço para falar livremente, onde pensamentos, lembranças e sentimentos possam emergir. A partir disso, é possível identificar repetições, elaborar conflitos e dar novos sentidos às experiências, favorecendo escolhas mais autênticas e maior liberdade diante de si mesmo e do mundo.</p>
-      <p class="ini__texto revela">A psicanálise é indicada para quem deseja se aprofundar no autoconhecimento, compreender a raiz dos seus sintomas e transformar a forma como lida com suas angústias. O processo envolve a escuta qualificada do analista e o trabalho constante de interpretação, permitindo que o paciente acesse conteúdos inconscientes e os elabore em palavras, alcançando mudanças mais profundas e duradouras.</p>
-    </section>
-
-    <section class="ini__secao">
-      <h2 class="ini__titulo revela">Pilares Fundamentais da Minha Prática</h2>
-      <div class="ini__pilares">
-        <div class="ini__pilar revela">
-          <h3>I | Identificar</h3>
-          <p>Reconhecer padrões emocionais que se repetem e limitam seu crescimento.</p>
-        </div>
-        <div class="ini__pilar revela a1">
-          <h3>II | Elaborar</h3>
-          <p>Dar sentido ao que se vive, escutar o que está por trás do sintoma e sustentar o processo.</p>
-        </div>
-        <div class="ini__pilar revela a2">
-          <h3>III | Transformar</h3>
-          <p>Desenvolver novas possibilidades de existir, sentir e se relacionar consigo e com o mundo.</p>
-        </div>
-      </div>
-      <p class="ini__acao revela">
-        <a class="pilula pilula--tinta ini__cta" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Agende sua Consulta</a>
-      </p>
-    </section>
-
-    <!-- OS CAPÍTULOS DA ESCUTA (esclarecimento do Jonas, 2026-12-21, 23:32): o conteúdo da
-         antiga frente de Psicologia (psicologia.html, hoje stub pra cá) entra INTEIRO nesta
-         página, como seção própria — a intro da frente, os quatro capítulos numerados e o
-         bloco de formação. Nada da frente ficou órfão. A posição é esta: depois da
-         Psicanálise e dos Pilares, antes de "A terapia pode te ajudar" — quem lê já sabe o
-         que é a prática; aqui vê onde ela acontece e o que a sustenta, e só então as
-         situações que a terapia acolhe. O desenho (número, período, título, texto e foto)
-         é o original da frente, da folha frente.css, que esta página já importa. Os links
-         @apsique dentro dos textos dos capítulos são parte do texto original da frente
-         (o consultório e os encontros são lá) — não são o letreiro nem o convite social
-         que a mescla tirou. -->
-    <section class="capitulos">
-      <div class="ini__secao capitulos__cabeca">
-        <h2 class="ini__titulo revela">Capítulos da escuta</h2>
-        <div class="frente__intro">
-          <p>Sou psicólogo clínico. A prática se projeta desde 2017; o consultório particular, desde 2019 — psicoterapia de orientação psicanalítica, no Recife e on-line.</p>
-          <p>Desde 2021, na Galeria Joana d'Arc, no Pina, mantenho um espaço de encontro entre psicologia, arte e cultura: a APSIQUÊ, desde agosto de 2026 também uma sociedade com Raiza Cardoso.</p>
-        </div>
-      </div>
-      <article class="capitulo">
-        <p class="capitulo__num">01</p>
-        <div>
-          <p class="capitulo__periodo">Desde 2019 · Recife e on-line</p>
-          <h2>Consultório particular</h2>
-          <p class="capitulo__texto">Psicoterapia de orientação psicanalítica, presencial e on-line, na Galeria Joana d'Arc (Av. Herculano Bandeira, 513, Pina). <a href="https://www.instagram.com/apsique/" target="_blank" rel="noopener">@apsique</a></p>
-        </div>
-        <figure class="foto-item" data-grupo="psicologia"><img src="./trabalhos/psicoterapia.webp" alt="" width="1600" height="1067" draggable="false" loading="lazy" decoding="async" /></figure>
-      </article>
-      <article class="capitulo">
-        <p class="capitulo__num">02</p>
-        <div>
-          <p class="capitulo__periodo">Desde 2021 · Recife</p>
-          <h2>APSIQUÊ</h2>
-          <p class="capitulo__texto">O espaço de psicologia, arte e cultura na Galeria Joana d'Arc; desde agosto de 2026, em sociedade com Raiza Cardoso. <a href="https://www.instagram.com/apsique.cultura/" target="_blank" rel="noopener">@apsique.cultura</a></p>
-        </div>
-        <figure class="foto-item" data-grupo="psicologia"><img src="./trabalhos/apsique.webp" alt="" width="800" height="534" draggable="false" loading="lazy" decoding="async" /></figure>
-      </article>
-      <article class="capitulo capitulo--sem-foto">
-        <p class="capitulo__num">03</p>
-        <div>
-          <p class="capitulo__periodo">2019–2020 · Pernambuco</p>
-          <h2>Programa ATITUDE</h2>
-          <p class="capitulo__texto">Técnico social em psicologia na Secretaria de Políticas de Prevenção à Violência e às Drogas (SPVD), no Centro de Prevenção às Dependências — a frente Atitude nas Ruas, de acompanhamento de usuários de crack e outras drogas em situação de vulnerabilidade social.</p>
-        </div>
-      </article>
-      <article class="capitulo">
-        <p class="capitulo__num">04</p>
-        <div>
-          <p class="capitulo__periodo">Recife</p>
-          <h2>Encontros Não-Mono</h2>
-          <p class="capitulo__texto">Rodas de conversa sobre não monogamia, na APSIQUÊ (Galeria Joana d'Arc). <a href="https://www.instagram.com/apsique/" target="_blank" rel="noopener">@apsique</a></p>
-        </div>
-        <figure class="foto-item" data-grupo="psicologia"><img src="./trabalhos/encontros.webp" alt="" width="642" height="800" draggable="false" loading="lazy" decoding="async" /></figure>
-      </article>
-      <section class="frente__apoio">
-        <h2>A formação que sustenta a clínica</h2>
-        <ul>
-          <li><span class="apoio__periodo">2012–2016</span><span>Graduação em Psicologia — UNIFAFIRE, a formação de base da prática clínica.</span></li>
-          <li><span class="apoio__periodo">2019</span><span>CRP 02/22025, o registro profissional de psicólogo.</span></li>
-          <li><span class="apoio__periodo">Desde 2023</span><span>Aprofundamento em psicanálise, a formação continuada que sustenta a clínica hoje.</span></li>
-          <li><span class="apoio__periodo">Desde 2023</span><span>Pós-graduação em Semiótica e Análise do Discurso — FAMEESP, atualmente trancada.</span></li>
-        </ul>
-      </section>
-    </section>
-
-    <!-- as situações: a mesma grade de oito itens da página viva (é a seção "A terapia
-         pode te ajudar!" da página inicial do site dele) -->
-    <section class="ini__secao">
-      <h2 class="ini__titulo revela">A terapia pode te ajudar!</h2>
-      <div class="ini__cards">
-        <div class="ini__card revela">
-          <h3>Sensação de Vazio</h3>
-          <p>É um sentimento que surge quando há uma desconexão entre o que a pessoa vivencia e o que realmente deseja.</p>
-        </div>
-        <div class="ini__card revela a1">
-          <h3>Crises Existenciais</h3>
-          <p>São momentos em que mergulhamos em profunda reflexão, questionando vários aspectos da nossa existência.</p>
-        </div>
-        <div class="ini__card revela a2">
-          <h3>Conflitos Internos</h3>
-          <p>Desejos contraditórios e valores conflitantes podem gerar sofrimento e dificultar a tomada de decisões.</p>
-        </div>
-        <div class="ini__card revela a3">
-          <h3>Baixa Autoestima</h3>
-          <p>A desvalorização constante de si e a insegurança podem ter um impacto negativo significativo em nossa autoimagem.</p>
-        </div>
-        <div class="ini__card revela">
-          <h3>Dificuldades nos Relacionamentos</h3>
-          <p>A dificuldade em manter relacionamentos saudáveis e estabelecer conexões pode estar ligada a padrões de comportamento.</p>
-        </div>
-        <div class="ini__card revela a1">
-          <h3>Medo do Fracasso</h3>
-          <p>O medo do fracasso, uma fonte significativa de ansiedade, pode te impedir de aproveitar oportunidades que poderiam levar ao seu crescimento pessoal.</p>
-        </div>
-        <div class="ini__card revela a2">
-          <h3>Padrões Repetitivos de Comportamentos</h3>
-          <p>A autossabotagem e as escolhas prejudiciais podem ser uma fonte constante de frustração e sofrimento.</p>
-        </div>
-        <div class="ini__card revela a3">
-          <h3>Traumas Não Resolvidos</h3>
-          <p>Traumas podem causar ansiedade e depressão, que muitas vezes afetam o bem-estar de forma sutil, mas significativa.</p>
-        </div>
-      </div>
-      <p class="ini__acao revela">
-        <a class="pilula pilula--tinta ini__cta" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Agende sua Consulta</a>
-      </p>
-    </section>
-
-    <!-- as Dúvidas Frequentes FUNDIDAS (esclarecimento do Jonas, 2026-12-21, 23:32): as 4
-         perguntas da inicial-teste + as 6 Perguntas frequentes da campanha, num bloco só,
-         sem duplicar as repetidas. Duas fusões: "Você atende on-line?" (campanha) entrou na
-         pergunta mais ampla da inicial ("Atende de forma on-line, presencial ou híbrida?"),
-         cuja resposta ganhou o "no Pina, em Recife" da campanha; e "Quanto custa?"
-         (inicial) foi substituída por "Quanto custa a sessão?" (campanha), com a resposta
-         de preço aberto da campanha — a resposta antiga, que mandava perguntar o valor no
-         WhatsApp, contradizia o preço visível desde a abertura desta página. Resultado:
-         8 perguntas, todas no componente de abrir no hover/toque. -->
-    <section class="ini__secao" id="duvidas">
-      <h2 class="ini__titulo revela">Dúvidas Frequentes</h2>
-      <div class="ini__pergunta revela">
-        <h3><button class="ini__pergunta-botao" type="button" aria-expanded="false">Como começo?</button></h3>
-        <div class="ini__resposta"><div class="ini__resposta-in"><p><span class="f-maior">Pelo WhatsApp.</span><span class="f-menor">A partir da primeira conversa, combinamos horário e formato.</span></p></div></div>
-      </div>
-      <div class="ini__pergunta revela">
-        <h3><button class="ini__pergunta-botao" type="button" aria-expanded="false">Atende de forma on-line, presencial ou híbrida?</button></h3>
-        <div class="ini__resposta"><div class="ini__resposta-in"><p><span class="f-maior">Atendo presencialmente, em consultório no Pina, em Recife, e também de forma on-line, via videoconferência.</span><span class="f-menor">O modelo pode ser combinado conforme sua rotina e necessidade.</span></p></div></div>
-      </div>
-      <div class="ini__pergunta revela">
-        <h3><button class="ini__pergunta-botao" type="button" aria-expanded="false">Onde fica o consultório?</button></h3>
-        <div class="ini__resposta"><div class="ini__resposta-in"><p><span class="f-maior">No Pina, em Recife.</span><span class="f-menor">O atendimento on-line é por videochamada.</span></p></div></div>
-      </div>
-      <div class="ini__pergunta revela">
-        <h3><button class="ini__pergunta-botao" type="button" aria-expanded="false">Quem você atende?</button></h3>
-        <div class="ini__resposta"><div class="ini__resposta-in"><p><span class="f-maior">Adultos, casais e público LGBT.</span></p></div></div>
-      </div>
-      <div class="ini__pergunta revela">
-        <h3><button class="ini__pergunta-botao" type="button" aria-expanded="false">Qual é a sua abordagem?</button></h3>
-        <div class="ini__resposta"><div class="ini__resposta-in"><p><span class="f-maior">Psicoterapia orientada pela psicanálise.</span></p></div></div>
-      </div>
-      <div class="ini__pergunta revela">
-        <h3><button class="ini__pergunta-botao" type="button" aria-expanded="false">Quanto custa a sessão?</button></h3>
-        <div class="ini__resposta"><div class="ini__resposta-in"><p><span class="f-maior">R$ 200,</span><span class="f-menor">com pacotes e condições caso a caso.</span></p></div></div>
-      </div>
-      <div class="ini__pergunta revela">
-        <h3><button class="ini__pergunta-botao" type="button" aria-expanded="false">Aceita plano de saúde?</button></h3>
-        <div class="ini__resposta"><div class="ini__resposta-in"><p><span class="f-maior">Atendo apenas de forma particular.</span><span class="f-menor">Caso deseje, disponibilizo recibos para que você possa solicitar o reembolso ao seu plano de saúde.</span></p></div></div>
-      </div>
-      <div class="ini__pergunta revela">
-        <h3><button class="ini__pergunta-botao" type="button" aria-expanded="false">Há política de cancelamento?</button></h3>
-        <div class="ini__resposta"><div class="ini__resposta-in"><p><span class="f-maior">Sim.</span><span class="f-menor">Cancelamentos ou remarcações devem ser feitos com 24 horas de antecedência. Faltas ou cancelamentos fora desse prazo são cobrados integralmente, pois o horário fica reservado exclusivamente para você.</span></p></div></div>
-      </div>
-    </section>
-
-    <!-- da página de campanha: o valor com os pacotes, antes do fecho -->
-    <section class="camp__secao camp__secao--nota">
-      <p class="camp__nota">Sessão de 50 minutos</p>
-      <div>
-        <h2 class="camp__secao-titulo">Valor</h2>
-        <p class="camp__valor-numero">R$ 200</p>
-        <p class="camp__texto">Para quem segue em acompanhamento, há pacotes (5 sessões por R$ 875; 10 por R$ 1.500) e condições especiais conversadas caso a caso.</p>
-        <p class="camp__acao">
-          <a class="pilula pilula--tinta camp__cta" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Falar no WhatsApp</a>
-        </p>
-      </div>
-    </section>
-
-    <section class="ini__fecho">
-      <p class="ini__fecho-frase revela">Entre em contato para agendar sua consulta!</p>
-      <p class="ini__acao revela">
-        <a class="pilula pilula--tinta ini__cta" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Fale comigo no Whatsapp!</a>
-      </p>
-      <p class="ini__assinatura">Jonas Araújo — Psicólogo Clínico | CRP 02/22025</p>
-    </section>
-  </main>
-  <!-- rodapé enxuto de campanha: só o essencial de identificação (nome, CRP, endereço,
-       e-mail) — e, porque esta página é também a Psicologia do portfólio, uma porta de
-       saída digna e discreta: o link pro portfólio completo -->
-  <footer class="camp__rodape">
-    <p class="camp__rodape-nome">Jonas Araújo — Psicólogo clínico, CRP 02/22025</p>
-    <address class="camp__rodape-contato">
-      <span>Av. Herculano Bandeira, 513 · Pina, Recife</span>
-      <a href="mailto:contatojonasaraujo@gmail.com">contatojonasaraujo@gmail.com</a>
-    </address>
-    <p class="camp__rodape-portfolio"><a href="./">Portfólio completo</a></p>
-  </footer>
-  <!-- o caminho de conversão sempre ao alcance: no celular (o tráfego da campanha), a pílula
-       do WhatsApp fica fixa no pé da tela; no desktop, uma pílula discreta acompanha a rolagem
-       no canto inferior direito e recua quando o rodapé entra na tela -->
-  <div class="camp__fixo">
-    <a class="pilula pilula--tinta" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Falar no WhatsApp</a>
+    </div>
   </div>
-  <script>
-    // O clique no WhatsApp como medição da campanha: qualquer botão da página (cabeçalho,
-    // abertura, valor, fecho e o fixo) dispara o evento "clique_whatsapp" na tag do Google —
-    // por delegação, sem impedir a navegação pro WhatsApp. O mesmo clique entra no dataLayer
-    // com o nome do evento, pra um contêiner do Tag Manager o aproveitar se um dia for
-    // instalado aqui (no site atual dele há dois: GTM-KJK97TCG e GTM-N83LBN57).
-    // A ação de conversão do clique foi criada na conta do Google Ads ("Clique no
-    // WhatsApp — Site") e o rótulo dela está na constante abaixo: com o rótulo preenchido,
-    // o clique conta como conversão (send_to: 'AW-10789250074/YClxCMWp8NEdEJrI25go').
-    var ROTULO_CONVERSAO_WHATSAPP = 'YClxCMWp8NEdEJrI25go';
-    document.addEventListener('click', function (e) {
-      if (!e.target.closest) return;
-      var a = e.target.closest('a[href*="api.whatsapp.com"], a[href*="wa.me"]');
-      if (!a) return;
-      window.dataLayer = window.dataLayer || [];
-      if (typeof gtag === 'function') {
-        gtag('event', 'clique_whatsapp', { event_category: 'contato', event_label: 'whatsapp' });
-        if (ROTULO_CONVERSAO_WHATSAPP) {
-          gtag('event', 'conversion', { send_to: 'AW-10789250074/' + ROTULO_CONVERSAO_WHATSAPP });
-        }
-      }
-      window.dataLayer.push({ event: 'clique_whatsapp', canal: 'whatsapp' });
-    });
 
-    // No desktop, a pílula fixa recua quando o rodapé entra na tela — ela nunca cobre o fim
-    // da página. (No celular a barra ocupa o pé com o respiro do body, como sempre foi; a
-    // classe de recuo só tem efeito visual na media de telas grandes, no CSS.)
-    (function () {
-      var fixo = document.querySelector('.camp__fixo');
-      var rodape = document.querySelector('.camp__rodape');
-      if (!fixo || !rodape || !('IntersectionObserver' in window)) return;
-      new IntersectionObserver(function (entradas) {
-        fixo.classList.toggle('camp__fixo--recua', entradas[0].isIntersecting);
-      }, { rootMargin: '0px 0px 24px 0px' }).observe(rodape);
-    })();
-  </script>
+  <section>
+    <h2 class="revelar">Para quem é</h2>
+    <p class="intro revelar a1">Atendo adultos, casais e público LGBT on-line, em qualquer lugar do Brasil — e presencialmente no Pina, em Recife. Para quem percebe que algo se repete — nas relações, no trabalho, no corpo — e quer compreender essa repetição em vez de apenas administrá-la. Não é preciso chegar com um diagnóstico ou com tudo organizado: a primeira conversa serve justamente para situar a demanda.</p>
+  </section>
+
+  <section>
+    <blockquote class="citacao revelar">
+      <p>Volte seus olhos para dentro, contemple suas próprias profundezas, aprenda primeiro a conhecer-se.</p>
+      <cite>— Sigmund Freud</cite>
+    </blockquote>
+  </section>
+
+  <section>
+    <h2 class="revelar">Como funciona</h2>
+    <div class="colunas quadro">
+    <img class="foto-lado revelar-foto" src="./inicial/psique-1.jpg" alt="A Psiquê">
+    <div class="miolo grade">
+      <p class="intro revelar" style="margin:0">Enquanto prática do psicólogo, a psicoterapia é um processo de acolhimento, compreensão, análise, experimentação e intervenção.</p>
+      <article class="cartao revelar">
+        <h3>Escutar a si mesmo</h3>
+        <p>É o primeiro passo para identificar pontos que precisam de cuidado e acolhimento.</p>
+      </article>
+      <article class="cartao revelar a1">
+        <h3>A psicoterapia é processual</h3>
+        <p>E se desenvolve através da construção de uma relação de confiança e investimento entre terapeuta e consulente.</p>
+      </article>
+      <article class="cartao revelar a2">
+        <h3>Estimulando o desenvolvimento</h3>
+        <p>De habilidades, criatividade, autoconhecimento e autossuporte.</p>
+      </article>
+      <article class="cartao revelar a3">
+        <h3>Através de métodos, técnicas e abordagens psicológicas</h3>
+        <p>A fim de promover a saúde mental e propiciar condições para o enfrentamento de conflitos.</p>
+      </article>
+      <article class="cartao revelar">
+        <h3>O autoconhecimento nos torna mais capazes de lidar com os obstáculos</h3>
+        <p>Se conhecer é descobrir nossos limites, encontrar nossas potências e nos empoderar de quem somos e o que queremos.</p>
+      </article>
+      <a class="btn btn-secao revelar" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Agende sua Consulta</a>
+    </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="revelar">O que é a psicanálise?</h2>
+    <div class="texto texto-cartao revelar a1">
+      <p>A Psicanálise é um método de investigação e tratamento que busca compreender os conflitos emocionais a partir do inconsciente. Ela parte da ideia de que muitos dos nossos sofrimentos e dificuldades não são totalmente conscientes, mas se manifestam em sintomas, padrões de comportamento e formas de nos relacionarmos.</p>
+      <p>O objetivo da terapia psicanalítica é criar um espaço para falar livremente, onde pensamentos, lembranças e sentimentos possam emergir. A partir disso, é possível identificar repetições, elaborar conflitos e dar novos sentidos às experiências, favorecendo escolhas mais autênticas e maior liberdade diante de si mesmo e do mundo.</p>
+      <p>A psicanálise é indicada para quem deseja se aprofundar no autoconhecimento, compreender a raiz dos seus sintomas e transformar a forma como lida com suas angústias. O processo envolve a escuta qualificada do analista e o trabalho constante de interpretação, permitindo que o paciente acesse conteúdos inconscientes e os elabore em palavras, alcançando mudanças mais profundas e duradouras.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="revelar">Pilares fundamentais da minha prática</h2>
+    <div class="grade">
+      <article class="cartao revelar">
+        <h3>I | Identificar</h3>
+        <p>Reconhecer padrões emocionais que se repetem e limitam seu crescimento.</p>
+      </article>
+      <article class="cartao revelar a1">
+        <h3>II | Elaborar</h3>
+        <p>Dar sentido ao que se vive, escutar o que está por trás do sintoma e sustentar o processo.</p>
+      </article>
+      <article class="cartao revelar a2">
+        <h3>III | Transformar</h3>
+        <p>Desenvolver novas possibilidades de existir, sentir e se relacionar consigo e com o mundo.</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="revelar">O Espaço</h2>
+    <p class="revelar a1">O espaço da psicoterapia é, antes de tudo, um lugar de acolhimento. Acolher é oferecer presença, escuta, cuidado e sustentação — um ambiente em que é possível existir sem defesas excessivas. Para tornar-se quem se é, é necessário acolher aquilo que se vive no presente. É nesse tempo, aberto às experiências e às transformações, que surgem novas possibilidades de compreensão e de criação de si. A psicoterapia, assim, torna-se um espaço onde o sujeito pode se reinventar e construir modos mais singulares e potentes de estar na vida.</p>
+    <div class="espaco-fotos">
+      <img class="revelar-foto" src="./inicial/psique-2.jpg" alt="A Psiquê">
+      <img class="revelar-foto a1" src="./inicial/espaco.jpg" alt="">
+    </div>
+    <p class="revelar endereco" style="margin-top:1.2rem; color:var(--suave)">Galeria Joana d’Arc — Av. Herculano Bandeira, 513, Pina, Recife.</p>
+  </section>
+
+  <section>
+    <h2 class="revelar">Sobre Mim</h2>
+    <div class="colunas inv estica">
+    <img class="foto-lado revelar-foto" src="./fotografia/bio.jpg" alt="Jonas Araújo">
+    <div class="miolo texto revelar a1">
+      <p>Sou psicólogo clínico, graduado em Psicologia pela UNIFAFIRE em 2016. Construo minha prática desde 2017, com experiência na clínica e em políticas públicas — incluindo atuação com pessoas em situação de vulnerabilidade social e uso problemático de álcool e outras drogas — e atendo em consultório particular desde 2019, em uma prática orientada pela psicanálise. Tenho formação também pela pós-graduação em Semiótica e Análise do Discurso (FAMEESP). Minha escuta é atravessada pelo interesse na linguagem, no corpo e nos processos de subjetivação, em diálogo constante com a arte.</p>
+      <p><a class="btn" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Fale comigo!</a></p>
+    </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="revelar">Capítulos da escuta</h2>
+    <p class="intro revelar a1">Sou psicólogo clínico. A prática se projeta desde 2017; o consultório particular, desde 2019 — psicoterapia de orientação psicanalítica, no Recife e on-line.</p>
+    <p class="intro revelar a2">Desde 2021, na Galeria Joana d'Arc, no Pina, mantenho um espaço de encontro entre psicologia, arte e cultura: a APSIQUÊ, desde agosto de 2026 também uma sociedade com Raiza Cardoso.</p>
+    <article class="capitulo revelar">
+      <p class="capitulo__num">01</p>
+      <div>
+        <p class="capitulo__periodo">Desde 2019 · Recife e on-line</p>
+        <h3>Consultório particular</h3>
+        <p class="capitulo__texto">Psicoterapia de orientação psicanalítica, presencial e on-line, na Galeria Joana d'Arc (Av. Herculano Bandeira, 513, Pina). <a href="https://www.instagram.com/apsique/" target="_blank" rel="noopener">@apsique</a></p>
+      </div>
+      <figure><img src="./trabalhos/psicoterapia.webp" alt=""></figure>
+    </article>
+    <article class="capitulo revelar">
+      <p class="capitulo__num">02</p>
+      <div>
+        <p class="capitulo__periodo">Desde 2021 · Recife</p>
+        <h3>APSIQUÊ</h3>
+        <p class="capitulo__texto">O espaço de psicologia, arte e cultura na Galeria Joana d'Arc; desde agosto de 2026, em sociedade com Raiza Cardoso. <a href="https://www.instagram.com/apsique.cultura/" target="_blank" rel="noopener">@apsique.cultura</a></p>
+      </div>
+      <figure><img src="./trabalhos/apsique.webp" alt=""></figure>
+    </article>
+    <article class="capitulo capitulo--sem-foto revelar">
+      <p class="capitulo__num">03</p>
+      <div>
+        <p class="capitulo__periodo">2019–2020 · Pernambuco</p>
+        <h3>Programa ATITUDE</h3>
+        <p class="capitulo__texto">Técnico social em psicologia na Secretaria de Políticas de Prevenção à Violência e às Drogas (SPVD), no Centro de Prevenção às Dependências — a frente Atitude nas Ruas, de acompanhamento de usuários de crack e outras drogas em situação de vulnerabilidade social.</p>
+      </div>
+    </article>
+    <article class="capitulo revelar">
+      <p class="capitulo__num">04</p>
+      <div>
+        <p class="capitulo__periodo">Recife</p>
+        <h3>Encontros Não-Mono</h3>
+        <p class="capitulo__texto">Rodas de conversa sobre não monogamia, na APSIQUÊ (Galeria Joana d'Arc). <a href="https://www.instagram.com/apsique/" target="_blank" rel="noopener">@apsique</a></p>
+      </div>
+      <figure><img src="./trabalhos/encontros.webp" alt=""></figure>
+    </article>
+    <div class="formacao revelar">
+      <h3>A formação que sustenta a clínica</h3>
+      <ul>
+        <li><span class="apoio__periodo">2012–2016</span><span>Graduação em Psicologia — UNIFAFIRE, a formação de base da prática clínica.</span></li>
+        <li><span class="apoio__periodo">2019</span><span>CRP 02/22025, o registro profissional de psicólogo.</span></li>
+        <li><span class="apoio__periodo">Desde 2023</span><span>Aprofundamento em psicanálise, a formação continuada que sustenta a clínica hoje.</span></li>
+        <li><span class="apoio__periodo">Desde 2023</span><span>Pós-graduação em Semiótica e Análise do Discurso — FAMEESP, atualmente trancada.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="revelar">A terapia pode te ajudar!</h2>
+    <div class="grade">
+      <article class="cartao revelar">
+        <h3>Sensação de Vazio</h3>
+        <p>É um sentimento que surge quando há uma desconexão entre o que a pessoa vivencia e o que realmente deseja.</p>
+      </article>
+      <article class="cartao revelar a1">
+        <h3>Crises Existenciais</h3>
+        <p>São momentos em que mergulhamos em profunda reflexão, questionando vários aspectos da nossa existência.</p>
+      </article>
+      <article class="cartao revelar a2">
+        <h3>Conflitos Internos</h3>
+        <p>Desejos contraditórios e valores conflitantes podem gerar sofrimento e dificultar a tomada de decisões.</p>
+      </article>
+      <article class="cartao revelar a3">
+        <h3>Baixa Autoestima</h3>
+        <p>A desvalorização constante de si e a insegurança podem ter um impacto negativo significativo em nossa autoimagem.</p>
+      </article>
+      <article class="cartao revelar">
+        <h3>Dificuldades nos Relacionamentos</h3>
+        <p>A dificuldade em manter relacionamentos saudáveis e estabelecer conexões pode estar ligada a padrões de comportamento.</p>
+      </article>
+      <article class="cartao revelar a1">
+        <h3>Medo do Fracasso</h3>
+        <p>O medo do fracasso, uma fonte significativa de ansiedade, pode te impedir de aproveitar oportunidades que poderiam levar ao seu crescimento pessoal.</p>
+      </article>
+      <article class="cartao revelar a2">
+        <h3>Padrões Repetitivos de Comportamentos</h3>
+        <p>A autossabotagem e as escolhas prejudiciais podem ser uma fonte constante de frustração e sofrimento.</p>
+      </article>
+      <article class="cartao revelar a3">
+        <h3>Traumas Não Resolvidos</h3>
+        <p>Traumas podem causar ansiedade e depressão, que muitas vezes afetam o bem-estar de forma sutil, mas significativa.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="duvidas">
+    <h2 class="revelar">Dúvidas Frequentes</h2>
+    <div class="faq-item revelar"><button class="faq-q" aria-expanded="false">Como começo?<span class="faq-icone" aria-hidden="true">+</span></button><div class="faq-a"><div class="faq-a-in"><p><span class="f-maior">Pelo WhatsApp.</span><span class="f-menor">A partir da primeira conversa, combinamos horário e formato.</span></p></div></div></div>
+    <div class="faq-item revelar a1"><button class="faq-q" aria-expanded="false">Atende de forma on-line, presencial ou híbrida?<span class="faq-icone" aria-hidden="true">+</span></button><div class="faq-a"><div class="faq-a-in"><p><span class="f-maior">Atendo presencialmente, em consultório no Pina, em Recife, e também de forma on-line, via videoconferência.</span><span class="f-menor">O modelo pode ser combinado conforme sua rotina e necessidade.</span></p></div></div></div>
+    <div class="faq-item revelar a2"><button class="faq-q" aria-expanded="false">Onde fica o consultório?<span class="faq-icone" aria-hidden="true">+</span></button><div class="faq-a"><div class="faq-a-in"><p><span class="f-maior">No Pina, em Recife.</span><span class="f-menor">O atendimento on-line é por videochamada.</span></p></div></div></div>
+    <div class="faq-item revelar"><button class="faq-q" aria-expanded="false">Quem você atende?<span class="faq-icone" aria-hidden="true">+</span></button><div class="faq-a"><div class="faq-a-in"><p><span class="f-maior">Adultos, casais e público LGBT.</span></p></div></div></div>
+    <div class="faq-item revelar a1"><button class="faq-q" aria-expanded="false">Qual é a sua abordagem?<span class="faq-icone" aria-hidden="true">+</span></button><div class="faq-a"><div class="faq-a-in"><p><span class="f-maior">Psicoterapia orientada pela psicanálise.</span></p></div></div></div>
+    <div class="faq-item revelar a2"><button class="faq-q" aria-expanded="false">Quanto custa a sessão?<span class="faq-icone" aria-hidden="true">+</span></button><div class="faq-a"><div class="faq-a-in"><p><span class="f-maior">R$ 200,</span><span class="f-menor">com pacotes e condições caso a caso.</span></p></div></div></div>
+    <div class="faq-item revelar"><button class="faq-q" aria-expanded="false">Aceita plano de saúde?<span class="faq-icone" aria-hidden="true">+</span></button><div class="faq-a"><div class="faq-a-in"><p><span class="f-maior">Atendo apenas de forma particular.</span><span class="f-menor">Caso deseje, disponibilizo recibos para que você possa solicitar o reembolso ao seu plano de saúde.</span></p></div></div></div>
+    <div class="faq-item revelar a1"><button class="faq-q" aria-expanded="false">Há política de cancelamento?<span class="faq-icone" aria-hidden="true">+</span></button><div class="faq-a"><div class="faq-a-in"><p><span class="f-maior">Sim.</span><span class="f-menor">Cancelamentos ou remarcações devem ser feitos com 24 horas de antecedência. Faltas ou cancelamentos fora desse prazo são cobrados integralmente, pois o horário fica reservado exclusivamente para você.</span></p></div></div></div>
+  </section>
+
+  <section>
+    <p class="valor-nota revelar">Sessão de 50 minutos</p>
+    <h2 class="revelar">Valor</h2>
+    <p class="valor-numero revelar">R$ 200</p>
+    <p class="intro revelar a1">Para quem segue em acompanhamento, há pacotes (5 sessões por R$ 875; 10 por R$ 1.500) e condições especiais conversadas caso a caso.</p>
+    <p class="revelar a2"><a class="btn" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Falar no WhatsApp</a></p>
+  </section>
+
+  <section id="agendar">
+    <div class="final revelar">
+      <h2 class="revelar">Entre em contato para agendar sua consulta!</h2>
+      <a class="btn" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Fale comigo no Whatsapp!</a>
+      <p class="assinatura">Jonas Araújo — Psicólogo Clínico | CRP 02/22025</p>
+    </div>
+  </section>
+
+</main>
+
+<a class="btn fixo" href="https://api.whatsapp.com/send/?phone=5581998265575&amp;text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento.">Falar no WhatsApp</a>
+
+<footer>
+  <div class="wrap">
+    <p class="f-nome"><strong>Jonas Araújo</strong></p>
+    <p>Psicólogo clínico · CRP 02/22025</p>
+    <p>Psicoterapia on-line e presencial</p>
+    <p>Atendimento presencial: Galeria Joana d'Arc<br>Av. Herculano Bandeira, 513, Pina, Recife</p>
+    <p>On-line para todo o Brasil</p>
+    <p><a href="mailto:contatojonasaraujo@gmail.com">contatojonasaraujo@gmail.com</a></p>
+    <p><a href="./">Portfólio completo</a></p>
+  </div>
+</footer>
+
+<script>
+/* Kit de animação ao rolar (padrão do serviço) */
+(function(){
+  var els=document.querySelectorAll('.revelar,.revelar-foto');
+  if(!('IntersectionObserver' in window)){
+    els.forEach(function(el){el.classList.add('visivel');});
+    return;
+  }
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('visivel');io.unobserve(en.target);}
+    });
+  },{threshold:0,rootMargin:'0px 0px 80px 0px'});
+  els.forEach(function(el){io.observe(el);});
+})();
+</script>
+
+<script>
+/* Acordeao de FAQ (padrao do servico): hover abre no desktop, toque no mobile, um aberto por vez */
+(function(){
+  var itens=[].slice.call(document.querySelectorAll('.faq-item'));
+  if(!itens.length) return;
+  function abrir(it){itens.forEach(function(o){var on=o===it; o.classList.toggle('aberto',on); o.querySelector('.faq-q').setAttribute('aria-expanded',on?'true':'false');});}
+  function fechar(it){it.classList.remove('aberto'); it.querySelector('.faq-q').setAttribute('aria-expanded','false');}
+  itens.forEach(function(it){it.querySelector('.faq-q').addEventListener('click',function(){it.classList.contains('aberto')?fechar(it):abrir(it);});});
+  if(window.matchMedia('(hover: hover) and (pointer: fine)').matches){
+    var t;
+    itens.forEach(function(it){
+      it.addEventListener('mouseenter',function(){clearTimeout(t); abrir(it);});
+      it.addEventListener('mouseleave',function(){t=setTimeout(function(){fechar(it);},250);});
+    });
+  }
+})();
+</script>
+
+<script>
+/* Protecao das imagens: sem menu de contexto, sem arrastar */
+document.addEventListener('contextmenu', function(e){ if(e.target.closest('img')) e.preventDefault(); });
+document.addEventListener('dragstart', function(e){ if(e.target.closest('img')) e.preventDefault(); });
+</script>
+
+<script>
+  // O clique no WhatsApp como medição da campanha (mantido da página atual): qualquer
+  // botão da página dispara o evento "clique_whatsapp" e a conversão do Google Ads.
+  var ROTULO_CONVERSAO_WHATSAPP = 'YClxCMWp8NEdEJrI25go';
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    var a = e.target.closest('a[href*="api.whatsapp.com"], a[href*="wa.me"]');
+    if (!a) return;
+    window.dataLayer = window.dataLayer || [];
+    if (typeof gtag === 'function') {
+      gtag('event', 'clique_whatsapp', { event_category: 'contato', event_label: 'whatsapp' });
+      if (ROTULO_CONVERSAO_WHATSAPP) {
+        gtag('event', 'conversion', { send_to: 'AW-10789250074/' + ROTULO_CONVERSAO_WHATSAPP });
+      }
+    }
+    window.dataLayer.push({ event: 'clique_whatsapp', canal: 'whatsapp' });
+  });
+</script>
 </body>
 </html>
