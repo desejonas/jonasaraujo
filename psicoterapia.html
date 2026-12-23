@@ -61,11 +61,17 @@
   </script>
   <script>
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-    if (!location.hash) {
-      window.addEventListener('pageshow', function () { window.scrollTo(0, 0); });
-      window.addEventListener('load', function () { setTimeout(function () { window.scrollTo(0, 0); }, 50); });
-      window.addEventListener('beforeunload', function () { window.scrollTo(0, 0); });
-    }
+    (function () {
+      var recarregou = false;
+      try { var n = performance.getEntriesByType('navigation')[0]; if (n) recarregou = (n.type === 'reload'); } catch (e) {}
+      if (!recarregou && window.performance && performance.navigation) recarregou = (performance.navigation.type === 1);
+      if (!recarregou && location.hash) return;
+      function topo() { window.scrollTo(0, 0); }
+      topo();
+      window.addEventListener('pageshow', function () { topo(); setTimeout(topo, 50); setTimeout(topo, 250); });
+      window.addEventListener('load', function () { topo(); setTimeout(topo, 50); setTimeout(topo, 250); setTimeout(topo, 500); });
+      window.addEventListener('beforeunload', topo);
+    })();
   </script>
   <!-- Medição da campanha — SÓ nesta página. A ação de conversão do clique no WhatsApp
        ("Clique no WhatsApp — Site", rótulo no script do fim do body) foi mantida da
