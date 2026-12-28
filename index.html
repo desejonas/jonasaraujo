@@ -62,11 +62,10 @@
     }
   </script>
   <style>body{margin:0}</style>
-  <link rel="preload" as="image" href="./trabalhos/psicoterapia.webp" />
-  <script type="module" crossorigin src="./assets/main-Ch8h5D8c.js"></script>
+  <script type="module" crossorigin src="./assets/main-Cx6vHWgH.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
   <link rel="modulepreload" crossorigin href="./assets/nav-lR23fv25.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-Cn2AsXtY.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-921M60f5.css">
 </head>
 <body>
   <!-- o início da página (o link do wordmark): fora do túnel, que fica preso e mudaria o ponto de chegada -->
@@ -132,48 +131,11 @@
     <p class="tunel__local">Psicólogo e Artista</p>
   </div>
 
-  <!-- Os cases em destaque, na ordem do túnel. Cada um sai da parede, cobre a tela e vira a abertura do case.
-       A foto do case é a tag de imagem do artigo (paisagem 3:2, 1500 px de largura ou mais; outra proporção é cortada no meio).
-       Qualquer quantidade: o túnel fica mais longo ou mais curto, e o "01 / 04" se refaz sozinho. -->
-  <div class="tunel__casos" id="projetos">
-    <article class="caso">
-      <img class="caso__foto" src="./trabalhos/psicoterapia.webp" alt="A sala de atendimento: sofá laranja, luminária colorida e parede de tijolos" hidden />
-      <p class="caso__num">01 / 04</p>
-      <div class="caso__texto">
-        <p class="caso__meta"><span>2019</span><span>Clínica psicanalítica</span><span>Recife e on-line</span></p>
-        <h2 class="caso__cliente">Psicoterapia</h2>
-        <p class="caso__resumo">Escuta orientada pela psicanálise, em sessões de 50 minutos. Adultos, casais e público LGBT, no consultório e por vídeo.</p>
-      </div>
-    </article>
-    <article class="caso">
-      <img class="caso__foto" src="./trabalhos/fotografia.webp" alt="Vista do centro do Recife, com o prédio dos Correios e o mar ao fundo" hidden />
-      <p class="caso__num">02 / 04</p>
-      <div class="caso__texto">
-        <p class="caso__meta"><span>Fotografia autoral</span><span>Recife</span></p>
-        <h2 class="caso__cliente">Fotografia</h2>
-        <p class="caso__resumo">O encontro entre olhar e corpo: ensaios autorais e books em estúdio.</p>
-      </div>
-      <a class="pilula pilula--tinta caso__abrir" href="./fotografia">Portfólio completo de fotografia</a>
-    </article>
-    <article class="caso">
-      <img class="caso__foto" src="./trabalhos/musica.webp" alt="Detalhe da voluta de um violino" hidden />
-      <p class="caso__num">03 / 04</p>
-      <div class="caso__texto">
-        <p class="caso__meta"><span>2007</span><span>Violino e composição</span><span>Recife</span></p>
-        <h2 class="caso__cliente">Música</h2>
-        <p class="caso__resumo">Uma prática que começa em 2007, no Conservatório Pernambucano de Música: do violino barroco e da viola da gamba à composição.</p>
-      </div>
-    </article>
-    <article class="caso">
-      <img class="caso__foto" src="./trabalhos/escrita.webp" alt="Mesa de trabalho com máquina de escrever, notebook e luminária" hidden />
-      <p class="caso__num">04 / 04</p>
-      <div class="caso__texto">
-        <p class="caso__meta"><span>2024</span><span>Newsletter e ensaio</span><span>On-line</span></p>
-        <h2 class="caso__cliente">Escrita</h2>
-        <p class="caso__resumo">Desejo Instinto, a newsletter no Substack: textos sobre corpo, silêncio e linguagem.</p>
-      </div>
-    </article>
-  </div>
+  <!-- Os cases saíram em 2026-12-28 (pedido do Jonas): o túnel agora é só fluxo — a câmera viaja
+       o corredor com as fotos das paredes passando sem parar, sem nenhuma parada. As frentes
+       (Psicoterapia, Fotografia, Música, Escrita e Artes) viraram as pastas da seção seguinte
+       (src/sections/pastas.html). As quatro fotos que eram dos cases seguem no banco do site e
+       aparecem nas paredes do túnel como todas as outras. -->
 
   <div class="tunel__fundo">
     <p class="tunel__fundo-frase">Cinco linguagens, uma investigação.</p>
@@ -185,6 +147,92 @@
        o banco inteiro do site (trabalhos + fotografia, via virtual:banco-fotos da build, com as cópias
        leves de fluxo/ quando existem) — o mesmo acervo do fluxo acima e do céu do Contato, carregado
        por trechos conforme a câmera avança. A proporção de cada plano vem do próprio arquivo. -->
+</section>
+
+    <section class="pastas" id="frentes" aria-label="Frentes de trabalho">
+  <h2 class="pastas__titulo">Frentes</h2>
+  <!-- As pastas de arquivo das frentes (2026-12-28, desenho do Jonas): no lugar das paradas do
+       túnel, as cinco frentes ficam empilhadas como pastas, uma sobre a outra, preenchendo a
+       tela. Cada pasta tem ao fundo a foto da sua área — as mesmas que o túnel abria em tela
+       cheia (a das Artes é a cena da Ophelia; a da Escrita é cortada na máquina de escrever) — com o texto em branco sobre a sombra que mantém a leitura
+       (pastas.css). Tocar numa pasta a tira de trás das outras e a levanta (motion/pastas.js);
+       levantada, ela mostra o resumo e o caminho para a página da frente. Os textos vieram das
+       aberturas que o túnel fazia (os antigos cases) e das páginas de cada frente. -->
+  <ol class="pastas__pilha">
+    <li class="pasta">
+      <img class="pasta__foto" src="./trabalhos/psicoterapia.webp" alt="" loading="lazy" decoding="async" />
+      <div class="pasta__aba">
+        <button class="pasta__botao" type="button" aria-expanded="false" aria-controls="pasta-corpo-psicoterapia">
+          <span class="pasta__nome">Psicoterapia</span>
+          <span class="pasta__sinal" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="pasta__corpo" id="pasta-corpo-psicoterapia">
+        <p class="pasta__meta">2019 · Clínica psicanalítica · Recife e on-line</p>
+        <p class="pasta__resumo">Escuta orientada pela psicanálise, em sessões de 50 minutos. Adultos, casais e público LGBT, no consultório e por vídeo.</p>
+        <p class="pasta__links"><a class="pilula" href="./psicoterapia">Página da psicoterapia</a></p>
+      </div>
+    </li>
+    <li class="pasta">
+      <img class="pasta__foto" src="./trabalhos/fotografia.webp" alt="" loading="lazy" decoding="async" />
+      <div class="pasta__aba">
+        <button class="pasta__botao" type="button" aria-expanded="false" aria-controls="pasta-corpo-fotografia">
+          <span class="pasta__nome">Fotografia</span>
+          <span class="pasta__sinal" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="pasta__corpo" id="pasta-corpo-fotografia">
+        <p class="pasta__meta">Fotografia autoral · Recife</p>
+        <p class="pasta__resumo">O encontro entre olhar e corpo: ensaios autorais e books em estúdio.</p>
+        <p class="pasta__links"><a class="pilula" href="./fotografia">Portfólio completo de fotografia</a></p>
+      </div>
+    </li>
+    <li class="pasta">
+      <img class="pasta__foto" src="./trabalhos/musica.webp" alt="" loading="lazy" decoding="async" />
+      <div class="pasta__aba">
+        <button class="pasta__botao" type="button" aria-expanded="false" aria-controls="pasta-corpo-musica">
+          <span class="pasta__nome">Música</span>
+          <span class="pasta__sinal" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="pasta__corpo" id="pasta-corpo-musica">
+        <p class="pasta__meta">2007 · Violino e composição · Recife</p>
+        <p class="pasta__resumo">Uma prática que começa em 2007, no Conservatório Pernambucano de Música: do violino barroco e da viola da gamba à composição.</p>
+        <p class="pasta__links"><a class="pilula" href="./musica">Página de música</a></p>
+      </div>
+    </li>
+    <li class="pasta">
+      <img class="pasta__foto" src="./trabalhos/escrita.webp" alt="" loading="lazy" decoding="async" style="object-position: 32% 82%" />
+      <div class="pasta__aba">
+        <button class="pasta__botao" type="button" aria-expanded="false" aria-controls="pasta-corpo-escrita">
+          <span class="pasta__nome">Escrita</span>
+          <span class="pasta__sinal" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="pasta__corpo" id="pasta-corpo-escrita">
+        <p class="pasta__meta">2024 · Newsletter e ensaio · On-line</p>
+        <p class="pasta__resumo">Desejo Instinto, a newsletter no Substack: textos sobre corpo, silêncio e linguagem.</p>
+        <p class="pasta__links"><a class="pilula" href="./escrita">Página de escrita</a></p>
+      </div>
+    </li>
+    <li class="pasta">
+      <img class="pasta__foto" src="./trabalhos/ophelia.webp" alt="" loading="lazy" decoding="async" style="object-position: 50% 52%" />
+      <div class="pasta__aba">
+        <button class="pasta__botao" type="button" aria-expanded="false" aria-controls="pasta-corpo-artes">
+          <span class="pasta__nome">Artes</span>
+          <span class="pasta__sinal" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="pasta__corpo" id="pasta-corpo-artes">
+        <p class="pasta__meta">Teatro, dança e imagem · Recife</p>
+        <p class="pasta__resumo">A DIG, companhia de teatro e dança; o Risco! Experimental, como modelo vivo; e as artes visuais: tatuagem em handpoke, desenho e pastel oleoso.</p>
+        <p class="pasta__links">
+          <a class="pilula" href="./artes-cenicas">Artes cênicas</a>
+          <a class="pilula" href="./artes-visuais">Artes visuais</a>
+        </p>
+      </div>
+    </li>
+  </ol>
 </section>
 
     <section class="estudio" id="estudio" aria-labelledby="estudio-titulo">
